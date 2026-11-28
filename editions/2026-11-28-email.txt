@@ -1,0 +1,40 @@
+Subject: THE BITSTREAM — IT Daily, Sat Nov 28, 2026 (121 stories)
+
+Good morning,
+
+Today's IT briefing — 121 stories across 6 beats. Full edition (with working links) attached as PDF.
+
+LEAD — Almost every great Black Friday deal is still happening this weekend
+Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early Sunday morning. True, expired deals you had your eye on are likely to return for Cyber Monday, […]  (The Verge)
+
+AI & MACHINE LEARNING
+  • The most important Gemini security settings you should probably be using (Engadget)
+  • Sakana AI’s CEO says its homegrown models are about more than Japan’s national security (TechCrunch AI)
+  • AI enthusiast deletes Linux for a 24KB pure assembly OS that boots in 74 milliseconds (Tom's Hardware)
+
+CYBERSECURITY
+  • pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts (The Hacker News)
+  • This VPN is the best choice to stop you from falling for scam websites this Black Friday – it blocked over 98% of phishing URLs (TechRadar)
+  • pCloud confirms password manager hack after suspicious login alerts (BleepingComputer)
+
+HARDWARE & CHIPS
+  • We built the best all-around DIY PC we could from Cyber Monday deals, and it's pretty sweet (Tom's Hardware)
+  • Dell has the fastest mini PC under $2000 this Black Friday, plus 25 free Xbox games (TechRadar)
+  • Caveman repurposes old mining rig for local AI, pools 72GB VRAM across mismatched GPUs (Tom's Hardware)
+
+SOFTWARE & DEV
+  • Quantum: 'Five years, that's all we got…' (The Register)
+  • Unkernel and Trynix just transported computing to 2035 (The Register)
+  • AWS Introduces Centralized Workforce Access to IAM Roles Across Accounts (InfoQ)
+
+BUSINESS & BIG TECH
+  • The M5 MacBook Air just got its biggest discount since Apple raised the price (The Verge)
+  • The best Black Friday deals you can still get on AirPods, Macs, and other Apple gear (The Verge)
+  • The best robot vacuums we’ve tested are up to 60 percent off for Black Friday (The Verge)
+
+GADGETS & CONSUMER
+  • $120 wearable LED pin acts as a 'watermark for humans' to fight deepfakes (Tom's Hardware)
+  • iOS 27 could be messing up your CarPlay experience with Google Maps and Waze (Engadget)
+  • 5 music streaming services that let you listen for free (Engadget)
+
+— THE BITSTREAM, auto-compiled 2026-11-28 14:56
