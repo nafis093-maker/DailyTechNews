@@ -1,0 +1,40 @@
+Subject: THE BITSTREAM — IT Daily, Sun Nov 29, 2026 (95 stories)
+
+Good morning,
+
+Today's IT briefing — 95 stories across 6 beats. Full edition (with working links) attached as PDF.
+
+LEAD — Webz.io launches self-service dark web APIs with free monthly credits
+Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]  (BleepingComputer)
+
+AI & MACHINE LEARNING
+  • The Cyberboard AI is a new Cybertruck-inspired keyboard with extra AI (TechRadar)
+  • AI data centers are moving into downtown skyscrapers (Tom's Hardware)
+  • Flood of AI-coded games cancels this year’s Atari Homebrew Awards (Tom's Hardware)
+
+CYBERSECURITY
+  • College Board confirms data breach after unauthorized password changes (BleepingComputer)
+  • Q-Dir and DesktopOK Windows utilities compromised to push Python RAT (BleepingComputer)
+  • pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts (The Hacker News)
+
+HARDWARE & CHIPS
+  • Melting RTX 5090 cable sets off user’s air quality monitor alarm due to ‘hazardous airborne particles’ (Tom's Hardware)
+  • It’s your last chance to score up to $1,650 off iBuyPower gaming PCs ahead of Cyber Monday (Tom's Hardware)
+  • The Silicon Power P34A60 is a great-value 2TB SSD that gives you loads of fast storage for just 10.5 cents per GB (TechRadar)
+
+SOFTWARE & DEV
+  • Bus display knows its name, but not when any services are arriving (The Register)
+  • BOFH: I've started, so I'll blame someone else (The Register)
+  • Pinecone Introduces Open Source Vector Search Extension for PostgreSQL (InfoQ)
+
+BUSINESS & BIG TECH
+  • The AO3 outage that threw the fanfic world into chaos (The Verge)
+  • Almost every great Black Friday deal is still available (The Verge)
+  • Iran reportedly used Starlink in military operations against U.S. (TechCrunch)
+
+GADGETS & CONSUMER
+  • How to upgrade the graphics card in your PC (Engadget)
+  • Want to return your iPhone Duo? Here's what you should know (Engadget)
+  • What you should check if Gmail isn't working on your Android phone (Engadget)
+
+— THE BITSTREAM, auto-compiled 2026-11-29 14:54
