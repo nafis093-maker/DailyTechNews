@@ -1,0 +1,40 @@
+Subject: THE BITSTREAM — IT Daily, Mon Nov 30, 2026 (171 stories)
+
+Good morning,
+
+Today's IT briefing — 171 stories across 6 beats. Full edition (with working links) attached as PDF.
+
+LEAD — The best Cyber Monday Apple deals on watches, iPads, and other gear
+If you missed the slew of Apple deals available over Black Friday, Cyber Monday is giving you yet another chance to pick up the latest AirPods Max or upgrade your Apple Watch at a discount. Many of the deals can help offset some of the unfortunate price hikes from earlier this year and even extend […]  (The Verge)
+
+AI & MACHINE LEARNING
+  • Amazon's AI workspace launches docs, sheets and slides apps (Engadget)
+  • More agents, fewer blind spots: Inside GitHub Copilot code review (GitHub Blog)
+  • Anthropic delays AI model training to address safety, "self improvement" concerns (Ars Technica)
+
+CYBERSECURITY
+  • 'We need to stop confusing compliance with security': Critical US water systems are even less secure than we thought, new report warns (TechRadar)
+  • Hackers exploit critical WordPress WP Rocket flaw to breach sites (BleepingComputer)
+  • easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported (The Hacker News)
+
+HARDWARE & CHIPS
+  • Grab a miniPC powered by a Ryzen 5400U for less than $200 this Cyber Monday (TechRadar)
+  • Nab a fast, roomy Crucial P510 PCIe 5.0 with 2 TB of storage for $45 off (Tom's Hardware)
+  • Corsair Vengeance 32GB DDR5 memory kit with RGB lighting is one of the cheapest we could find over Cyber Monday — it's £408 as RAM prices continue to surge (TechRadar)
+
+SOFTWARE & DEV
+  • Java News Roundup: Quarkus 4.0, Hibernate Reactive 5, Apache Juneau 10, Vector API, Lottie4J (InfoQ)
+  • Russian Post hacking defendant ordered to undergo psychiatric treatment (The Register)
+  • Norway's biggest universities resist an identity crisis made in America (The Register)
+
+BUSINESS & BIG TECH
+  • UK says cyberattack on welfare department was ‘AI-enabled’ (TechCrunch)
+  • Star Wars: Starfighter’s first trailer kicks off ‘an entirely new era’ (The Verge)
+  • We found 50-ish Cyber Monday deals you can snag for $30 or less (The Verge)
+
+GADGETS & CONSUMER
+  • Last chance: get the greatest cheap wired earbuds I’ve ever tested at a record-low price before Cyber Monday ends (TechRadar)
+  • How camera optics make you look different in photos compared to a mirror (Engadget)
+  • Cyber Monday tablet deals: last-minute savings on iPads, Galaxy Tabs, Alexa Tablets, and more (TechRadar)
+
+— THE BITSTREAM, auto-compiled 2026-11-30 18:06
