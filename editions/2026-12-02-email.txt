@@ -1,0 +1,40 @@
+Subject: THE BITSTREAM — IT Daily, Wed Dec 02, 2026 (222 stories)
+
+Good morning,
+
+Today's IT briefing — 222 stories across 6 beats. Full edition (with working links) attached as PDF.
+
+LEAD — Itch.io announces indie game festival after Steam cancellation
+Indie game platform Itch.io is going to host a festival for unreleased games in late February, an announcement that comes just one day after Valve cancelled its February 2027 Steam Next Fest event. Steam Next Fest events are often a major marketing vehicle for publishers and indie developers and a way for players to…  (The Verge)
+
+AI & MACHINE LEARNING
+  • 'Yes, this is a real Google Sheet': Google's Gemini 4 Neon swarm turned one photo into 100,000 cells (TechRadar)
+  • You can now use Claude by talking to your Apple Watch (TechCrunch AI)
+  • Quote of the day by Google Quantum AI founder Hartmut Neven on recent quantum breakthroughs: "It lends credence to the notion that quantum computation occurs in many parallel universes" (TechRadar)
+
+CYBERSECURITY
+  • New Balance Japan data breach spills data on 3.7 million customers (TechRadar)
+  • Docker Sandboxes bug could leak AI API keys via malicious updates (BleepingComputer)
+  • Hackers breached a Canadian government permit system (Engadget)
+
+HARDWARE & CHIPS
+  • The unfolding Jensen Huang scandal: a timeline (TechCrunch AI)
+  • SpaceX is planning to launch $19 billion of chips into space every year (TechCrunch AI)
+  • MSI teases new Z990 motherboard ahead of Intel Nova Lake CPU reveal, confirming LGA 1954 branding (Tom's Hardware)
+
+SOFTWARE & DEV
+  • AWS Strands Team Open Sources Factory Agents for Autonomously Driven Engineering Work (InfoQ)
+  • AWS presents a new way to rein in rogue agents (The Register)
+  • BT payments site still offline after days-long down time (The Register)
+
+BUSINESS & BIG TECH
+  • Tariffs and taxes push battery prices up, but maybe not for long (TechCrunch)
+  • FAA's root cause analysis of nationwide ground stop may neglect bigger problem (Ars Technica)
+  • Bolt moves in as Bird pulls scooters from dozens of cities (TechCrunch)
+
+GADGETS & CONSUMER
+  • The accuracy of Fitbit, Apple Watch and other sleep trackers might surprise you (Engadget)
+  • What is the purpose of the three dots on the back of your iPad? (Engadget)
+  • What the blinking white light means on your Apple TV 4K (Engadget)
+
+— THE BITSTREAM, auto-compiled 2026-12-02 00:56

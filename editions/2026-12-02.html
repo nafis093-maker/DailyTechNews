@@ -1,0 +1,399 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>THE BITSTREAM — Wednesday, December 2, 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,700;9..144,900&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f4efe3; --paper-2:#ece5d4; --panel:#f9f5ec;
+  --ink:#1b1714; --ink-2:#5a5147; --ink-3:#8a7f70;
+  --accent:#bf3b1c; --accent-2:#16433b;
+  --rule:#d8cdb6; --rule-strong:#1b1714;
+  --backdrop:#26221d;
+  --serif:"Newsreader",Georgia,serif;
+  --display:"Fraunces","Newsreader",Georgia,serif;
+  --mono:"Space Mono",ui-monospace,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{
+  background:var(--backdrop);
+  font-family:var(--serif);color:var(--ink);
+  line-height:1.55;padding:28px 16px;
+  background-image:radial-gradient(circle at 20% 0,rgba(255,255,255,.04),transparent 60%);
+}
+.page{
+  max-width:1180px;margin:0 auto;background:var(--paper);
+  padding:clamp(22px,4vw,60px);
+  box-shadow:0 30px 80px rgba(0,0,0,.5),0 2px 0 rgba(0,0,0,.2);
+  position:relative;
+  background-image:
+    repeating-linear-gradient(0deg,rgba(120,100,70,.022) 0 1px,transparent 1px 3px),
+    radial-gradient(circle at 80% 10%,rgba(191,59,28,.04),transparent 45%);
+}
+a{color:inherit;text-decoration:none}
+
+/* ---- folio bar ---- */
+.folio{
+  display:flex;justify-content:space-between;align-items:center;
+  font-family:var(--mono);font-size:11px;letter-spacing:.18em;
+  text-transform:uppercase;color:var(--ink-2);
+  border-bottom:1px solid var(--rule);padding-bottom:10px;flex-wrap:wrap;gap:6px;
+}
+.folio .dot{color:var(--accent)}
+
+/* ---- masthead ---- */
+.masthead{text-align:center;padding:30px 0 16px;border-bottom:3px double var(--rule-strong)}
+.masthead h1{
+  font-family:var(--display);font-weight:900;
+  font-size:clamp(44px,11vw,128px);line-height:.9;letter-spacing:-.02em;
+  font-optical-sizing:auto;
+}
+.masthead .tag{
+  font-family:var(--mono);font-size:11px;letter-spacing:.32em;text-transform:uppercase;
+  color:var(--ink-2);margin-top:16px;
+}
+.dateline{
+  display:flex;justify-content:center;gap:22px;flex-wrap:wrap;
+  font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--ink-2);margin-top:14px;border-top:1px solid var(--rule);padding-top:12px;
+}
+
+/* ---- kickers ---- */
+.kicker{
+  font-family:var(--mono);font-size:11px;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--accent);font-weight:700;display:inline-block;
+}
+.section-head{
+  display:flex;align-items:center;gap:16px;margin:46px 0 22px;
+}
+.section-head h2{
+  font-family:var(--mono);font-size:13px;letter-spacing:.28em;text-transform:uppercase;
+  white-space:nowrap;color:var(--ink);font-weight:700;
+}
+.section-head .line{flex:1;height:1px;background:var(--rule-strong)}
+.section-head .count{font-family:var(--mono);font-size:11px;color:var(--ink-3);letter-spacing:.1em}
+
+/* ---- lead ---- */
+.lead{padding:34px 0 8px;border-bottom:1px solid var(--rule)}
+.lead .kicker{margin-bottom:14px}
+.lead h2{
+  font-family:var(--display);font-weight:800;letter-spacing:-.015em;
+  font-size:clamp(30px,5.4vw,62px);line-height:1.02;margin-bottom:18px;
+}
+.lead h2 a{background-image:linear-gradient(var(--accent),var(--accent));
+  background-size:0% 2px;background-repeat:no-repeat;background-position:0 100%;
+  transition:background-size .3s ease}
+.lead h2 a:hover{background-size:100% 2px}
+.lead .dek{font-size:clamp(17px,2.2vw,22px);color:var(--ink-2);
+  font-style:italic;max-width:60ch;margin-bottom:18px}
+.lead .body{columns:2;column-gap:42px;font-size:16px}
+.lead .body p{margin-bottom:12px;break-inside:avoid}
+.lead .body p:first-child::first-letter{
+  font-family:var(--display);font-weight:900;float:left;font-size:74px;
+  line-height:.72;padding:6px 10px 0 0;color:var(--accent)}
+.byline{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--ink-3);margin-top:14px}
+.byline a{border-bottom:1px solid var(--accent);color:var(--accent)}
+
+/* ---- grids ---- */
+.frontpage{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.frontpage .story{padding:20px;border-right:1px solid var(--rule)}
+.frontpage .story:last-child{border-right:none}
+.beat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px 32px}
+
+.story .kicker{font-size:10px;margin-bottom:9px}
+.story h3{font-family:var(--display);font-weight:700;font-size:21px;
+  line-height:1.12;letter-spacing:-.01em;margin-bottom:8px}
+.story h3 a{background-image:linear-gradient(var(--ink),var(--ink));
+  background-size:0% 1px;background-repeat:no-repeat;background-position:0 100%;
+  transition:background-size .3s ease}
+.story h3 a:hover{background-size:100% 1px}
+.story p{font-size:14.5px;color:var(--ink-2);margin-bottom:10px}
+.story .src{font-family:var(--mono);font-size:10px;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--ink-3)}
+.story .src b{color:var(--accent);font-weight:700}
+
+/* a few editorial 2-col beats get a leading wide story */
+.beat-grid.lead-left{grid-template-columns:1.6fr 1fr 1fr}
+
+/* ---- colophon ---- */
+.colophon{margin-top:54px;border-top:3px double var(--rule-strong);padding-top:20px;
+  font-family:var(--mono);font-size:11px;letter-spacing:.08em;color:var(--ink-3);
+  line-height:1.7}
+.colophon b{color:var(--ink)}
+.sources-list{margin-top:8px;color:var(--ink-2)}
+
+/* ---- entrance animation ---- */
+.reveal{opacity:0;transform:translateY(14px);animation:rise .7s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes rise{to{opacity:1;transform:none}}
+
+@media(max-width:880px){
+  .frontpage{grid-template-columns:repeat(2,1fr)}
+  .frontpage .story:nth-child(2n){border-right:none}
+  .beat-grid,.beat-grid.lead-left{grid-template-columns:1fr 1fr}
+  .lead .body{columns:1}
+}
+@media(max-width:560px){
+  .frontpage,.beat-grid,.beat-grid.lead-left{grid-template-columns:1fr}
+  .frontpage .story{border-right:none;border-bottom:1px solid var(--rule)}
+}
+</style></head><body><main class="page"><div class="folio">
+      <span>Wednesday, December 2, 2026</span>
+      <span>Vol. I <span class="dot">·</span> No. 185</span>
+      <span>222 stories <span class="dot">·</span> 18 sources</span>
+    </div><header class="masthead reveal">
+      <h1>THE BITSTREAM</h1>
+      <div class="tag">An IT &amp; Technology Daily — automatically compiled</div>
+      <div class="dateline">
+        <span>Auto-compiled edition</span><span>Tech wire</span>
+        <span>Wednesday, December 2, 2026</span>
+      </div>
+    </header><section class="lead reveal" style="animation-delay:.05s">
+  <span class="kicker">Lead Story &nbsp;·&nbsp; Business &amp; Big Tech</span>
+  <h2><a href="https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest" target="_blank" rel="noopener">Itch.io announces indie game festival after Steam cancellation</a></h2>
+  <div class="body"><p>Indie game platform Itch.io is going to host a festival for unreleased games in late February, an announcement that comes just one day after Valve cancelled its</p><p>February 2027 Steam Next Fest event. Steam Next Fest events are often a major marketing vehicle for publishers and indie developers and a way for players to…</p></div>
+  <div class="byline">Filed by <a href="https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest" target="_blank" rel="noopener">The Verge</a>
+     &nbsp;·&nbsp; 2h ago &nbsp;·&nbsp; theverge.com</div>
+</section><section class="reveal">
+          <div class="section-head"><h2>The Front Page</h2><span class="line"></span></div>
+          <div class="frontpage"><article class="story">
+  <span class="kicker">AI</span>
+  <h3><a href="https://www.techradar.com/pro/yes-this-is-a-real-google-sheet-googles-gemini-4-neon-swarm-turned-one-photo-into-100-000-cells" target="_blank" rel="noopener">&#x27;Yes, this is a real Google Sheet&#x27;: Google&#x27;s Gemini 4 Neon swarm turned one photo into 100,000 cells</a></h3>
+  <p>Google&#x27;s Gemini 4 Neon swarm built a 100,000-cell picture in Google Sheets with no images or Apps Script, but using spreadsheets instead.</p>
+  <div class="src"><b>TechRadar</b> &nbsp;·&nbsp; just now</div>
+</article>
+<article class="story">
+  <span class="kicker">Cybersecurity</span>
+  <h3><a href="https://www.techradar.com/pro/security/new-balance-japan-data-breach-spills-data-on-3-7-million-customers" target="_blank" rel="noopener">New Balance Japan data breach spills data on 3.7 million customers</a></h3>
+  <p>The company lost hashed emails of 120,000 users, but claims they cannot be decrypted.</p>
+  <div class="src"><b>TechRadar</b> &nbsp;·&nbsp; 2h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Hardware</span>
+  <h3><a href="https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/" target="_blank" rel="noopener">The unfolding Jensen Huang scandal: a timeline</a></h3>
+  <p>Our updated timeline of what&#x27;s occurred since Nvidia co-founder and CEO Jensen Huang&#x27;s resignation and reinstatement.</p>
+  <div class="src"><b>TechCrunch AI</b> &nbsp;·&nbsp; 1h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Software</span>
+  <h3><a href="https://www.infoq.com/news/2026/12/aws-strands-rust-preview/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global" target="_blank" rel="noopener">AWS Strands Team Open Sources Factory Agents for Autonomously Driven Engineering Work</a></h3>
+  <p>AWS’s Strands team has open-sourced Strands Factory, a reference architecture for a software factory built on the Strands Harness and Harness SDK. Arron Bailiss and Murat Kaan Meral describe it as an autonomous agent system for day-to-day engineering work such as triaging issues, reproducing bugs, writing fixes…</p>
+  <div class="src"><b>InfoQ</b> &nbsp;·&nbsp; 5h ago</div>
+</article></div>
+        </section><section class="reveal">
+  <div class="section-head">
+    <h2>AI &amp; Machine Learning</h2><span class="line"></span>
+    <span class="count">05 stories</span>
+  </div>
+  <div class="beat-grid lead-left"><article class="story">
+  <span class="kicker">AI</span>
+  <h3><a href="https://www.techradar.com/pro/yes-this-is-a-real-google-sheet-googles-gemini-4-neon-swarm-turned-one-photo-into-100-000-cells" target="_blank" rel="noopener">&#x27;Yes, this is a real Google Sheet&#x27;: Google&#x27;s Gemini 4 Neon swarm turned one photo into 100,000 cells</a></h3>
+  <p>Google&#x27;s Gemini 4 Neon swarm built a 100,000-cell picture in Google Sheets with no images or Apps Script, but using spreadsheets instead.</p>
+  <div class="src"><b>TechRadar</b> &nbsp;·&nbsp; just now</div>
+</article>
+<article class="story">
+  <span class="kicker">AI</span>
+  <h3><a href="https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/" target="_blank" rel="noopener">You can now use Claude by talking to your Apple Watch</a></h3>
+  <p>A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.</p>
+  <div class="src"><b>TechCrunch AI</b> &nbsp;·&nbsp; 1h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">AI</span>
+  <h3><a href="https://www.techradar.com/pro/quote-of-the-day-by-google-quantum-ai-founder-hartmut-neven-on-recent-quantum-breakthroughs-it-lends-credence-to-the-notion-that-quantum-computation-occurs-in-many-parallel-universes-tying-new-breakthroughs-to-the-multiverse-theory" target="_blank" rel="noopener">Quote of the day by Google Quantum AI founder Hartmut Neven on recent quantum breakthroughs: &quot;It lends credence to the notion that quantum computation occurs in many parallel universes&quot;</a></h3>
+  <p>We&#x27;ve seen plenty of innovations in quantum computing in recent years, but do they really support the multiverse theory?</p>
+  <div class="src"><b>TechRadar</b> &nbsp;·&nbsp; 1h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">AI</span>
+  <h3><a href="https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers" target="_blank" rel="noopener">Congress passed a giant infrastructure bill</a></h3>
+  <p>A sweeping bill that overhauls how the US builds energy infrastructure just cleared the House, and President Donald Trump is expected to sign it into law. The Bipartisan American Affordability and Jobs Act (BAAJA) is designed to fast-track power projects - including those for energy-hungry AI data centers - and curb…</p>
+  <div class="src"><b>The Verge</b> &nbsp;·&nbsp; 1h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">AI</span>
+  <h3><a href="https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill" target="_blank" rel="noopener">Jensen Huang’s congressional gauntlet is just getting started</a></h3>
+  <p>Nvidia&#x27;s newly reinstated CEO Jensen Huang began a blockbuster week on Capitol Hill in chaos. As he entered the Rayburn House Office Building, he was quickly swarmed by reporters lining the hall and waiting for his arrival, shouting questions about the company&#x27;s compliance with AI chip export controls and national…</p>
+  <div class="src"><b>The Verge</b> &nbsp;·&nbsp; 2h ago</div>
+</article></div>
+</section>
+<section class="reveal">
+  <div class="section-head">
+    <h2>Cybersecurity</h2><span class="line"></span>
+    <span class="count">05 stories</span>
+  </div>
+  <div class="beat-grid"><article class="story">
+  <span class="kicker">Cybersecurity</span>
+  <h3><a href="https://www.techradar.com/pro/security/new-balance-japan-data-breach-spills-data-on-3-7-million-customers" target="_blank" rel="noopener">New Balance Japan data breach spills data on 3.7 million customers</a></h3>
+  <p>The company lost hashed emails of 120,000 users, but claims they cannot be decrypted.</p>
+  <div class="src"><b>TechRadar</b> &nbsp;·&nbsp; 2h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Cybersecurity</span>
+  <h3><a href="https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/" target="_blank" rel="noopener">Docker Sandboxes bug could leak AI API keys via malicious updates</a></h3>
+  <p>A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers&#x27; API keys to an attacker distributing malicious updates to third-party agent kits. [...]</p>
+  <div class="src"><b>BleepingComputer</b> &nbsp;·&nbsp; 2h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Cybersecurity</span>
+  <h3><a href="https://www.engadget.com/2332757/hackers-breached-a-canadian-government-permit-system/" target="_blank" rel="noopener">Hackers breached a Canadian government permit system</a></h3>
+  <p>The Global Affairs Canada platform handles permissions for military goods and tech.</p>
+  <div class="src"><b>Engadget</b> &nbsp;·&nbsp; 5h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Cybersecurity</span>
+  <h3><a href="https://www.techradar.com/pro/security/runescape-developer-jagex-reveals-data-breach-tells-users-to-change-their-passwords-immediately" target="_blank" rel="noopener">RuneScape developer Jagex reveals data breach, tells users to change their passwords immediately</a></h3>
+  <p>Servers were temporarily offline, but Jagex did not elaborate on the breach.</p>
+  <div class="src"><b>TechRadar</b> &nbsp;·&nbsp; 5h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Cybersecurity</span>
+  <h3><a href="https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/" target="_blank" rel="noopener">Canada says AI-driven attack breached its export permit system</a></h3>
+  <p>Canada&#x27;s federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]</p>
+  <div class="src"><b>BleepingComputer</b> &nbsp;·&nbsp; 6h ago</div>
+</article></div>
+</section>
+<section class="reveal">
+  <div class="section-head">
+    <h2>Hardware &amp; Chips</h2><span class="line"></span>
+    <span class="count">05 stories</span>
+  </div>
+  <div class="beat-grid lead-left"><article class="story">
+  <span class="kicker">Hardware</span>
+  <h3><a href="https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/" target="_blank" rel="noopener">The unfolding Jensen Huang scandal: a timeline</a></h3>
+  <p>Our updated timeline of what&#x27;s occurred since Nvidia co-founder and CEO Jensen Huang&#x27;s resignation and reinstatement.</p>
+  <div class="src"><b>TechCrunch AI</b> &nbsp;·&nbsp; 1h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Hardware</span>
+  <h3><a href="https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/" target="_blank" rel="noopener">SpaceX is planning to launch $19 billion of chips into space every year</a></h3>
+  <p>SpaceX and Nvidia revealed the chip configuration for Elon Musk&#x27;s future Starmind constellation.</p>
+  <div class="src"><b>TechCrunch AI</b> &nbsp;·&nbsp; 3h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Hardware</span>
+  <h3><a href="https://www.tomshardware.com/pc-components/motherboards/msi-teases-new-z990-motherboard-ahead-of-intel-nova-lake-cpu-reveal-confirming-lga-1954-branding-motherboard-showcases-2l-ilm-double-cpu-retention-arm-design" target="_blank" rel="noopener">MSI teases new Z990 motherboard ahead of Intel Nova Lake CPU reveal, confirming LGA 1954 branding</a></h3>
+  <p>MSI teased its MAG Z990 TOMAHAWK WIFI7, with a bonus teaser within the video of a TOMAHAWK TI in white.</p>
+  <div class="src"><b>Tom&#x27;s Hardware</b> &nbsp;·&nbsp; 3h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Hardware</span>
+  <h3><a href="https://www.theregister.com/off-prem/2026/12/01/nvidia-signs-on-to-elon-musks-space-datacenter-pipe-dream/5313789" target="_blank" rel="noopener">Nvidia signs on to Elon Musk’s space datacenter pipe dream</a></h3>
+  <p>Getting GPUs into orbit may be the easy part</p>
+  <div class="src"><b>The Register</b> &nbsp;·&nbsp; 3h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Hardware</span>
+  <h3><a href="https://www.tomshardware.com/pc-components/cpus/amd-launches-new-ryzen-8000-apus-for-the-am5-socket-ryzen-7-8695g-includes-eight-zen-4-cores-radeon-780m-igpu-and-npu" target="_blank" rel="noopener">AMD launches new Ryzen 8000 APUs for the AM5 socket</a></h3>
+  <p>AMD is expanding its Ryzen 8000 lineup with several new APU models that add an NPU to socketed, desktop processors.</p>
+  <div class="src"><b>Tom&#x27;s Hardware</b> &nbsp;·&nbsp; 3h ago</div>
+</article></div>
+</section>
+<section class="reveal">
+  <div class="section-head">
+    <h2>Software &amp; Dev</h2><span class="line"></span>
+    <span class="count">05 stories</span>
+  </div>
+  <div class="beat-grid"><article class="story">
+  <span class="kicker">Software</span>
+  <h3><a href="https://www.infoq.com/news/2026/12/aws-strands-rust-preview/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global" target="_blank" rel="noopener">AWS Strands Team Open Sources Factory Agents for Autonomously Driven Engineering Work</a></h3>
+  <p>AWS’s Strands team has open-sourced Strands Factory, a reference architecture for a software factory built on the Strands Harness and Harness SDK. Arron Bailiss and Murat Kaan Meral describe it as an autonomous agent system for day-to-day engineering work such as triaging issues, reproducing bugs, writing fixes…</p>
+  <div class="src"><b>InfoQ</b> &nbsp;·&nbsp; 5h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Software</span>
+  <h3><a href="https://www.theregister.com/ai-and-ml/2026/12/01/aws-presents-a-new-way-to-rein-in-rogue-agents/5313531" target="_blank" rel="noopener">AWS presents a new way to rein in rogue agents</a></h3>
+  <p>&#x27;Greenlight&#x27; uses automated reasoning and other techniques to define more precisely what agents can and cannot do, and then ensure they stick to the rules</p>
+  <div class="src"><b>The Register</b> &nbsp;·&nbsp; 8h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Software</span>
+  <h3><a href="https://www.theregister.com/networks/2026/12/01/bt-payments-site-still-offline-after-days-long-down-time/5313669" target="_blank" rel="noopener">BT payments site still offline after days-long down time</a></h3>
+  <p>Business customers unable to pay online while telecom giant&#x27;s payment portal is unavailable for unspecified reasons</p>
+  <div class="src"><b>The Register</b> &nbsp;·&nbsp; 9h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Software</span>
+  <h3><a href="https://www.theregister.com/cyber-crime/2026/12/01/iran-linked-crew-takes-aim-at-us-waterworks-britains-energy-sector/5313622" target="_blank" rel="noopener">Iran-linked crew takes aim at US waterworks, Britain&#x27;s energy sector</a></h3>
+  <p>CyberAv3ngers graduates from defacing industrial equipment to meddling with safety controls</p>
+  <div class="src"><b>The Register</b> &nbsp;·&nbsp; 10h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Software</span>
+  <h3><a href="https://www.theregister.com/security/2026/12/01/raspberry-pi-moves-to-daily-os-images-in-the-name-of-security/5313625" target="_blank" rel="noopener">Raspberry Pi moves to daily OS images in the name of security</a></h3>
+  <p>Standard desktop edition drops preinstalled browsers, offering Chromium or Firefox during first boot</p>
+  <div class="src"><b>The Register</b> &nbsp;·&nbsp; 10h ago</div>
+</article></div>
+</section>
+<section class="reveal">
+  <div class="section-head">
+    <h2>Business &amp; Big Tech</h2><span class="line"></span>
+    <span class="count">04 stories</span>
+  </div>
+  <div class="beat-grid lead-left"><article class="story">
+  <span class="kicker">Business</span>
+  <h3><a href="https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/" target="_blank" rel="noopener">Tariffs and taxes push battery prices up, but maybe not for long</a></h3>
+  <p>Lithium-ion battery prices rose 5% this year, but they&#x27;re still down 92% since 2010, a trend that has reshaped energy markets worldwide.</p>
+  <div class="src"><b>TechCrunch</b> &nbsp;·&nbsp; 1h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Business</span>
+  <h3><a href="https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/" target="_blank" rel="noopener">FAA&#x27;s root cause analysis of nationwide ground stop may neglect bigger problem</a></h3>
+  <p>The FAA head flagged a tech issue without committing to a better process.</p>
+  <div class="src"><b>Ars Technica</b> &nbsp;·&nbsp; 2h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Business</span>
+  <h3><a href="https://techcrunch.com/2026/12/01/bolt-moves-in-as-bird-pulls-scooters-from-dozens-of-cities/" target="_blank" rel="noopener">Bolt moves in as Bird pulls scooters from dozens of cities</a></h3>
+  <p>Bolt, the Estonian transportation company, appears to be stepping in and taking over some of Bird&#x27;s permits in several U.S. cities.</p>
+  <div class="src"><b>TechCrunch</b> &nbsp;·&nbsp; 3h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Business</span>
+  <h3><a href="https://www.theverge.com/entertainment/1048429/best-buy-physical-movies-films-stores" target="_blank" rel="noopener">Best Buy is selling physical movies in stores again</a></h3>
+  <p>After dropping physical movies from its stores in 2024, Best Buy is selling them from its retail locations once again, as reported by Media Play News. In November, Ars Technica reported that Best Buy had started selling Blu-ray films like The Odyssey on its website and in its stores, and Best Buy CEO Jason Bonfig […]</p>
+  <div class="src"><b>The Verge</b> &nbsp;·&nbsp; 3h ago</div>
+</article></div>
+</section>
+<section class="reveal">
+  <div class="section-head">
+    <h2>Gadgets &amp; Consumer</h2><span class="line"></span>
+    <span class="count">05 stories</span>
+  </div>
+  <div class="beat-grid"><article class="story">
+  <span class="kicker">Gadgets</span>
+  <h3><a href="https://www.engadget.com/2329616/fitbit-apple-watch-sleep-tracker-accuracy-study/" target="_blank" rel="noopener">The accuracy of Fitbit, Apple Watch and other sleep trackers might surprise you</a></h3>
+  <p>Wondering if your Fitbit or Apple Watch is giving you good sleep data? Here&#x27;s how wearables compare with clinical sleep studies and when their numbers matter.</p>
+  <div class="src"><b>Engadget</b> &nbsp;·&nbsp; just now</div>
+</article>
+<article class="story">
+  <span class="kicker">Gadgets</span>
+  <h3><a href="https://www.engadget.com/2329615/purpose-of-three-dots-on-back-ipad/" target="_blank" rel="noopener">What is the purpose of the three dots on the back of your iPad?</a></h3>
+  <p>Your iPad has a hidden feature in plain sight. Learn what the three dots on the back are for and why Apple keeps including them on new models.</p>
+  <div class="src"><b>Engadget</b> &nbsp;·&nbsp; 1h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Gadgets</span>
+  <h3><a href="https://www.engadget.com/2329614/apple-tv-4k-blinking-white-light-meaning/" target="_blank" rel="noopener">What the blinking white light means on your Apple TV 4K</a></h3>
+  <p>A blinking white light on your Apple TV 4K can be harmless or a sign of trouble. Here&#x27;s how to read it and what to try when your box stalls.</p>
+  <div class="src"><b>Engadget</b> &nbsp;·&nbsp; 1h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Gadgets</span>
+  <h3><a href="https://www.techradar.com/pro/get-the-homrelexa-cloud-wide-seat-office-chair-for-99-99-at-amazon-a-versatile-sub-usd-100-chair-built-for-hip-openers-between-calls" target="_blank" rel="noopener">This $100 wide-seat office chair is designed for everyone who prefers to sit cross-legged at work</a></h3>
+  <p>The armless office chair is $100 at Amazon. Broad enough for sitting cross-legged or kneeling, it&#x27;s ideal for remote workers who hate sitting still.</p>
+  <div class="src"><b>TechRadar</b> &nbsp;·&nbsp; 2h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Gadgets</span>
+  <h3><a href="https://www.theverge.com/tech/1048365/meta-irl-local-events-app" target="_blank" rel="noopener">Meta is launching a new app to help you find local events</a></h3>
+  <p>Meta is working on a new app called IRL that&#x27;s designed to help you find local events you might be interested in and ones that are popular with your friends, as spotted by Matt Navarra. It will be available on iOS and on Android, and it already has an App Store listing that includes an […]</p>
+  <div class="src"><b>The Verge</b> &nbsp;·&nbsp; 4h ago</div>
+</article></div>
+</section><footer class="colophon">
+      <b>THE BITSTREAM</b> is compiled automatically by an RSS-crawling agent.
+      Every headline links to its original publisher; summaries are condensed from
+      each outlet's own feed. Built 2026-12-02 00:56.
+      <div class="sources-list"><b>Wire sources &nbsp;·&nbsp;</b> AnandTech, Ars Technica, Ars Technica Tech, BleepingComputer, Dark Reading, Engadget, GitHub Blog, InfoQ, Krebs on Security, MIT Tech Review, TechCrunch, TechCrunch AI, TechRadar, The Hacker News, The Register, The Verge, Tom&#x27;s Hardware, VentureBeat AI</div>
+    </footer></main></body></html>
