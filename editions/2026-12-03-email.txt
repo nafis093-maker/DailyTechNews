@@ -1,0 +1,40 @@
+Subject: THE BITSTREAM — IT Daily, Thu Dec 03, 2026 (168 stories)
+
+Good morning,
+
+Today's IT briefing — 168 stories across 6 beats. Full edition (with working links) attached as PDF.
+
+LEAD — Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems
+A pro-Iranian group has been linked to a "sustained campaign" targeting internet-exposed industrial control systems (ICS) spanning water, wastewater, and energy organizations in the U.S. and the U.K. The activity has been attributed to a temporary state-backed threat cluster Palo Alto Networks Unit 42 tracks as…  (The Hacker News)
+
+AI & MACHINE LEARNING
+  • 'Protecting US national security and advancing US technological leadership are core priorities for NVIDIA': Nvidia CEO Jensen Huang unveils new push to boost US national security compliance, including forcing non-US neoclouds to deploy verification tool (TechRadar)
+  • Google ordered to stop new AI data center after building without a permit — and this isn't the first strike (TechRadar)
+  • OpenAI reverses Cursor cutoff after new deal with SpaceX (TechCrunch AI)
+
+CYBERSECURITY
+  • Osaic Wealth data breach impacts personal info of 3.3 million people (BleepingComputer)
+  • Experts warn Microsoft Store infiltrated by fake 2FA and AI apps to hide malware (TechRadar)
+  • Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats (Dark Reading)
+
+HARDWARE & CHIPS
+  • Zoho stops training developers because it doesn’t think they’ll get jobs (The Register)
+  • Nvidia’s head lawyer just made Jensen Huang look even worse (The Verge)
+  • Nvidia is throwing its weight behind a new start-up promising a chiller-free data center cooling system (TechRadar)
+
+SOFTWARE & DEV
+  • Tech CEO pulls ‘disrespectful and hurtful’ post about mass sackings (The Register)
+  • NSA pushes post-quantum cryptography, but quantum computers not the cause (The Register)
+  • AWS Context Goes Generally Available With Free Shared Graphs for Business Agents (InfoQ)
+
+BUSINESS & BIG TECH
+  • Tiger Global in talks to back India’s BharatPe at a steep valuation cut (TechCrunch)
+  • GameStop is auctioning off the ‘Game Informer Vault’ (The Verge)
+  • Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed (TechCrunch)
+
+GADGETS & CONSUMER
+  • 'Make them see what isn't there': A Ukrainian veteran just unveiled Mockingbird, an RF decoy system that projects fake radar fields, phantom armor columns, and false UAV positions up to 100 km away (TechRadar)
+  • GTA 6 dev says its complex world design is ‘like this big machine is always running even when players aren’t there’ — ‘Our gang compounds have a complex drug network we’ve fully mapped out’ (TechRadar)
+  • The iPhone Duo might have more hinge issues (The Verge)
+
+— THE BITSTREAM, auto-compiled 2026-12-03 06:03
