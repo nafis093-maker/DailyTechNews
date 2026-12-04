@@ -1,0 +1,40 @@
+Subject: THE BITSTREAM — IT Daily, Fri Dec 04, 2026 (196 stories)
+
+Good morning,
+
+Today's IT briefing — 196 stories across 6 beats. Full edition (with working links) attached as PDF.
+
+LEAD — The Download: Air-breathing satellites and AI’s drug industry takeover
+This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s…  (MIT Tech Review)
+
+AI & MACHINE LEARNING
+  • The biggest obstacle to runaway AI is paying for compute (TechCrunch AI)
+  • 32-year-old 1994 Jeep Cherokee transformed into an AI-controlled car with Claude-designed central computer (Tom's Hardware)
+  • CircleCI Expands Smarter Testing to Reduce CI/CD Costs and Accelerate AI-Driven Development (InfoQ)
+
+CYBERSECURITY
+  • With revamped onboarding, classic rewards and a lower Ranked barrier, Ubisoft Montreal explains why Season 4 is the best time to finally breach Rainbow Six Siege’s notoriously steep learning curve (TechRadar)
+  • DoorDash systems were hacked using ‘automated AI tools’ (The Verge)
+  • OpenEMR healthcare software bugs exploited for credential theft (BleepingComputer)
+
+HARDWARE & CHIPS
+  • Enterprise SSD roadmaps examined: who has dated 512TB drives and 100 million IOPS (Tom's Hardware)
+  • UALink adopters drop the technology as Marvell cancels native UALink switches — ‘as they say in the networking business, Ethernet always wins’ says CEO during earnings call (Tom's Hardware)
+  • Project Gutenberg stuck offline after vandal turns book pages into smut link farm (The Register)
+
+SOFTWARE & DEV
+  • NASA contractor's $2,000 lunar rover wheel deal could buy him ten years (The Register)
+  • Eurocops crack cash-cleaning platform used by Conti, Trickbot, arrest 4 (The Register)
+  • Microsoft techie recreates 365 companion apps destined for the Redmond scrapheap (The Register)
+
+BUSINESS & BIG TECH
+  • The Kindle is finally a great gadget (The Verge)
+  • Valve’s canceled indie showcase has left some developers scrambling (The Verge)
+  • Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive (Ars Technica)
+
+GADGETS & CONSUMER
+  • Samsung Odyssey G8 6K review: When more pixels don't make for a better gaming monitor (Engadget)
+  • LG's 32-inch UltraFine Evo 32U990A-S 6K monitor with Thunderbolt 5 drops $700 to $1,300 (TechRadar)
+  • Windows 11 update packs a nasty boot failure bug — here's how to avoid it (TechRadar)
+
+— THE BITSTREAM, auto-compiled 2026-12-04 14:13
