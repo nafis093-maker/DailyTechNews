@@ -1,0 +1,40 @@
+Subject: THE BITSTREAM — IT Daily, Sat Dec 05, 2026 (147 stories)
+
+Good morning,
+
+Today's IT briefing — 147 stories across 6 beats. Full edition (with working links) attached as PDF.
+
+LEAD — Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns
+Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page…  (The Hacker News)
+
+AI & MACHINE LEARNING
+  • The return of Cheese Grater: cheeky startup recycles old GPUs into 'personal AI inference station' using Apple's iconic Mac Pro chassis (TechRadar)
+  • How to access the redesigned ChatGPT app (Engadget)
+  • Car owner uses Claude to diagnose car problem from 2-minute audio recording (Tom's Hardware)
+
+CYBERSECURITY
+  • CTM360: Fake Google Play and App Store pages push casino scams (BleepingComputer)
+  • Hackers build zero-click attacks in Microsoft Copilot — new ReLeak campaign looks to steal data from victims (TechRadar)
+  • The State of Cybersecurity in the Age of AI (The Hacker News)
+
+HARDWARE & CHIPS
+  • Dev revamps 45-year-old DOS and Windows 3.1 with drivers that support modern audio, disks, and USB (Tom's Hardware)
+  • China’s ‘scientific’ satellite reportedly tried to shoot down a ground-launched missile with a projectile shot from space (Tom's Hardware)
+  • Score a 3D printer for as low as $199 before the holidays, thanks to these huge winter sale discounts (Tom's Hardware)
+
+SOFTWARE & DEV
+  • Excel world title changes hands with less than a minute on the clock (The Register)
+  • In-flight entertainment chickens out halfway to Doha (The Register)
+  • Cloudflare Adopts QuePaxa, a Leaderless Consensus Algorithm (InfoQ)
+
+BUSINESS & BIG TECH
+  • A great new app for saving almost anything (The Verge)
+  • Yo is back to remind us of a time when the internet was fun (TechCrunch)
+  • India gives global startup investors a clearer tax playbook after Tiger Global setback (TechCrunch)
+
+GADGETS & CONSUMER
+  • Traveling Soon? Here's How to Set Up a TSA Digital ID on Android (Engadget)
+  • China proposes limits on 'excessive emotional companionship' for robots (TechRadar)
+  • This tool lets you know if your local police department uses Flock cameras (Engadget)
+
+— THE BITSTREAM, auto-compiled 2026-12-05 15:03
