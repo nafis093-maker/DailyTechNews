@@ -1,0 +1,40 @@
+Subject: THE BITSTREAM — IT Daily, Sun Dec 06, 2026 (76 stories)
+
+Good morning,
+
+Today's IT briefing — 76 stories across 6 beats. Full edition (with working links) attached as PDF.
+
+LEAD — There are too many yearly app recaps
+This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on tech trends, follow Emma Roth. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepback here. How it started Although many people associate year-end app recaps with Spotify, the trend…  (The Verge)
+
+AI & MACHINE LEARNING
+  • Slouch Task One review: A slim-line model that perches between task seat and full-blown ergonomic office chair (TechRadar)
+  • Nvidia reveals an all-new Kyber Galaxy space data center AI system, set to launch with SpaceX in 2027 (TechRadar)
+  • OpenAI and Anthropic found ‘weaknesses’ in internet cryptography (The Verge)
+
+CYBERSECURITY
+  • Mixpanel discloses new security breach impacting customers (BleepingComputer)
+  • OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’ (TechCrunch AI)
+  • FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure (The Hacker News)
+
+HARDWARE & CHIPS
+  • Wrist-mounted radar turns your forearm into a multi-finger, force-sensitive trackpad (Tom's Hardware)
+  • Steam game lets you build your own GPU from scratch (Tom's Hardware)
+  • Homemade Pentium Pro-class PC released for Xilinx FPGA users (Tom's Hardware)
+
+SOFTWARE & DEV
+  • Lisp machines refuse to stay consigned to the parentheses of history (The Register)
+  • Excel world title changes hands with less than a minute on the clock (The Register)
+  • In-flight entertainment chickens out halfway to Doha (The Register)
+
+BUSINESS & BIG TECH
+  • Steam's canceled Next Fest leaves indie developers scrambling to survive (Ars Technica)
+  • Yo, one of the most pointless apps ever, is back (The Verge)
+  • US official: China tested a new kind of space weapon nobody else has (Ars Technica)
+
+GADGETS & CONSUMER
+  • Is your old Kindle still getting updates? Here's how to check (Engadget)
+  • How to properly clean a keyboard (Engadget)
+  • Framework’s Laptop 12 is still flawed but it’s more fun with Linux (The Verge)
+
+— THE BITSTREAM, auto-compiled 2026-12-06 15:04
