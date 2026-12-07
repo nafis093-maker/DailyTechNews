@@ -1,0 +1,399 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>THE BITSTREAM — Monday, December 7, 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,700;9..144,900&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f4efe3; --paper-2:#ece5d4; --panel:#f9f5ec;
+  --ink:#1b1714; --ink-2:#5a5147; --ink-3:#8a7f70;
+  --accent:#bf3b1c; --accent-2:#16433b;
+  --rule:#d8cdb6; --rule-strong:#1b1714;
+  --backdrop:#26221d;
+  --serif:"Newsreader",Georgia,serif;
+  --display:"Fraunces","Newsreader",Georgia,serif;
+  --mono:"Space Mono",ui-monospace,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{
+  background:var(--backdrop);
+  font-family:var(--serif);color:var(--ink);
+  line-height:1.55;padding:28px 16px;
+  background-image:radial-gradient(circle at 20% 0,rgba(255,255,255,.04),transparent 60%);
+}
+.page{
+  max-width:1180px;margin:0 auto;background:var(--paper);
+  padding:clamp(22px,4vw,60px);
+  box-shadow:0 30px 80px rgba(0,0,0,.5),0 2px 0 rgba(0,0,0,.2);
+  position:relative;
+  background-image:
+    repeating-linear-gradient(0deg,rgba(120,100,70,.022) 0 1px,transparent 1px 3px),
+    radial-gradient(circle at 80% 10%,rgba(191,59,28,.04),transparent 45%);
+}
+a{color:inherit;text-decoration:none}
+
+/* ---- folio bar ---- */
+.folio{
+  display:flex;justify-content:space-between;align-items:center;
+  font-family:var(--mono);font-size:11px;letter-spacing:.18em;
+  text-transform:uppercase;color:var(--ink-2);
+  border-bottom:1px solid var(--rule);padding-bottom:10px;flex-wrap:wrap;gap:6px;
+}
+.folio .dot{color:var(--accent)}
+
+/* ---- masthead ---- */
+.masthead{text-align:center;padding:30px 0 16px;border-bottom:3px double var(--rule-strong)}
+.masthead h1{
+  font-family:var(--display);font-weight:900;
+  font-size:clamp(44px,11vw,128px);line-height:.9;letter-spacing:-.02em;
+  font-optical-sizing:auto;
+}
+.masthead .tag{
+  font-family:var(--mono);font-size:11px;letter-spacing:.32em;text-transform:uppercase;
+  color:var(--ink-2);margin-top:16px;
+}
+.dateline{
+  display:flex;justify-content:center;gap:22px;flex-wrap:wrap;
+  font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--ink-2);margin-top:14px;border-top:1px solid var(--rule);padding-top:12px;
+}
+
+/* ---- kickers ---- */
+.kicker{
+  font-family:var(--mono);font-size:11px;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--accent);font-weight:700;display:inline-block;
+}
+.section-head{
+  display:flex;align-items:center;gap:16px;margin:46px 0 22px;
+}
+.section-head h2{
+  font-family:var(--mono);font-size:13px;letter-spacing:.28em;text-transform:uppercase;
+  white-space:nowrap;color:var(--ink);font-weight:700;
+}
+.section-head .line{flex:1;height:1px;background:var(--rule-strong)}
+.section-head .count{font-family:var(--mono);font-size:11px;color:var(--ink-3);letter-spacing:.1em}
+
+/* ---- lead ---- */
+.lead{padding:34px 0 8px;border-bottom:1px solid var(--rule)}
+.lead .kicker{margin-bottom:14px}
+.lead h2{
+  font-family:var(--display);font-weight:800;letter-spacing:-.015em;
+  font-size:clamp(30px,5.4vw,62px);line-height:1.02;margin-bottom:18px;
+}
+.lead h2 a{background-image:linear-gradient(var(--accent),var(--accent));
+  background-size:0% 2px;background-repeat:no-repeat;background-position:0 100%;
+  transition:background-size .3s ease}
+.lead h2 a:hover{background-size:100% 2px}
+.lead .dek{font-size:clamp(17px,2.2vw,22px);color:var(--ink-2);
+  font-style:italic;max-width:60ch;margin-bottom:18px}
+.lead .body{columns:2;column-gap:42px;font-size:16px}
+.lead .body p{margin-bottom:12px;break-inside:avoid}
+.lead .body p:first-child::first-letter{
+  font-family:var(--display);font-weight:900;float:left;font-size:74px;
+  line-height:.72;padding:6px 10px 0 0;color:var(--accent)}
+.byline{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--ink-3);margin-top:14px}
+.byline a{border-bottom:1px solid var(--accent);color:var(--accent)}
+
+/* ---- grids ---- */
+.frontpage{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.frontpage .story{padding:20px;border-right:1px solid var(--rule)}
+.frontpage .story:last-child{border-right:none}
+.beat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px 32px}
+
+.story .kicker{font-size:10px;margin-bottom:9px}
+.story h3{font-family:var(--display);font-weight:700;font-size:21px;
+  line-height:1.12;letter-spacing:-.01em;margin-bottom:8px}
+.story h3 a{background-image:linear-gradient(var(--ink),var(--ink));
+  background-size:0% 1px;background-repeat:no-repeat;background-position:0 100%;
+  transition:background-size .3s ease}
+.story h3 a:hover{background-size:100% 1px}
+.story p{font-size:14.5px;color:var(--ink-2);margin-bottom:10px}
+.story .src{font-family:var(--mono);font-size:10px;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--ink-3)}
+.story .src b{color:var(--accent);font-weight:700}
+
+/* a few editorial 2-col beats get a leading wide story */
+.beat-grid.lead-left{grid-template-columns:1.6fr 1fr 1fr}
+
+/* ---- colophon ---- */
+.colophon{margin-top:54px;border-top:3px double var(--rule-strong);padding-top:20px;
+  font-family:var(--mono);font-size:11px;letter-spacing:.08em;color:var(--ink-3);
+  line-height:1.7}
+.colophon b{color:var(--ink)}
+.sources-list{margin-top:8px;color:var(--ink-2)}
+
+/* ---- entrance animation ---- */
+.reveal{opacity:0;transform:translateY(14px);animation:rise .7s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes rise{to{opacity:1;transform:none}}
+
+@media(max-width:880px){
+  .frontpage{grid-template-columns:repeat(2,1fr)}
+  .frontpage .story:nth-child(2n){border-right:none}
+  .beat-grid,.beat-grid.lead-left{grid-template-columns:1fr 1fr}
+  .lead .body{columns:1}
+}
+@media(max-width:560px){
+  .frontpage,.beat-grid,.beat-grid.lead-left{grid-template-columns:1fr}
+  .frontpage .story{border-right:none;border-bottom:1px solid var(--rule)}
+}
+</style></head><body><main class="page"><div class="folio">
+      <span>Monday, December 7, 2026</span>
+      <span>Vol. I <span class="dot">·</span> No. 190</span>
+      <span>144 stories <span class="dot">·</span> 18 sources</span>
+    </div><header class="masthead reveal">
+      <h1>THE BITSTREAM</h1>
+      <div class="tag">An IT &amp; Technology Daily — automatically compiled</div>
+      <div class="dateline">
+        <span>Auto-compiled edition</span><span>Tech wire</span>
+        <span>Monday, December 7, 2026</span>
+      </div>
+    </header><section class="lead reveal" style="animation-delay:.05s">
+  <span class="kicker">Lead Story &nbsp;·&nbsp; Business &amp; Big Tech</span>
+  <h2><a href="https://www.theverge.com/news/1051349/xbox-account-google-apple-support-sign-in" target="_blank" rel="noopener">Xbox now lets you sign in with a Google or Apple account</a></h2>
+  <div class="body"><p>Xbox is making it easier to create a profile without having to register and use a Microsoft account. Starting this week, a new option to use an existing</p><p>Apple or Google account is being enabled, letting you create and sign in to an Xbox profile without having to create or use a Microsoft account. &quot;Eligible […]</p></div>
+  <div class="byline">Filed by <a href="https://www.theverge.com/news/1051349/xbox-account-google-apple-support-sign-in" target="_blank" rel="noopener">The Verge</a>
+     &nbsp;·&nbsp; just now &nbsp;·&nbsp; theverge.com</div>
+</section><section class="reveal">
+          <div class="section-head"><h2>The Front Page</h2><span class="line"></span></div>
+          <div class="frontpage"><article class="story">
+  <span class="kicker">AI</span>
+  <h3><a href="https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/" target="_blank" rel="noopener">Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious</a></h3>
+  <p>Admission highlights how Steam&#x27;s AI disclosure rules can be insufficient.</p>
+  <div class="src"><b>Ars Technica</b> &nbsp;·&nbsp; just now</div>
+</article>
+<article class="story">
+  <span class="kicker">Cybersecurity</span>
+  <h3><a href="https://www.techradar.com/pro/security/microsoft-warns-exchange-server-zero-day-now-being-exploited-in-cyberattacks-so-be-on-your-guard" target="_blank" rel="noopener">Microsoft warns Exchange Server zero-day now being exploited in cyberattacks, so be on your guard</a></h3>
+  <p>Microsoft says a patch is currently in the works, but mitigations are available.</p>
+  <div class="src"><b>TechRadar</b> &nbsp;·&nbsp; 1h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Hardware</span>
+  <h3><a href="https://www.tomshardware.com/laptops/ultrabooks-ultraportables/hp-omnibook-5-review" target="_blank" rel="noopener">HP OmniBook 5 review: Vibrant 14-inch OLED display and 19+ hours of battery life in a 2.6-pound package</a></h3>
+  <p>With a colorful OLED display, long battery life, and respectable performance, the OmniBook 5 is a credible entry in the $700 to $900 ultraportable field.</p>
+  <div class="src"><b>Tom&#x27;s Hardware</b> &nbsp;·&nbsp; 2h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Software</span>
+  <h3><a href="https://www.theregister.com/security/2026/12/07/doordash-data-haul-tops-273m-email-addresses/5314992" target="_blank" rel="noopener">DoorDash data haul tops 273M email addresses</a></h3>
+  <p>Some customers say Have I Been Pwned delivered their first warning, despite company&#x27;s notification assurances</p>
+  <div class="src"><b>The Register</b> &nbsp;·&nbsp; just now</div>
+</article></div>
+        </section><section class="reveal">
+  <div class="section-head">
+    <h2>AI &amp; Machine Learning</h2><span class="line"></span>
+    <span class="count">05 stories</span>
+  </div>
+  <div class="beat-grid lead-left"><article class="story">
+  <span class="kicker">AI</span>
+  <h3><a href="https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/" target="_blank" rel="noopener">Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious</a></h3>
+  <p>Admission highlights how Steam&#x27;s AI disclosure rules can be insufficient.</p>
+  <div class="src"><b>Ars Technica</b> &nbsp;·&nbsp; just now</div>
+</article>
+<article class="story">
+  <span class="kicker">AI</span>
+  <h3><a href="https://www.techradar.com/gaming/the-division-2-echoes-of-central-park-composer-thinks-theres-opportunity-for-ai-to-contribute-to-creativity-by-increasing-accessibility-and-opening-new-doors-of-opportunity-for-human-expression-but-thats-where-its-role-in-creativity-should-end" target="_blank" rel="noopener">The Division 2 Echoes of Central Park composer thinks there&#x27;s &#x27;opportunity for AI to contribute to creativity&#x27; by increasing &#x27;accessibility and opening new doors of opportunity for human expression&#x27; but &#x27;that’s where its role in creativity should end&#x27;</a></h3>
+  <p>The Division 2 Echoes of Central Park composer Cody Matthew Johnson has explained why he &quot;takes issue&quot; with generative AI as a replacement for human creativity.</p>
+  <div class="src"><b>TechRadar</b> &nbsp;·&nbsp; just now</div>
+</article>
+<article class="story">
+  <span class="kicker">AI</span>
+  <h3><a href="https://www.techradar.com/televisions/something-has-to-be-done-major-ai-artists-still-arent-being-labelled-as-fakes-on-spotify-apple-music-and-youtube-leaked-report-reveals" target="_blank" rel="noopener">Big AI artists still aren&#x27;t being labeled as fakes on major music streamers</a></h3>
+  <p>A leaked record company report says that big-name streamers are inconsistent when it comes to battling AI-generated slop music.</p>
+  <div class="src"><b>TechRadar</b> &nbsp;·&nbsp; just now</div>
+</article>
+<article class="story">
+  <span class="kicker">AI</span>
+  <h3><a href="https://www.techradar.com/ai-platforms-assistants/etsy-sellers-are-shutting-shops-ahead-of-christmas-to-protest-new-ai-training-rules" target="_blank" rel="noopener">Etsy sellers are leaving the marketplace over new AI training policy</a></h3>
+  <p>Etsy has decided to start training AI models on user data, and many sellers are leaving the platform in protest</p>
+  <div class="src"><b>TechRadar</b> &nbsp;·&nbsp; 1h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">AI</span>
+  <h3><a href="https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/" target="_blank" rel="noopener">Ars Live: How to make sure AI benefits society</a></h3>
+  <p>Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.</p>
+  <div class="src"><b>Ars Technica</b> &nbsp;·&nbsp; 2h ago</div>
+</article></div>
+</section>
+<section class="reveal">
+  <div class="section-head">
+    <h2>Cybersecurity</h2><span class="line"></span>
+    <span class="count">05 stories</span>
+  </div>
+  <div class="beat-grid"><article class="story">
+  <span class="kicker">Cybersecurity</span>
+  <h3><a href="https://www.techradar.com/pro/security/microsoft-warns-exchange-server-zero-day-now-being-exploited-in-cyberattacks-so-be-on-your-guard" target="_blank" rel="noopener">Microsoft warns Exchange Server zero-day now being exploited in cyberattacks, so be on your guard</a></h3>
+  <p>Microsoft says a patch is currently in the works, but mitigations are available.</p>
+  <div class="src"><b>TechRadar</b> &nbsp;·&nbsp; 1h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Cybersecurity</span>
+  <h3><a href="https://www.theregister.com/on-prem/2026/12/07/exchange-gets-another-emergency-workaround-as-attackers-exploit-unpatched-flaw/5314998" target="_blank" rel="noopener">Exchange gets another emergency workaround as attackers exploit unpatched flaw</a></h3>
+  <p>Protection blocks calendar printing, may disrupt inline images, and leaves Internet Explorer sessions exposed</p>
+  <div class="src"><b>The Register</b> &nbsp;·&nbsp; 1h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Cybersecurity</span>
+  <h3><a href="https://www.techradar.com/pro/security/liberty-mutual-investigates-data-breach-after-hackers-claim-to-have-stolen-and-leaked-customer-information" target="_blank" rel="noopener">Liberty Mutual investigates data breach after hackers claim to have stolen and leaked customer information</a></h3>
+  <p>Hundreds of thousands of home photos allegedly leaked on the dark web before customers were notified - by the perpetrators.</p>
+  <div class="src"><b>TechRadar</b> &nbsp;·&nbsp; 1h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Cybersecurity</span>
+  <h3><a href="https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html" target="_blank" rel="noopener">⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More</a></h3>
+  <p>How much can go wrong while you&#x27;re doing everything you&#x27;re supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All feature in this week&#x27;s security news. What&#x27;s worth paying attention to is how…</p>
+  <div class="src"><b>The Hacker News</b> &nbsp;·&nbsp; 2h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Cybersecurity</span>
+  <h3><a href="https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day" target="_blank" rel="noopener">Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw</a></h3>
+  <p>An unpatched vulnerability in on-premises versions of Exchange Server SE allows unauthenticated attackers to hijack users&#x27; Outlook Web Access sessions.</p>
+  <div class="src"><b>Dark Reading</b> &nbsp;·&nbsp; 2h ago</div>
+</article></div>
+</section>
+<section class="reveal">
+  <div class="section-head">
+    <h2>Hardware &amp; Chips</h2><span class="line"></span>
+    <span class="count">05 stories</span>
+  </div>
+  <div class="beat-grid lead-left"><article class="story">
+  <span class="kicker">Hardware</span>
+  <h3><a href="https://www.tomshardware.com/laptops/ultrabooks-ultraportables/hp-omnibook-5-review" target="_blank" rel="noopener">HP OmniBook 5 review: Vibrant 14-inch OLED display and 19+ hours of battery life in a 2.6-pound package</a></h3>
+  <p>With a colorful OLED display, long battery life, and respectable performance, the OmniBook 5 is a credible entry in the $700 to $900 ultraportable field.</p>
+  <div class="src"><b>Tom&#x27;s Hardware</b> &nbsp;·&nbsp; 2h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Hardware</span>
+  <h3><a href="https://www.tomshardware.com/pc-components/dram/micron-taiwan-union-leaders-launch-indefinite-hunger-strike-targeting-taoyuan-city-hall-city-hasnt-recognized-new-cross-site-union-despite-profit-share-agreement-with-workers" target="_blank" rel="noopener">Micron Taiwan union leaders launch indefinite hunger strike targeting Taoyuan City Hall</a></h3>
+  <p>Union leaders for Micron Taiwan are set to begin a hunger strike outside Taoyuan City Hall on Monday due to the lack of a unified union across the country.</p>
+  <div class="src"><b>Tom&#x27;s Hardware</b> &nbsp;·&nbsp; 2h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Hardware</span>
+  <h3><a href="https://www.tomshardware.com/pc-components/liquid-cooling/corsair-pulls-liquid-cooler-from-retail-after-costly-damaging-leaks-highlighted-on-social-media-drips-from-nautilus-ii-aio-estimated-to-have-ruined-usd2-000-of-components-in-one-users-system" target="_blank" rel="noopener">Corsair pulls liquid cooler from retail after costly damaging leaks highlighted on social media</a></h3>
+  <p>Corsair has withdrawn its recently released Nautilus II AIO CPU cooling units from distribution after users reported leaks.</p>
+  <div class="src"><b>Tom&#x27;s Hardware</b> &nbsp;·&nbsp; 3h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Hardware</span>
+  <h3><a href="https://www.techradar.com/pro/upcloud-vps-hosting-review" target="_blank" rel="noopener">UpCloud VPS hosting review</a></h3>
+  <p>UpCloud combines fast VPS with a broader cloud platform. Our server was online in 20 seconds, with stable CPU results, solid SSD performance and fast speeds.</p>
+  <div class="src"><b>TechRadar</b> &nbsp;·&nbsp; 3h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Hardware</span>
+  <h3><a href="https://www.tomshardware.com/tech-industry/space/china-sends-four-mice-with-wireless-brain-computer-interfaces-into-space-ai-aided-tracking-studies-microgravitys-impact-on-sleep-and-stress-for-human-missions" target="_blank" rel="noopener">China sends four mice with wireless brain computer interfaces into space</a></h3>
+  <p>China launched a quartet of mice into space last Wednesday, and two of them fitted with wireless brain computer interfaces.</p>
+  <div class="src"><b>Tom&#x27;s Hardware</b> &nbsp;·&nbsp; 4h ago</div>
+</article></div>
+</section>
+<section class="reveal">
+  <div class="section-head">
+    <h2>Software &amp; Dev</h2><span class="line"></span>
+    <span class="count">05 stories</span>
+  </div>
+  <div class="beat-grid"><article class="story">
+  <span class="kicker">Software</span>
+  <h3><a href="https://www.theregister.com/security/2026/12/07/doordash-data-haul-tops-273m-email-addresses/5314992" target="_blank" rel="noopener">DoorDash data haul tops 273M email addresses</a></h3>
+  <p>Some customers say Have I Been Pwned delivered their first warning, despite company&#x27;s notification assurances</p>
+  <div class="src"><b>The Register</b> &nbsp;·&nbsp; just now</div>
+</article>
+<article class="story">
+  <span class="kicker">Software</span>
+  <h3><a href="https://www.infoq.com/news/2026/12/chrome-154-iframe/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global" target="_blank" rel="noopener">Chrome 154 Introduces frame-sizing CSS Property, Replacing postMessage Hacks for Responsive Iframes</a></h3>
+  <p>Chrome 154 and Edge 154, stable since 22 September 2026, add native responsive iframes through a frame-sizing CSS property and an opt-in meta tag in the embedded page. Reviewers raised security concerns about unscoped opt-in and XSS. Firefox and Safari have not shipped support, so postMessage-based scripts remain…</p>
+  <div class="src"><b>InfoQ</b> &nbsp;·&nbsp; 1h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Software</span>
+  <h3><a href="https://www.theregister.com/security/2026/12/07/ethereum-foundation-flags-bn254-as-insecure-and-urges-tornado-cash-withdrawals/5314941" target="_blank" rel="noopener">Ethereum Foundation flags BN254 as insecure and urges Tornado Cash withdrawals</a></h3>
+  <p>Warning concerns forged proofs that could unlock fraudulent payments, ordinary wallets remain unaffected</p>
+  <div class="src"><b>The Register</b> &nbsp;·&nbsp; 1h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Software</span>
+  <h3><a href="https://www.infoq.com/news/2026/12/jep-546-jdk-28/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global" target="_blank" rel="noopener">JEP 546 Lets ZGC Size Its Own Heap in JDK 28, Behind an Opt-In Flag</a></h3>
+  <p>JEP 546 adds opt-in adaptive heap sizing to ZGC in JDK 28. With -XX:+ZAdaptiveHeapSizing, the collector sizes the heap itself within nearly all of physical memory, tunable via -XX:ZGCIntensity. It supplies the 2 MB initial heap behind JEP 545&#x27;s startup gains. By A N M Bazlur Rahman</p>
+  <div class="src"><b>InfoQ</b> &nbsp;·&nbsp; 2h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Software</span>
+  <h3><a href="https://www.infoq.com/news/2026/12/java-news-roundup-nov30-2026/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global" target="_blank" rel="noopener">Java News Roundup: JDK 28 in Rampdown, JDK 29 Expert Group, MicroProfile, JobRunr, JHipster</a></h3>
+  <p>This week&#x27;s Java roundup for November 30th, 2026, features news highlighting: JDK 28 in Rampdown Phase One; the formation of the JDK 29 Expert Group; point releases of MicroProfile, JobRunr, JHipster, JBang and Apache Camel; and the beta release of Open Liberty 26.0.0.12. By Michael Redlich</p>
+  <div class="src"><b>InfoQ</b> &nbsp;·&nbsp; 2h ago</div>
+</article></div>
+</section>
+<section class="reveal">
+  <div class="section-head">
+    <h2>Business &amp; Big Tech</h2><span class="line"></span>
+    <span class="count">04 stories</span>
+  </div>
+  <div class="beat-grid lead-left"><article class="story">
+  <span class="kicker">Business</span>
+  <h3><a href="https://arstechnica.com/cars/2026/12/f1-in-abu-dhabi-an-unexpectedly-good-race-even-if-the-stakes-were-low/" target="_blank" rel="noopener">F1 in Abu Dhabi: Now no one has to drive these cars again</a></h3>
+  <p>The 2026 season delivered some good racing despite flawed technical regulations.</p>
+  <div class="src"><b>Ars Technica</b> &nbsp;·&nbsp; just now</div>
+</article>
+<article class="story">
+  <span class="kicker">Business</span>
+  <h3><a href="https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/" target="_blank" rel="noopener">The plummeting price of bitcoin has put Trump Media in a difficult spot</a></h3>
+  <p>TMTG borrowed $450 million from Coinbase and Blockchain.com earlier this year, backed by the company&#x27;s bitcoin stockpile. Now, the price of Bitcoin has fallen far enough to trigger a margin call — essentially forcing TMTG to pay up.</p>
+  <div class="src"><b>TechCrunch</b> &nbsp;·&nbsp; 1h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Business</span>
+  <h3><a href="https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/" target="_blank" rel="noopener">Reddit tightens teens’ access to chat, mature content, and more</a></h3>
+  <p>The social platform is disabling teens&#x27; access to public profiles and followers, and will now only allow teens to initiate chat requests and prevent them from receiving requests from other users.</p>
+  <div class="src"><b>TechCrunch</b> &nbsp;·&nbsp; 1h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Business</span>
+  <h3><a href="https://techcrunch.com/2026/12/07/kindle-books-are-getting-their-own-version-of-a-directors-commentary-with-author-notes/" target="_blank" rel="noopener">Kindle books are getting their own version of a director’s commentary with ‘Author Notes’</a></h3>
+  <p>Colleen Hoover is among the authors embracing Kindle’s new Author Notes feature, which offers readers insights into their favorite books.</p>
+  <div class="src"><b>TechCrunch</b> &nbsp;·&nbsp; 1h ago</div>
+</article></div>
+</section>
+<section class="reveal">
+  <div class="section-head">
+    <h2>Gadgets &amp; Consumer</h2><span class="line"></span>
+    <span class="count">05 stories</span>
+  </div>
+  <div class="beat-grid"><article class="story">
+  <span class="kicker">Gadgets</span>
+  <h3><a href="https://www.techradar.com/computing/laptops/samsung-galaxy-book6-review" target="_blank" rel="noopener">Samsung Galaxy Book6 review: A MacBook rival that can&#x27;t beat Apple&#x27;s ecosystem integration</a></h3>
+  <p>The Galaxy Book6 has all the makings of a MacBook killer, but can it truly compete with Apple’s laptops?</p>
+  <div class="src"><b>TechRadar</b> &nbsp;·&nbsp; just now</div>
+</article>
+<article class="story">
+  <span class="kicker">Gadgets</span>
+  <h3><a href="https://www.engadget.com/2338199/the-light-phone-iii-now-has-a-third-party-library-of-apps-and-tools/" target="_blank" rel="noopener">The Light Phone III now has a third-party library of apps and tools</a></h3>
+  <p>This includes an internet radio and NYC subway tracker.</p>
+  <div class="src"><b>Engadget</b> &nbsp;·&nbsp; just now</div>
+</article>
+<article class="story">
+  <span class="kicker">Gadgets</span>
+  <h3><a href="https://www.techradar.com/audio/portable-media-players/this-app-turns-an-old-phone-into-an-audiophile-music-machine-by-replacing-androids-lossy-music-tech" target="_blank" rel="noopener">I tried an app that turn old Android phones into hi-res audio players, and it has a secret weapon</a></h3>
+  <p>If you have an old Android gathering dust, or don&#x27;t want to splash out for a premium digital audio player, then reTONE is one to download.</p>
+  <div class="src"><b>TechRadar</b> &nbsp;·&nbsp; just now</div>
+</article>
+<article class="story">
+  <span class="kicker">Gadgets</span>
+  <h3><a href="https://www.engadget.com/2335331/can-iphone-18-pro-replace-digital-camera/" target="_blank" rel="noopener">Can your iPhone 18 Pro really replace a dedicated digital camera?</a></h3>
+  <p>Apple&#x27;s iPhone 18 Pro can take great shots, but bigger sensors, real glass, and more control mean it&#x27;s still no match over a dedicated camera in skilled hands.</p>
+  <div class="src"><b>Engadget</b> &nbsp;·&nbsp; just now</div>
+</article>
+<article class="story">
+  <span class="kicker">Gadgets</span>
+  <h3><a href="https://www.engadget.com/2335205/what-brown-box-icons-means-on-windows/" target="_blank" rel="noopener">What the little brown box icon means on your Windows files</a></h3>
+  <p>Windows uses all kinds of icons in File Explorer, with one indicating that your cloud files might not be working like you think.</p>
+  <div class="src"><b>Engadget</b> &nbsp;·&nbsp; 1h ago</div>
+</article></div>
+</section><footer class="colophon">
+      <b>THE BITSTREAM</b> is compiled automatically by an RSS-crawling agent.
+      Every headline links to its original publisher; summaries are condensed from
+      each outlet's own feed. Built 2026-12-07 18:13.
+      <div class="sources-list"><b>Wire sources &nbsp;·&nbsp;</b> AnandTech, Ars Technica, Ars Technica Tech, BleepingComputer, Dark Reading, Engadget, GitHub Blog, InfoQ, Krebs on Security, MIT Tech Review, TechCrunch, TechCrunch AI, TechRadar, The Hacker News, The Register, The Verge, Tom&#x27;s Hardware, VentureBeat AI</div>
+    </footer></main></body></html>

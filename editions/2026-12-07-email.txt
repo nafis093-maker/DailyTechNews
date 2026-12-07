@@ -1,0 +1,40 @@
+Subject: THE BITSTREAM — IT Daily, Mon Dec 07, 2026 (144 stories)
+
+Good morning,
+
+Today's IT briefing — 144 stories across 6 beats. Full edition (with working links) attached as PDF.
+
+LEAD — Xbox now lets you sign in with a Google or Apple account
+Xbox is making it easier to create a profile without having to register and use a Microsoft account. Starting this week, a new option to use an existing Apple or Google account is being enabled, letting you create and sign in to an Xbox profile without having to create or use a Microsoft account. "Eligible […]  (The Verge)
+
+AI & MACHINE LEARNING
+  • Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious (Ars Technica)
+  • The Division 2 Echoes of Central Park composer thinks there's 'opportunity for AI to contribute to creativity' by increasing 'accessibility and opening new doors of opportunity for human expression' but 'that’s where its role in creativity should end' (TechRadar)
+  • Big AI artists still aren't being labeled as fakes on major music streamers (TechRadar)
+
+CYBERSECURITY
+  • Microsoft warns Exchange Server zero-day now being exploited in cyberattacks, so be on your guard (TechRadar)
+  • Exchange gets another emergency workaround as attackers exploit unpatched flaw (The Register)
+  • Liberty Mutual investigates data breach after hackers claim to have stolen and leaked customer information (TechRadar)
+
+HARDWARE & CHIPS
+  • HP OmniBook 5 review: Vibrant 14-inch OLED display and 19+ hours of battery life in a 2.6-pound package (Tom's Hardware)
+  • Micron Taiwan union leaders launch indefinite hunger strike targeting Taoyuan City Hall (Tom's Hardware)
+  • Corsair pulls liquid cooler from retail after costly damaging leaks highlighted on social media (Tom's Hardware)
+
+SOFTWARE & DEV
+  • DoorDash data haul tops 273M email addresses (The Register)
+  • Chrome 154 Introduces frame-sizing CSS Property, Replacing postMessage Hacks for Responsive Iframes (InfoQ)
+  • Ethereum Foundation flags BN254 as insecure and urges Tornado Cash withdrawals (The Register)
+
+BUSINESS & BIG TECH
+  • F1 in Abu Dhabi: Now no one has to drive these cars again (Ars Technica)
+  • The plummeting price of bitcoin has put Trump Media in a difficult spot (TechCrunch)
+  • Reddit tightens teens’ access to chat, mature content, and more (TechCrunch)
+
+GADGETS & CONSUMER
+  • Samsung Galaxy Book6 review: A MacBook rival that can't beat Apple's ecosystem integration (TechRadar)
+  • The Light Phone III now has a third-party library of apps and tools (Engadget)
+  • I tried an app that turn old Android phones into hi-res audio players, and it has a secret weapon (TechRadar)
+
+— THE BITSTREAM, auto-compiled 2026-12-07 18:13
