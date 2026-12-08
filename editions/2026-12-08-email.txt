@@ -1,0 +1,40 @@
+Subject: THE BITSTREAM — IT Daily, Tue Dec 08, 2026 (205 stories)
+
+Good morning,
+
+Today's IT briefing — 205 stories across 6 beats. Full edition (with working links) attached as PDF.
+
+LEAD — The Apple Watch Series 12 has returned to its lowest price to date
+From the latest AirPods Pro to the new Amazon Echo Time, many of our favorite Black Friday deals have returned just in time for the holidays. One of our favorites extends to the Apple Watch Series 12, which has fallen to an all-time low of $299 ($100 off) at both Amazon and Best Buy in […]  (The Verge)
+
+AI & MACHINE LEARNING
+  • LLMs are driving Lisp OS experimentation (The Register)
+  • Google unveils Nano Banana 3 image model supporting transparency and layers (Ars Technica)
+  • Nvidia CEO Jensen Huang's open-weight AI push, not a sex scandal, sparked takedown effort, open-source pioneer claims (Tom's Hardware)
+
+CYBERSECURITY
+  • Nestlé investigates cyberattack claimed by two hacking groups (BleepingComputer)
+  • Mirai's IoT/OT Threat Dominance Exposes Persistent Security Gaps (Dark Reading)
+  • When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks (BleepingComputer)
+
+HARDWARE & CHIPS
+  • US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed (TechCrunch AI)
+  • Cohesity’s new 430TB QLC flash appliance wants to supplant HDDs in the data center with a rapid all-flash array (Tom's Hardware)
+  • Nvidia keeps finding out about chip diversion from journalists (TechCrunch AI)
+
+SOFTWARE & DEV
+  • Fortra pulls Cobalt Strike licenses after suspected AI-powered intrusion (The Register)
+  • Oak Ridge motor gives rare earth magnets the brush-off (The Register)
+  • Brussels slaps AWS and Azure with cloud gatekeeper status (The Register)
+
+BUSINESS & BIG TECH
+  • Amazon’s testing delivery robots that will carry packages to your door (The Verge)
+  • The Commodore Callback is the coolest and most functional flip phone (TechCrunch)
+  • The year the techlash came to city council (The Verge)
+
+GADGETS & CONSUMER
+  • Used parts can make for a great gaming PC if you know what you're doing (Engadget)
+  • Google's Nano Banana 3 can generate transparent images (Engadget)
+  • Avengers Doomsday fans can get their hands on a special edition Nacon Revolution Pro X controller inspired by Marvel’s Doctor Doom, bringing ‘precision controls and advanced customization’ to your setup (TechRadar)
+
+— THE BITSTREAM, auto-compiled 2026-12-08 17:33
