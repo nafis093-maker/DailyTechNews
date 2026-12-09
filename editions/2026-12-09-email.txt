@@ -1,0 +1,40 @@
+Subject: THE BITSTREAM — IT Daily, Wed Dec 09, 2026 (222 stories)
+
+Good morning,
+
+Today's IT briefing — 222 stories across 6 beats. Full edition (with working links) attached as PDF.
+
+LEAD — Anker’s 140W charger can power four gadgets at once, and it’s down to $60
+If you’re traveling for the holidays and want to pack light, Anker’s 140W four-port charger can save you from having to lug around multiple power adapters. And right now, you can pick it up at Amazon and directly from Anker (with code WS24GCIUE2) in one of two colors for $59.99 ($30 off) , which matches […]  (The Verge)
+
+AI & MACHINE LEARNING
+  • AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months (TechCrunch)
+  • Americans have majorly soured on AI this year, Pew poll finds (Engadget)
+  • Claude’s new explore page will let you find artifacts created by your colleagues (TechCrunch AI)
+
+CYBERSECURITY
+  • Hargreaves Lansdown breach exposes investor details and holdings balances (The Register)
+  • Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign (The Hacker News)
+  • Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE (BleepingComputer)
+
+HARDWARE & CHIPS
+  • Tenku's unusual PICO 5 mini PC targets professionals who work on the move (TechRadar)
+  • Formula V Line Air Power G10 case review: Adjustable front fans and a modular bottom on a budget (Tom's Hardware)
+  • SSD pricing relief could be coming as flash pricing plummets more than 20% in spot market as demand weakens (Tom's Hardware)
+
+SOFTWARE & DEV
+  • Backblaze customer found a tracking pixel that sent user file names to LinkedIn (Ars Technica Tech)
+  • NASA bids farewell to Mars Odyssey after a quarter-century in orbit (The Register)
+  • Hugging Face Introduces Container Repos to Host OCI Images Alongside Models (InfoQ)
+
+BUSINESS & BIG TECH
+  • Matthew Prince’s security warning has turned X into crypto vs. Cloudflare (The Verge)
+  • Kodak brings back microfilm as a backup against digital data loss (The Verge)
+  • Kodak revives microfilm production as analog backup with 500-year shelf life (Ars Technica)
+
+GADGETS & CONSUMER
+  • Chinese manufacturers are lowering robotic-hand prices and expanding production (TechRadar)
+  • Rivian owners can start using the Point to Point assisted driving system as soon as next week (Engadget)
+  • Open-weight models are now dominating OpenRouter (The Register)
+
+— THE BITSTREAM, auto-compiled 2026-12-09 19:51
