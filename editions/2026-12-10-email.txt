@@ -1,0 +1,40 @@
+Subject: THE BITSTREAM — IT Daily, Thu Dec 10, 2026 (206 stories)
+
+Good morning,
+
+Today's IT briefing — 206 stories across 6 beats. Full edition (with working links) attached as PDF.
+
+LEAD — AI fintech Rogo hits $3.75B valuation 8 months after its last mega raise
+Rogo, which offers AI powered financial analysis tools for investment banks and other money managers, has raised a $400 million Series E at a $3.75 billion valuation, co-led by Bessemer Venture Partners and General Catalyst.  (TechCrunch)
+
+AI & MACHINE LEARNING
+  • Google engineer resigns over ‘reckless pace of AI development’ (TechCrunch AI)
+  • Who Knew DNA Could Secure Data Storage? (Dark Reading)
+  • Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says. (Ars Technica)
+
+CYBERSECURITY
+  • New TurnTag ICS malware changed settings in attacks on water utilities (BleepingComputer)
+  • FBI data breach exposed personal information of 100,000 people, lawmaker says (TechCrunch)
+  • Critical Windows vulnerability is under mass exploitation by a hacker free-for-all (Ars Technica Tech)
+
+HARDWARE & CHIPS
+  • Cloudflare set to remove 1.1.1.1 DNS resolver from Belgium following complaints from soccer streaming firms (Tom's Hardware)
+  • Here is Jensen Huang’s plan to stop Nvidia chip diversion (TechCrunch AI)
+  • NVIDIA has cut Jensen Huang's annual salary to $1 until 2028 (Engadget)
+
+SOFTWARE & DEV
+  • iFixit serves up scads of manuals so you can repair everything from coffee machines to vacuums (The Register)
+  • LinkedIn Runs Self-Managed Kubernetes Across 500,000 Bare-Metal Servers (InfoQ)
+  • Panmnesia taps One Stop Systems to offer relief from RAMpocalypse with network-attached memory (The Register)
+
+BUSINESS & BIG TECH
+  • Allstate’s website is down again, while agents complain of continued outages (TechCrunch)
+  • FCC Chair Brendan Carr indicates more China tech bans are coming (The Verge)
+  • Google updates its shopping protocol to let users buy directly from YouTube ads (TechCrunch)
+
+GADGETS & CONSUMER
+  • The Playdate crank is the absurd new way to scroll through your Bluesky and Mastodon feeds (Engadget)
+  • Android's Quick Share can automatically back up photos to Windows PCs (Engadget)
+  • Apple's Managed Financing will let lenders restrict your phone if you miss payments (Engadget)
+
+— THE BITSTREAM, auto-compiled 2026-12-10 21:50
