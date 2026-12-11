@@ -1,0 +1,40 @@
+Subject: THE BITSTREAM — IT Daily, Fri Dec 11, 2026 (185 stories)
+
+Good morning,
+
+Today's IT briefing — 185 stories across 6 beats. Full edition (with working links) attached as PDF.
+
+LEAD — Linux-based media player brings native Dolby Vision and HDR10+ to PCs for 4K viewing
+The project uses a PC's graphics hardware to process both layers of Dolby Vision Profile 7 video, potentially delivering better picture quality from locally stored 4K Blu-ray movies than conventional media players.  (Tom's Hardware)
+
+AI & MACHINE LEARNING
+  • Ars is looking to hire a senior AI reporter—apply if that's you! (Ars Technica)
+  • SpaceX is building a 64-foot wall around its data center. Will it stop complaints? (TechCrunch AI)
+  • Forget locaI, on-prem and cloud AI – HP says the future is ambient compute (TechRadar)
+
+CYBERSECURITY
+  • International Police Take Down Chaos Ransomware, Arrest 4 (Dark Reading)
+  • Ryanair data breach at payment provider impacts 500,000 passengers (BleepingComputer)
+  • Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS (The Register)
+
+HARDWARE & CHIPS
+  • Discord rebuilt using Rust to reduce impact on PC resources and gaming performance (Tom's Hardware)
+  • Developer builds open-source emulator that supports 386, 486, and Pentium-era PCs with automatic game configuration (Tom's Hardware)
+  • Maxsun's motherboard could save PC builders money on RAM — but there's a catch (TechRadar)
+
+SOFTWARE & DEV
+  • C++26 Draft Reopened Over Contracts Objections, Now Finalized Again (InfoQ)
+  • VMware now requires “entitlement-verified logins” to access support articles (Ars Technica Tech)
+  • GitLab caught prompt-injecting its users with instructions to use its tools, follow rules (The Register)
+
+BUSINESS & BIG TECH
+  • Discord is ditching Electron for a new Rust-based client (Ars Technica)
+  • Matic is making a robot with arms (The Verge)
+  • Noise complaints soar as delivery drones reach more US cities, FAA data shows (Ars Technica)
+
+GADGETS & CONSUMER
+  • The AirPods Custom EQ is simple. Apple says that's exactly what users wanted (Engadget)
+  • I tried playing GTA 6 on the Xbox cloud gaming app on a Samsung TV — here’s how it went (TechRadar)
+  • The future of printing might not actually be printing – and HP knows it (TechRadar)
+
+— THE BITSTREAM, auto-compiled 2026-12-11 22:45
