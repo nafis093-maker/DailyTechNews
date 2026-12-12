@@ -1,0 +1,399 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>THE BITSTREAM — Saturday, December 12, 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,700;9..144,900&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f4efe3; --paper-2:#ece5d4; --panel:#f9f5ec;
+  --ink:#1b1714; --ink-2:#5a5147; --ink-3:#8a7f70;
+  --accent:#bf3b1c; --accent-2:#16433b;
+  --rule:#d8cdb6; --rule-strong:#1b1714;
+  --backdrop:#26221d;
+  --serif:"Newsreader",Georgia,serif;
+  --display:"Fraunces","Newsreader",Georgia,serif;
+  --mono:"Space Mono",ui-monospace,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{
+  background:var(--backdrop);
+  font-family:var(--serif);color:var(--ink);
+  line-height:1.55;padding:28px 16px;
+  background-image:radial-gradient(circle at 20% 0,rgba(255,255,255,.04),transparent 60%);
+}
+.page{
+  max-width:1180px;margin:0 auto;background:var(--paper);
+  padding:clamp(22px,4vw,60px);
+  box-shadow:0 30px 80px rgba(0,0,0,.5),0 2px 0 rgba(0,0,0,.2);
+  position:relative;
+  background-image:
+    repeating-linear-gradient(0deg,rgba(120,100,70,.022) 0 1px,transparent 1px 3px),
+    radial-gradient(circle at 80% 10%,rgba(191,59,28,.04),transparent 45%);
+}
+a{color:inherit;text-decoration:none}
+
+/* ---- folio bar ---- */
+.folio{
+  display:flex;justify-content:space-between;align-items:center;
+  font-family:var(--mono);font-size:11px;letter-spacing:.18em;
+  text-transform:uppercase;color:var(--ink-2);
+  border-bottom:1px solid var(--rule);padding-bottom:10px;flex-wrap:wrap;gap:6px;
+}
+.folio .dot{color:var(--accent)}
+
+/* ---- masthead ---- */
+.masthead{text-align:center;padding:30px 0 16px;border-bottom:3px double var(--rule-strong)}
+.masthead h1{
+  font-family:var(--display);font-weight:900;
+  font-size:clamp(44px,11vw,128px);line-height:.9;letter-spacing:-.02em;
+  font-optical-sizing:auto;
+}
+.masthead .tag{
+  font-family:var(--mono);font-size:11px;letter-spacing:.32em;text-transform:uppercase;
+  color:var(--ink-2);margin-top:16px;
+}
+.dateline{
+  display:flex;justify-content:center;gap:22px;flex-wrap:wrap;
+  font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--ink-2);margin-top:14px;border-top:1px solid var(--rule);padding-top:12px;
+}
+
+/* ---- kickers ---- */
+.kicker{
+  font-family:var(--mono);font-size:11px;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--accent);font-weight:700;display:inline-block;
+}
+.section-head{
+  display:flex;align-items:center;gap:16px;margin:46px 0 22px;
+}
+.section-head h2{
+  font-family:var(--mono);font-size:13px;letter-spacing:.28em;text-transform:uppercase;
+  white-space:nowrap;color:var(--ink);font-weight:700;
+}
+.section-head .line{flex:1;height:1px;background:var(--rule-strong)}
+.section-head .count{font-family:var(--mono);font-size:11px;color:var(--ink-3);letter-spacing:.1em}
+
+/* ---- lead ---- */
+.lead{padding:34px 0 8px;border-bottom:1px solid var(--rule)}
+.lead .kicker{margin-bottom:14px}
+.lead h2{
+  font-family:var(--display);font-weight:800;letter-spacing:-.015em;
+  font-size:clamp(30px,5.4vw,62px);line-height:1.02;margin-bottom:18px;
+}
+.lead h2 a{background-image:linear-gradient(var(--accent),var(--accent));
+  background-size:0% 2px;background-repeat:no-repeat;background-position:0 100%;
+  transition:background-size .3s ease}
+.lead h2 a:hover{background-size:100% 2px}
+.lead .dek{font-size:clamp(17px,2.2vw,22px);color:var(--ink-2);
+  font-style:italic;max-width:60ch;margin-bottom:18px}
+.lead .body{columns:2;column-gap:42px;font-size:16px}
+.lead .body p{margin-bottom:12px;break-inside:avoid}
+.lead .body p:first-child::first-letter{
+  font-family:var(--display);font-weight:900;float:left;font-size:74px;
+  line-height:.72;padding:6px 10px 0 0;color:var(--accent)}
+.byline{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--ink-3);margin-top:14px}
+.byline a{border-bottom:1px solid var(--accent);color:var(--accent)}
+
+/* ---- grids ---- */
+.frontpage{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.frontpage .story{padding:20px;border-right:1px solid var(--rule)}
+.frontpage .story:last-child{border-right:none}
+.beat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px 32px}
+
+.story .kicker{font-size:10px;margin-bottom:9px}
+.story h3{font-family:var(--display);font-weight:700;font-size:21px;
+  line-height:1.12;letter-spacing:-.01em;margin-bottom:8px}
+.story h3 a{background-image:linear-gradient(var(--ink),var(--ink));
+  background-size:0% 1px;background-repeat:no-repeat;background-position:0 100%;
+  transition:background-size .3s ease}
+.story h3 a:hover{background-size:100% 1px}
+.story p{font-size:14.5px;color:var(--ink-2);margin-bottom:10px}
+.story .src{font-family:var(--mono);font-size:10px;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--ink-3)}
+.story .src b{color:var(--accent);font-weight:700}
+
+/* a few editorial 2-col beats get a leading wide story */
+.beat-grid.lead-left{grid-template-columns:1.6fr 1fr 1fr}
+
+/* ---- colophon ---- */
+.colophon{margin-top:54px;border-top:3px double var(--rule-strong);padding-top:20px;
+  font-family:var(--mono);font-size:11px;letter-spacing:.08em;color:var(--ink-3);
+  line-height:1.7}
+.colophon b{color:var(--ink)}
+.sources-list{margin-top:8px;color:var(--ink-2)}
+
+/* ---- entrance animation ---- */
+.reveal{opacity:0;transform:translateY(14px);animation:rise .7s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes rise{to{opacity:1;transform:none}}
+
+@media(max-width:880px){
+  .frontpage{grid-template-columns:repeat(2,1fr)}
+  .frontpage .story:nth-child(2n){border-right:none}
+  .beat-grid,.beat-grid.lead-left{grid-template-columns:1fr 1fr}
+  .lead .body{columns:1}
+}
+@media(max-width:560px){
+  .frontpage,.beat-grid,.beat-grid.lead-left{grid-template-columns:1fr}
+  .frontpage .story{border-right:none;border-bottom:1px solid var(--rule)}
+}
+</style></head><body><main class="page"><div class="folio">
+      <span>Saturday, December 12, 2026</span>
+      <span>Vol. I <span class="dot">·</span> No. 195</span>
+      <span>137 stories <span class="dot">·</span> 18 sources</span>
+    </div><header class="masthead reveal">
+      <h1>THE BITSTREAM</h1>
+      <div class="tag">An IT &amp; Technology Daily — automatically compiled</div>
+      <div class="dateline">
+        <span>Auto-compiled edition</span><span>Tech wire</span>
+        <span>Saturday, December 12, 2026</span>
+      </div>
+    </header><section class="lead reveal" style="animation-delay:.05s">
+  <span class="kicker">Lead Story &nbsp;·&nbsp; Hardware &amp; Chips</span>
+  <h2><a href="https://www.tomshardware.com/tech-industry/drones/faa-drone-noise-complaints-triple-as-residents-build-devices-to-track-obnoxious-flying-leaf-blower-delivery-drones-347-droneaware-nodes-log-63-000-detections-posted-to-publicly-available-live-maps" target="_blank" rel="noopener">FAA drone noise complaints triple as residents build devices to track obnoxious &#x27;flying leaf blower&#x27; delivery drones</a></h2>
+  <div class="body"><p>As more delivery drones get deployed, more noise complaints are being filed, and people</p><p>are building their own drone trackers showing how often the drones pass by their homes.</p></div>
+  <div class="byline">Filed by <a href="https://www.tomshardware.com/tech-industry/drones/faa-drone-noise-complaints-triple-as-residents-build-devices-to-track-obnoxious-flying-leaf-blower-delivery-drones-347-droneaware-nodes-log-63-000-detections-posted-to-publicly-available-live-maps" target="_blank" rel="noopener">Tom&#x27;s Hardware</a>
+     &nbsp;·&nbsp; just now &nbsp;·&nbsp; tomshardware.com</div>
+</section><section class="reveal">
+          <div class="section-head"><h2>The Front Page</h2><span class="line"></span></div>
+          <div class="frontpage"><article class="story">
+  <span class="kicker">AI</span>
+  <h3><a href="https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/" target="_blank" rel="noopener">Google may have paused its work with data labeling startup Mercor</a></h3>
+  <p>The news is ostensibly unrelated to accusations about Mercor&#x27;s business in China.</p>
+  <div class="src"><b>TechCrunch AI</b> &nbsp;·&nbsp; just now</div>
+</article>
+<article class="story">
+  <span class="kicker">Cybersecurity</span>
+  <h3><a href="https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/" target="_blank" rel="noopener">EVE Online data breach exposes players&#x27; real-world identities</a></h3>
+  <p>Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]</p>
+  <div class="src"><b>BleepingComputer</b> &nbsp;·&nbsp; 3h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Hardware</span>
+  <h3><a href="https://www.engadget.com/2338369/mid-range-graphics-card-traits/" target="_blank" rel="noopener">What is considered a midrange graphics card?</a></h3>
+  <p>Overwhelmed by GPU specs and high prices? Learn what actually defines a midrange graphics card, including the VRAM, frame rates and upscaling to look for.</p>
+  <div class="src"><b>Engadget</b> &nbsp;·&nbsp; just now</div>
+</article>
+<article class="story">
+  <span class="kicker">Software</span>
+  <h3><a href="https://www.theregister.com/columnists/2026/12/12/rustifarians-or-crustacean-rust-grows-ever-more-important-in-linux/5316030" target="_blank" rel="noopener">Rustifarians or cRustacean? Rust grows ever more important in Linux</a></h3>
+  <p>Rust in peace – Linux completely replaces its C Binder driver with a safer Rust version</p>
+  <div class="src"><b>The Register</b> &nbsp;·&nbsp; 12h ago</div>
+</article></div>
+        </section><section class="reveal">
+  <div class="section-head">
+    <h2>AI &amp; Machine Learning</h2><span class="line"></span>
+    <span class="count">05 stories</span>
+  </div>
+  <div class="beat-grid lead-left"><article class="story">
+  <span class="kicker">AI</span>
+  <h3><a href="https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/" target="_blank" rel="noopener">Google may have paused its work with data labeling startup Mercor</a></h3>
+  <p>The news is ostensibly unrelated to accusations about Mercor&#x27;s business in China.</p>
+  <div class="src"><b>TechCrunch AI</b> &nbsp;·&nbsp; just now</div>
+</article>
+<article class="story">
+  <span class="kicker">AI</span>
+  <h3><a href="https://www.tomshardware.com/tech-industry/data-centers/two-thirds-of-planned-texas-data-centers-dont-have-customers-yet-as-phantom-ai-projects-increase-power-requests-risk-driving-homeowners-utility-prices-much-higher" target="_blank" rel="noopener">Two-thirds of planned Texas data centers don’t have customers yet as &#x27;phantom&#x27; AI projects increase</a></h3>
+  <p>The ERCOT audit revealed that only 143 out of the 429 large load applicants have an actual customer lined up to use their facilities.</p>
+  <div class="src"><b>Tom&#x27;s Hardware</b> &nbsp;·&nbsp; 1h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">AI</span>
+  <h3><a href="https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games" target="_blank" rel="noopener">Researchers derailed AI cyberattacks with video games</a></h3>
+  <p>Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form…</p>
+  <div class="src"><b>The Verge</b> &nbsp;·&nbsp; 2h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">AI</span>
+  <h3><a href="https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/" target="_blank" rel="noopener">Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers</a></h3>
+  <p>Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.</p>
+  <div class="src"><b>TechCrunch AI</b> &nbsp;·&nbsp; 3h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">AI</span>
+  <h3><a href="https://www.engadget.com/2344361/airpods-christmas-gift-buying-guide/" target="_blank" rel="noopener">Buying AirPods as a Christmas gift? Here&#x27;s how to pick the right model</a></h3>
+  <p>The right pick depends on the features you&#x27;re after.</p>
+  <div class="src"><b>Engadget</b> &nbsp;·&nbsp; 3h ago</div>
+</article></div>
+</section>
+<section class="reveal">
+  <div class="section-head">
+    <h2>Cybersecurity</h2><span class="line"></span>
+    <span class="count">05 stories</span>
+  </div>
+  <div class="beat-grid"><article class="story">
+  <span class="kicker">Cybersecurity</span>
+  <h3><a href="https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/" target="_blank" rel="noopener">EVE Online data breach exposes players&#x27; real-world identities</a></h3>
+  <p>Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]</p>
+  <div class="src"><b>BleepingComputer</b> &nbsp;·&nbsp; 3h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Cybersecurity</span>
+  <h3><a href="https://www.techradar.com/pro/security/fake-gta-vi-pc-installers-seen-distributing-infostealers-and-backdoors" target="_blank" rel="noopener">Fake GTA VI PC installers seen distributing infostealers and backdoors</a></h3>
+  <p>No, GTA VI is not out for PC yet - these are just criminals going after your passwords.</p>
+  <div class="src"><b>TechRadar</b> &nbsp;·&nbsp; 7h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Cybersecurity</span>
+  <h3><a href="https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html" target="_blank" rel="noopener">Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps</a></h3>
+  <p>A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other apps that run on the devices. Updates are…</p>
+  <div class="src"><b>The Hacker News</b> &nbsp;·&nbsp; 9h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Cybersecurity</span>
+  <h3><a href="https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html" target="_blank" rel="noopener">HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline</a></h3>
+  <p>A breach of HashiCorp&#x27;s HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a &quot;small subset&quot; and said it has told them directly. HCP Terraform is the company&#x27;s hosted Terraform service. It has been offline since Wednesday, when the company reported unauthorized access to…</p>
+  <div class="src"><b>The Hacker News</b> &nbsp;·&nbsp; 10h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Cybersecurity</span>
+  <h3><a href="https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html" target="_blank" rel="noopener">NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access</a></h3>
+  <p>Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server compiled the attackers&#x27; code, and the…</p>
+  <div class="src"><b>The Hacker News</b> &nbsp;·&nbsp; 11h ago</div>
+</article></div>
+</section>
+<section class="reveal">
+  <div class="section-head">
+    <h2>Hardware &amp; Chips</h2><span class="line"></span>
+    <span class="count">04 stories</span>
+  </div>
+  <div class="beat-grid lead-left"><article class="story">
+  <span class="kicker">Hardware</span>
+  <h3><a href="https://www.engadget.com/2338369/mid-range-graphics-card-traits/" target="_blank" rel="noopener">What is considered a midrange graphics card?</a></h3>
+  <p>Overwhelmed by GPU specs and high prices? Learn what actually defines a midrange graphics card, including the VRAM, frame rates and upscaling to look for.</p>
+  <div class="src"><b>Engadget</b> &nbsp;·&nbsp; just now</div>
+</article>
+<article class="story">
+  <span class="kicker">Hardware</span>
+  <h3><a href="https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage" target="_blank" rel="noopener">Seagate has sold out all of next year&#x27;s HDD supply, keeps raising prices to test demand and still hasn&#x27;t hit a price ceiling</a></h3>
+  <p>Seagate has already committed the HDD capacity it expects to produce over the next four quarters, but it continues to offer additional production at higher prices to gauge customer demands.</p>
+  <div class="src"><b>Tom&#x27;s Hardware</b> &nbsp;·&nbsp; 2h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Hardware</span>
+  <h3><a href="https://www.engadget.com/2337970/what-gpu-toggle-switch-do-gpu/" target="_blank" rel="noopener">What does the toggle switch do on your GPU?</a></h3>
+  <p>Some newer GPUs have a toggle switch embedded in the card. Before you get button-happy, it&#x27;s best to understand what you may be changing when you press it.</p>
+  <div class="src"><b>Engadget</b> &nbsp;·&nbsp; 2h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Hardware</span>
+  <h3><a href="https://www.engadget.com/2340479/people-buying-fewer-pcs-amd-memory-servers-ram-prices/" target="_blank" rel="noopener">People are buying fewer PCs, and AMD is actually happy about this</a></h3>
+  <p>High RAM prices have caused a significant drop in PC shipments, but that&#x27;s good news for companies like AMD, which stand to benefit significantly.</p>
+  <div class="src"><b>Engadget</b> &nbsp;·&nbsp; 3h ago</div>
+</article></div>
+</section>
+<section class="reveal">
+  <div class="section-head">
+    <h2>Software &amp; Dev</h2><span class="line"></span>
+    <span class="count">05 stories</span>
+  </div>
+  <div class="beat-grid"><article class="story">
+  <span class="kicker">Software</span>
+  <h3><a href="https://www.theregister.com/columnists/2026/12/12/rustifarians-or-crustacean-rust-grows-ever-more-important-in-linux/5316030" target="_blank" rel="noopener">Rustifarians or cRustacean? Rust grows ever more important in Linux</a></h3>
+  <p>Rust in peace – Linux completely replaces its C Binder driver with a safer Rust version</p>
+  <div class="src"><b>The Register</b> &nbsp;·&nbsp; 12h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Software</span>
+  <h3><a href="https://www.infoq.com/news/2026/12/elb-envoy-generally-available/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global" target="_blank" rel="noopener">AWS Launches Elastic Load Balancing for Envoy with Managed Patching and Nitro Isolation</a></h3>
+  <p>AWS has made Elastic Load Balancing for Envoy generally available, a load balancer type that runs open-source Envoy on dedicated Nitro-isolated instances in the customer&#x27;s VPC. Teams keep their Envoy configuration, extensions, and xDS control planes, while AWS handles scaling, patching, and release qualification. By…</p>
+  <div class="src"><b>InfoQ</b> &nbsp;·&nbsp; 13h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Software</span>
+  <h3><a href="https://www.infoq.com/news/2026/12/cpp-26-contracts-objections/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global" target="_blank" rel="noopener">C++26 Draft Reopened Over Contracts Objections, Now Finalized Again</a></h3>
+  <p>For the first time in C++ history, the C++ 26 draft, finalized last March, lost the national-body ballot and was sent back to theISO committee for further review. Most objections were centered on Contracts, which former C++ ISO committee chair Herb Sutter describes as &quot;the most controversial feature in C++26&quot;. By…</p>
+  <div class="src"><b>InfoQ</b> &nbsp;·&nbsp; 23h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Software</span>
+  <h3><a href="https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/" target="_blank" rel="noopener">VMware now requires “entitlement-verified logins” to access support articles</a></h3>
+  <p>This will boost &quot;platform security,&quot; Broadcom tells Ars.</p>
+  <div class="src"><b>Ars Technica Tech</b> &nbsp;·&nbsp; 1d ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Software</span>
+  <h3><a href="https://www.theregister.com/security/2026/12/11/gitlab-caught-prompt-injecting-its-users-with-instructions-to-use-its-tools-follow-rules/5316189" target="_blank" rel="noopener">GitLab caught prompt-injecting its users with instructions to use its tools, follow rules</a></h3>
+  <p>Repo slinger softens prompt language but leaves admins without an opt-out</p>
+  <div class="src"><b>The Register</b> &nbsp;·&nbsp; 1d ago</div>
+</article></div>
+</section>
+<section class="reveal">
+  <div class="section-head">
+    <h2>Business &amp; Big Tech</h2><span class="line"></span>
+    <span class="count">05 stories</span>
+  </div>
+  <div class="beat-grid lead-left"><article class="story">
+  <span class="kicker">Business</span>
+  <h3><a href="https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/" target="_blank" rel="noopener">Done obsessing over Spotify Wrapped? Meet the copycats</a></h3>
+  <p>Once you&#x27;re done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.</p>
+  <div class="src"><b>TechCrunch</b> &nbsp;·&nbsp; 1h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Business</span>
+  <h3><a href="https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/" target="_blank" rel="noopener">Can Rivian’s adventurous spirit survive the robotaxi era?</a></h3>
+  <p>Rivian&#x27;s outdoorsy brand is the antithesis of it&#x27;s new autonomous Uber, the D2. Here’s how it could evolve.</p>
+  <div class="src"><b>TechCrunch</b> &nbsp;·&nbsp; 3h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Business</span>
+  <h3><a href="https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds" target="_blank" rel="noopener">Ledger tells Taproot users to move funds</a></h3>
+  <p>Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X, the company said: If you use Bitcoin Taproot (bc1p) and have sent bitcoin from an address using a Ledger Bitcoin app older than 2.6.0, treat the whole account […]</p>
+  <div class="src"><b>The Verge</b> &nbsp;·&nbsp; 4h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Business</span>
+  <h3><a href="https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books/" target="_blank" rel="noopener">The best apps for tracking your reading and discovering new books</a></h3>
+  <p>There are numerous apps on the market that promise to do just that, so we’ve compiled a list of some of the best ones to help you pick the right one for you.</p>
+  <div class="src"><b>TechCrunch</b> &nbsp;·&nbsp; 4h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Business</span>
+  <h3><a href="https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/" target="_blank" rel="noopener">Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game</a></h3>
+  <p>Skylight Buddy is a new device that acts like a routine coach for kids, reminding them to brush their teeth and make the bed.</p>
+  <div class="src"><b>TechCrunch</b> &nbsp;·&nbsp; 5h ago</div>
+</article></div>
+</section>
+<section class="reveal">
+  <div class="section-head">
+    <h2>Gadgets &amp; Consumer</h2><span class="line"></span>
+    <span class="count">05 stories</span>
+  </div>
+  <div class="beat-grid"><article class="story">
+  <span class="kicker">Gadgets</span>
+  <h3><a href="https://www.engadget.com/2338426/using-ddr4-ram-over-ddr5-next-pc-pros-and-cons/" target="_blank" rel="noopener">The pros and cons of using DDR4 RAM over DDR5 for your next PC</a></h3>
+  <p>With the memory market continuing to price out users, some are considering going with older hardware like DDR4 RAM, but are the savings worth it?</p>
+  <div class="src"><b>Engadget</b> &nbsp;·&nbsp; just now</div>
+</article>
+<article class="story">
+  <span class="kicker">Gadgets</span>
+  <h3><a href="https://www.engadget.com/2338306/how-iphone-works-with-carplay-track-parking/" target="_blank" rel="noopener">Your iPhone can work with CarPlay to track your parking spots — here&#x27;s how</a></h3>
+  <p>Don&#x27;t forget where you parked or worry about taking a picture; your iPhone can keep track of your parked car for you.</p>
+  <div class="src"><b>Engadget</b> &nbsp;·&nbsp; just now</div>
+</article>
+<article class="story">
+  <span class="kicker">Gadgets</span>
+  <h3><a href="https://www.engadget.com/2338151/windows-god-mode-how-to-access-from-desktop/" target="_blank" rel="noopener">Windows has a hidden &quot;God Mode&quot; you can access from your desktop</a></h3>
+  <p>The Windows Settings app and Control Panel have always felt at odds, but there&#x27;s a way to get the most useful settings in one place.</p>
+  <div class="src"><b>Engadget</b> &nbsp;·&nbsp; 1h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Gadgets</span>
+  <h3><a href="https://www.engadget.com/2338107/how-to-stop-apple-maps-using-storage/" target="_blank" rel="noopener">How to stop Apple Maps from using so much storage</a></h3>
+  <p>Is Apple Maps eating up your iPhone storage? Learn how to reclaim gigabytes of space by deleting offline maps, enabling Optimize Storage and clearing cache.</p>
+  <div class="src"><b>Engadget</b> &nbsp;·&nbsp; 1h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Gadgets</span>
+  <h3><a href="https://www.tomshardware.com/monitors/gaming-monitors/grab-a-27-inch-280-hz-tandem-oled-gaming-monitor-for-usd250-off-asus-rog-strix-xg27aqwmg-gets-a-huge-discount" target="_blank" rel="noopener">Grab a 27-inch 280 Hz Tandem OLED gaming monitor for $250 off</a></h3>
+  <p>The 27-inch QHD OLED monitor for Asus offers a 280 Hz refresh rate, 0.03ms response time, and impressive HDR performance.</p>
+  <div class="src"><b>Tom&#x27;s Hardware</b> &nbsp;·&nbsp; 1h ago</div>
+</article></div>
+</section><footer class="colophon">
+      <b>THE BITSTREAM</b> is compiled automatically by an RSS-crawling agent.
+      Every headline links to its original publisher; summaries are condensed from
+      each outlet's own feed. Built 2026-12-12 21:26.
+      <div class="sources-list"><b>Wire sources &nbsp;·&nbsp;</b> AnandTech, Ars Technica, Ars Technica Tech, BleepingComputer, Dark Reading, Engadget, GitHub Blog, InfoQ, Krebs on Security, MIT Tech Review, TechCrunch, TechCrunch AI, TechRadar, The Hacker News, The Register, The Verge, Tom&#x27;s Hardware, VentureBeat AI</div>
+    </footer></main></body></html>

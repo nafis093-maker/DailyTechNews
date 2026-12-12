@@ -1,0 +1,40 @@
+Subject: THE BITSTREAM — IT Daily, Sat Dec 12, 2026 (137 stories)
+
+Good morning,
+
+Today's IT briefing — 137 stories across 6 beats. Full edition (with working links) attached as PDF.
+
+LEAD — FAA drone noise complaints triple as residents build devices to track obnoxious 'flying leaf blower' delivery drones
+As more delivery drones get deployed, more noise complaints are being filed, and people are building their own drone trackers showing how often the drones pass by their homes.  (Tom's Hardware)
+
+AI & MACHINE LEARNING
+  • Google may have paused its work with data labeling startup Mercor (TechCrunch AI)
+  • Two-thirds of planned Texas data centers don’t have customers yet as 'phantom' AI projects increase (Tom's Hardware)
+  • Researchers derailed AI cyberattacks with video games (The Verge)
+
+CYBERSECURITY
+  • EVE Online data breach exposes players' real-world identities (BleepingComputer)
+  • Fake GTA VI PC installers seen distributing infostealers and backdoors (TechRadar)
+  • Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps (The Hacker News)
+
+HARDWARE & CHIPS
+  • What is considered a midrange graphics card? (Engadget)
+  • Seagate has sold out all of next year's HDD supply, keeps raising prices to test demand and still hasn't hit a price ceiling (Tom's Hardware)
+  • What does the toggle switch do on your GPU? (Engadget)
+
+SOFTWARE & DEV
+  • Rustifarians or cRustacean? Rust grows ever more important in Linux (The Register)
+  • AWS Launches Elastic Load Balancing for Envoy with Managed Patching and Nitro Isolation (InfoQ)
+  • C++26 Draft Reopened Over Contracts Objections, Now Finalized Again (InfoQ)
+
+BUSINESS & BIG TECH
+  • Done obsessing over Spotify Wrapped? Meet the copycats (TechCrunch)
+  • Can Rivian’s adventurous spirit survive the robotaxi era? (TechCrunch)
+  • Ledger tells Taproot users to move funds (The Verge)
+
+GADGETS & CONSUMER
+  • The pros and cons of using DDR4 RAM over DDR5 for your next PC (Engadget)
+  • Your iPhone can work with CarPlay to track your parking spots — here's how (Engadget)
+  • Windows has a hidden "God Mode" you can access from your desktop (Engadget)
+
+— THE BITSTREAM, auto-compiled 2026-12-12 21:26
