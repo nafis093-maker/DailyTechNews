@@ -1,0 +1,40 @@
+Subject: THE BITSTREAM — IT Daily, Tue Dec 15, 2026 (159 stories)
+
+Good morning,
+
+Today's IT briefing — 159 stories across 6 beats. Full edition (with working links) attached as PDF.
+
+LEAD — Kodiak launches daily driverless freight runs in Texas
+Kodiak AI has officially pulled the human safety driver out of its long-haul semitrucks on public highways, launching daily driverless freight operations for Ikea between Dallas and Houston. The inaugural run took place December 5th, capping four years of supervised testing across 800,000 miles and nearly 1,400 loads…  (The Verge)
+
+AI & MACHINE LEARNING
+  • Kodiak AI makes the leap to commercial driverless trucking on public highways (TechCrunch)
+  • Meta is ripping books apart to scan them in a desperate bid to catch up with AI competitors (The Register)
+  • Court docs detail Meta's plans to buy millions of dollars worth of books for AI training (Engadget)
+
+CYBERSECURITY
+  • US Government Agencies Hit by AI-Driven NemesIIS Attacks (Dark Reading)
+  • Hackers poison Popup Maker plugin feed to backdoor WordPress websites (BleepingComputer)
+  • One of the most critical Windows vulnerabilities ever keeps getting hammered (Ars Technica Tech)
+
+HARDWARE & CHIPS
+  • Intel Nova Lake CPUs unlock native DDR5-8000, but 32GB kits start at $710 (Tom's Hardware)
+  • Windows Task Manager loses track of CPU speed after update (The Register)
+  • Modder builds functioning PS2 emulator inside GTA 6's in-game console (Tom's Hardware)
+
+SOFTWARE & DEV
+  • Chinese-speaking cyberattackers targeted NASA, DOE, other agencies using ARTEX kit and NemesIIS flaw (The Register)
+  • Cloudflare Cuts DNS Build Delay and Memory Use with Targeted Zone Builds (InfoQ)
+  • Windows Server 2016, Win 10 LTSC 2021 reach end of support next month, says Microsoft (The Register)
+
+BUSINESS & BIG TECH
+  • Apple’s messy compliance with Russia sanctions hits developers who left country (Ars Technica)
+  • A month after declaring "Code Red," Microsoft suffers another outage (Ars Technica)
+  • ClickHouse raises $500M at $25B valuation from Goldman Sachs (TechCrunch)
+
+GADGETS & CONSUMER
+  • 4 reasons why an HDMI cable might not always be your best option (Engadget)
+  • How long do SSDs typically last? (Engadget)
+  • Claude can build widgets for iOS and Android devices (Engadget)
+
+— THE BITSTREAM, auto-compiled 2026-12-15 00:14
