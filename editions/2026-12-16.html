@@ -1,0 +1,399 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>THE BITSTREAM — Wednesday, December 16, 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,700;9..144,900&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f4efe3; --paper-2:#ece5d4; --panel:#f9f5ec;
+  --ink:#1b1714; --ink-2:#5a5147; --ink-3:#8a7f70;
+  --accent:#bf3b1c; --accent-2:#16433b;
+  --rule:#d8cdb6; --rule-strong:#1b1714;
+  --backdrop:#26221d;
+  --serif:"Newsreader",Georgia,serif;
+  --display:"Fraunces","Newsreader",Georgia,serif;
+  --mono:"Space Mono",ui-monospace,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{
+  background:var(--backdrop);
+  font-family:var(--serif);color:var(--ink);
+  line-height:1.55;padding:28px 16px;
+  background-image:radial-gradient(circle at 20% 0,rgba(255,255,255,.04),transparent 60%);
+}
+.page{
+  max-width:1180px;margin:0 auto;background:var(--paper);
+  padding:clamp(22px,4vw,60px);
+  box-shadow:0 30px 80px rgba(0,0,0,.5),0 2px 0 rgba(0,0,0,.2);
+  position:relative;
+  background-image:
+    repeating-linear-gradient(0deg,rgba(120,100,70,.022) 0 1px,transparent 1px 3px),
+    radial-gradient(circle at 80% 10%,rgba(191,59,28,.04),transparent 45%);
+}
+a{color:inherit;text-decoration:none}
+
+/* ---- folio bar ---- */
+.folio{
+  display:flex;justify-content:space-between;align-items:center;
+  font-family:var(--mono);font-size:11px;letter-spacing:.18em;
+  text-transform:uppercase;color:var(--ink-2);
+  border-bottom:1px solid var(--rule);padding-bottom:10px;flex-wrap:wrap;gap:6px;
+}
+.folio .dot{color:var(--accent)}
+
+/* ---- masthead ---- */
+.masthead{text-align:center;padding:30px 0 16px;border-bottom:3px double var(--rule-strong)}
+.masthead h1{
+  font-family:var(--display);font-weight:900;
+  font-size:clamp(44px,11vw,128px);line-height:.9;letter-spacing:-.02em;
+  font-optical-sizing:auto;
+}
+.masthead .tag{
+  font-family:var(--mono);font-size:11px;letter-spacing:.32em;text-transform:uppercase;
+  color:var(--ink-2);margin-top:16px;
+}
+.dateline{
+  display:flex;justify-content:center;gap:22px;flex-wrap:wrap;
+  font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--ink-2);margin-top:14px;border-top:1px solid var(--rule);padding-top:12px;
+}
+
+/* ---- kickers ---- */
+.kicker{
+  font-family:var(--mono);font-size:11px;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--accent);font-weight:700;display:inline-block;
+}
+.section-head{
+  display:flex;align-items:center;gap:16px;margin:46px 0 22px;
+}
+.section-head h2{
+  font-family:var(--mono);font-size:13px;letter-spacing:.28em;text-transform:uppercase;
+  white-space:nowrap;color:var(--ink);font-weight:700;
+}
+.section-head .line{flex:1;height:1px;background:var(--rule-strong)}
+.section-head .count{font-family:var(--mono);font-size:11px;color:var(--ink-3);letter-spacing:.1em}
+
+/* ---- lead ---- */
+.lead{padding:34px 0 8px;border-bottom:1px solid var(--rule)}
+.lead .kicker{margin-bottom:14px}
+.lead h2{
+  font-family:var(--display);font-weight:800;letter-spacing:-.015em;
+  font-size:clamp(30px,5.4vw,62px);line-height:1.02;margin-bottom:18px;
+}
+.lead h2 a{background-image:linear-gradient(var(--accent),var(--accent));
+  background-size:0% 2px;background-repeat:no-repeat;background-position:0 100%;
+  transition:background-size .3s ease}
+.lead h2 a:hover{background-size:100% 2px}
+.lead .dek{font-size:clamp(17px,2.2vw,22px);color:var(--ink-2);
+  font-style:italic;max-width:60ch;margin-bottom:18px}
+.lead .body{columns:2;column-gap:42px;font-size:16px}
+.lead .body p{margin-bottom:12px;break-inside:avoid}
+.lead .body p:first-child::first-letter{
+  font-family:var(--display);font-weight:900;float:left;font-size:74px;
+  line-height:.72;padding:6px 10px 0 0;color:var(--accent)}
+.byline{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--ink-3);margin-top:14px}
+.byline a{border-bottom:1px solid var(--accent);color:var(--accent)}
+
+/* ---- grids ---- */
+.frontpage{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.frontpage .story{padding:20px;border-right:1px solid var(--rule)}
+.frontpage .story:last-child{border-right:none}
+.beat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px 32px}
+
+.story .kicker{font-size:10px;margin-bottom:9px}
+.story h3{font-family:var(--display);font-weight:700;font-size:21px;
+  line-height:1.12;letter-spacing:-.01em;margin-bottom:8px}
+.story h3 a{background-image:linear-gradient(var(--ink),var(--ink));
+  background-size:0% 1px;background-repeat:no-repeat;background-position:0 100%;
+  transition:background-size .3s ease}
+.story h3 a:hover{background-size:100% 1px}
+.story p{font-size:14.5px;color:var(--ink-2);margin-bottom:10px}
+.story .src{font-family:var(--mono);font-size:10px;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--ink-3)}
+.story .src b{color:var(--accent);font-weight:700}
+
+/* a few editorial 2-col beats get a leading wide story */
+.beat-grid.lead-left{grid-template-columns:1.6fr 1fr 1fr}
+
+/* ---- colophon ---- */
+.colophon{margin-top:54px;border-top:3px double var(--rule-strong);padding-top:20px;
+  font-family:var(--mono);font-size:11px;letter-spacing:.08em;color:var(--ink-3);
+  line-height:1.7}
+.colophon b{color:var(--ink)}
+.sources-list{margin-top:8px;color:var(--ink-2)}
+
+/* ---- entrance animation ---- */
+.reveal{opacity:0;transform:translateY(14px);animation:rise .7s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes rise{to{opacity:1;transform:none}}
+
+@media(max-width:880px){
+  .frontpage{grid-template-columns:repeat(2,1fr)}
+  .frontpage .story:nth-child(2n){border-right:none}
+  .beat-grid,.beat-grid.lead-left{grid-template-columns:1fr 1fr}
+  .lead .body{columns:1}
+}
+@media(max-width:560px){
+  .frontpage,.beat-grid,.beat-grid.lead-left{grid-template-columns:1fr}
+  .frontpage .story{border-right:none;border-bottom:1px solid var(--rule)}
+}
+</style></head><body><main class="page"><div class="folio">
+      <span>Wednesday, December 16, 2026</span>
+      <span>Vol. I <span class="dot">·</span> No. 199</span>
+      <span>194 stories <span class="dot">·</span> 18 sources</span>
+    </div><header class="masthead reveal">
+      <h1>THE BITSTREAM</h1>
+      <div class="tag">An IT &amp; Technology Daily — automatically compiled</div>
+      <div class="dateline">
+        <span>Auto-compiled edition</span><span>Tech wire</span>
+        <span>Wednesday, December 16, 2026</span>
+      </div>
+    </header><section class="lead reveal" style="animation-delay:.05s">
+  <span class="kicker">Lead Story &nbsp;·&nbsp; AI &amp; Machine Learning</span>
+  <h2><a href="https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027" target="_blank" rel="noopener">Sky blue is the future of LG’s RGB LED TVs</a></h2>
+  <div class="body"><p>LG will show the next evolution of its RGB LED TVs at CES 2027, and it&#x27;s sky blue. The 116-inch Quad Color Micro RGB AI MRGB99 TV (that&#x27;s</p><p>a mouthful) will include a cyan light source as part of its backlight, expanding on the red, green, and blue LEDs used on last year&#x27;s model. Paired […]</p></div>
+  <div class="byline">Filed by <a href="https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027" target="_blank" rel="noopener">The Verge</a>
+     &nbsp;·&nbsp; just now &nbsp;·&nbsp; theverge.com</div>
+</section><section class="reveal">
+          <div class="section-head"><h2>The Front Page</h2><span class="line"></span></div>
+          <div class="frontpage"><article class="story">
+  <span class="kicker">AI</span>
+  <h3><a href="https://www.techradar.com/pro/two-thirds-of-planned-texas-data-centers-have-no-end-use-customer-under-contract-report-warns-phantom-ai-projects-are-on-the-rise-and-residents-are-paying-the-price-in-higher-utility-bills" target="_blank" rel="noopener">Two-thirds of planned Texas data centers ‘have no end-use customer under contract’ — report warns phantom AI projects are on the rise, and residents are paying the price in higher utility bills</a></h3>
+  <p>Texas developers are seeking massive electricity capacity for data centers, while uncertain customer commitments and grid dependence complicate infrastructure planning.</p>
+  <div class="src"><b>TechRadar</b> &nbsp;·&nbsp; 1h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Cybersecurity</span>
+  <h3><a href="https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880" target="_blank" rel="noopener">OpenAI floats a technique that makes exploits become more effective as they run</a></h3>
+  <p>Meet &#x27;dynamic weird machine programming&#x27;</p>
+  <div class="src"><b>The Register</b> &nbsp;·&nbsp; 1h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Hardware</span>
+  <h3><a href="https://www.techradar.com/pro/nvidia-and-amd-gpus-can-now-share-memory-inside-one-pc-thanks-to-an-open-source-hack-but-the-real-gains-are-narrower-than-they-look" target="_blank" rel="noopener">Nvidia and AMD GPUs can now share memory inside one PC thanks to an open source hack, but the real gains are narrower than they look</a></h3>
+  <p>A tiny kernel module lets a Radeon write straight into a GeForce&#x27;s VRAM, but so far it is Linux-only and tested on a single rig.</p>
+  <div class="src"><b>TechRadar</b> &nbsp;·&nbsp; 3h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Software</span>
+  <h3><a href="https://www.theregister.com/security/2026/12/15/nemesiis-worm-comes-alive-hunts-and-infects-unpatched-microsoft-iis-servers/5316807" target="_blank" rel="noopener">NemesIIS worm comes alive, hunts and infects unpatched Microsoft IIS servers</a></h3>
+  <p>Crims put victim discovery on autopilot</p>
+  <div class="src"><b>The Register</b> &nbsp;·&nbsp; 6h ago</div>
+</article></div>
+        </section><section class="reveal">
+  <div class="section-head">
+    <h2>AI &amp; Machine Learning</h2><span class="line"></span>
+    <span class="count">04 stories</span>
+  </div>
+  <div class="beat-grid lead-left"><article class="story">
+  <span class="kicker">AI</span>
+  <h3><a href="https://www.techradar.com/pro/two-thirds-of-planned-texas-data-centers-have-no-end-use-customer-under-contract-report-warns-phantom-ai-projects-are-on-the-rise-and-residents-are-paying-the-price-in-higher-utility-bills" target="_blank" rel="noopener">Two-thirds of planned Texas data centers ‘have no end-use customer under contract’ — report warns phantom AI projects are on the rise, and residents are paying the price in higher utility bills</a></h3>
+  <p>Texas developers are seeking massive electricity capacity for data centers, while uncertain customer commitments and grid dependence complicate infrastructure planning.</p>
+  <div class="src"><b>TechRadar</b> &nbsp;·&nbsp; 1h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">AI</span>
+  <h3><a href="https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/" target="_blank" rel="noopener">Allstate finally admits massive tech outage was caused by AI-driven cyberattacks</a></h3>
+  <p>The insurance giant says it&#x27;s still investigating the scope and impact of the incident but insists that it doesn&#x27;t expect a material financial impact.</p>
+  <div class="src"><b>TechCrunch AI</b> &nbsp;·&nbsp; 2h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">AI</span>
+  <h3><a href="https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/" target="_blank" rel="noopener">Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation</a></h3>
+  <p>Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.</p>
+  <div class="src"><b>TechCrunch AI</b> &nbsp;·&nbsp; 2h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">AI</span>
+  <h3><a href="https://www.techradar.com/pro/putin-proposes-building-russian-ai-data-centers-in-abandoned-arctic-coal-mines-and-he-wants-the-us-to-help" target="_blank" rel="noopener">Putin proposes building Russian AI data centers in abandoned Arctic coal mines — and he wants the US to help</a></h3>
+  <p>Russia sees Vorkuta&#x27;s abandoned mines as potential AI infrastructure, with Arctic temperatures offering cooling advantages and American cooperation remaining uncertain.</p>
+  <div class="src"><b>TechRadar</b> &nbsp;·&nbsp; 2h ago</div>
+</article></div>
+</section>
+<section class="reveal">
+  <div class="section-head">
+    <h2>Cybersecurity</h2><span class="line"></span>
+    <span class="count">05 stories</span>
+  </div>
+  <div class="beat-grid"><article class="story">
+  <span class="kicker">Cybersecurity</span>
+  <h3><a href="https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880" target="_blank" rel="noopener">OpenAI floats a technique that makes exploits become more effective as they run</a></h3>
+  <p>Meet &#x27;dynamic weird machine programming&#x27;</p>
+  <div class="src"><b>The Register</b> &nbsp;·&nbsp; 1h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Cybersecurity</span>
+  <h3><a href="https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem" target="_blank" rel="noopener">Kryptos Logic&#x27;s Ties to Intellexa Reveals Scope of Spyware Ecosystem</a></h3>
+  <p>The cybersecurity firm that helped curb the WannaCry ransomware attacks was behind several dangerous spyware exploits like DarkSword, according to new research.</p>
+  <div class="src"><b>Dark Reading</b> &nbsp;·&nbsp; 3h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Cybersecurity</span>
+  <h3><a href="https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858" target="_blank" rel="noopener">Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets</a></h3>
+  <p>CISA adds CVE-2026-123903 to Known Exploited Vulns list</p>
+  <div class="src"><b>The Register</b> &nbsp;·&nbsp; 3h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Cybersecurity</span>
+  <h3><a href="https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain" target="_blank" rel="noopener">Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain</a></h3>
+  <p>Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations.</p>
+  <div class="src"><b>Dark Reading</b> &nbsp;·&nbsp; 3h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Cybersecurity</span>
+  <h3><a href="https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850" target="_blank" rel="noopener">Researcher forfeits bug bounty, publishes iOS sandbox escape zero day</a></h3>
+  <p>Bug hunter claims Apple has been sitting on their report since summer, so they&#x27;re going public before someone beats them to it</p>
+  <div class="src"><b>The Register</b> &nbsp;·&nbsp; 3h ago</div>
+</article></div>
+</section>
+<section class="reveal">
+  <div class="section-head">
+    <h2>Hardware &amp; Chips</h2><span class="line"></span>
+    <span class="count">05 stories</span>
+  </div>
+  <div class="beat-grid lead-left"><article class="story">
+  <span class="kicker">Hardware</span>
+  <h3><a href="https://www.techradar.com/pro/nvidia-and-amd-gpus-can-now-share-memory-inside-one-pc-thanks-to-an-open-source-hack-but-the-real-gains-are-narrower-than-they-look" target="_blank" rel="noopener">Nvidia and AMD GPUs can now share memory inside one PC thanks to an open source hack, but the real gains are narrower than they look</a></h3>
+  <p>A tiny kernel module lets a Radeon write straight into a GeForce&#x27;s VRAM, but so far it is Linux-only and tested on a single rig.</p>
+  <div class="src"><b>TechRadar</b> &nbsp;·&nbsp; 3h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Hardware</span>
+  <h3><a href="https://www.tomshardware.com/pc-components/dram/the-cxl-state-of-play-in-2026-ddr4-returns-to-servers-no-certified-switches-yet-and-memory-pooling-limited-to-one-confirmed-deployment" target="_blank" rel="noopener">The state of CXL in 2026: What’s in production, and what isn’t</a></h3>
+  <p>CXL memory expansion is in production at Meta and in preview at Microsoft, while Alibaba Cloud’s pooled memory is in limited release.</p>
+  <div class="src"><b>Tom&#x27;s Hardware</b> &nbsp;·&nbsp; 3h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Hardware</span>
+  <h3><a href="https://www.engadget.com/2340453/cpu-spec-doesnt-matter-as-much-as-you-think/" target="_blank" rel="noopener">This CPU spec doesn&#x27;t matter as much as you think</a></h3>
+  <p>There are many specs to consider when choosing a CPU, whether you&#x27;re building a gaming or productivity rig. But not all specs are equally important.</p>
+  <div class="src"><b>Engadget</b> &nbsp;·&nbsp; 6h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Hardware</span>
+  <h3><a href="https://www.techradar.com/pro/oracle-says-microsoft-quit-a-major-cloud-contract-but-it-was-able-to-sell-on-the-affected-gpus-almost-immediately" target="_blank" rel="noopener">Oracle says Microsoft quit a major cloud contract — but it was able to sell on the affected GPUs almost immediately</a></h3>
+  <p>Microsoft has ended a contract with Oracle that saw it rent GPU capacity – but Oracle has already found its next customer.</p>
+  <div class="src"><b>TechRadar</b> &nbsp;·&nbsp; 8h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Hardware</span>
+  <h3><a href="https://www.theregister.com/os-platforms/2026/12/15/windows-11-throws-a-tpm-tantrum-after-november-update/5316678" target="_blank" rel="noopener">Windows 11 throws a TPM tantrum after November update</a></h3>
+  <p>Missing security modules and some virtual configurations linked to CPU spikes, slow sign-ins, and freezes</p>
+  <div class="src"><b>The Register</b> &nbsp;·&nbsp; 9h ago</div>
+</article></div>
+</section>
+<section class="reveal">
+  <div class="section-head">
+    <h2>Software &amp; Dev</h2><span class="line"></span>
+    <span class="count">05 stories</span>
+  </div>
+  <div class="beat-grid"><article class="story">
+  <span class="kicker">Software</span>
+  <h3><a href="https://www.theregister.com/security/2026/12/15/nemesiis-worm-comes-alive-hunts-and-infects-unpatched-microsoft-iis-servers/5316807" target="_blank" rel="noopener">NemesIIS worm comes alive, hunts and infects unpatched Microsoft IIS servers</a></h3>
+  <p>Crims put victim discovery on autopilot</p>
+  <div class="src"><b>The Register</b> &nbsp;·&nbsp; 6h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Software</span>
+  <h3><a href="https://www.theregister.com/security/2026/12/15/macbook-jiggles-caught-on-sensors-let-researchers-log-keystrokes/5316780" target="_blank" rel="noopener">MacBook jiggles caught on sensors let researchers log keystrokes</a></h3>
+  <p>Wanna snoop on someone&#x27;s typing? IMU data accessible without a permission prompt could help</p>
+  <div class="src"><b>The Register</b> &nbsp;·&nbsp; 7h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Software</span>
+  <h3><a href="https://www.theregister.com/security/2026/12/15/apple-delays-watch-features-that-overheard-more-than-wearers-bargained-for/5316696" target="_blank" rel="noopener">Apple delays Watch features that overheard more than wearers bargained for</a></h3>
+  <p>Siri Recap and Live Rewind remain in beta as New Hampshire reviews consent and privacy concerns</p>
+  <div class="src"><b>The Register</b> &nbsp;·&nbsp; 10h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Software</span>
+  <h3><a href="https://www.theregister.com/security/2026/12/15/data-grabbing-grinches-target-sainsburys-christmas-food-orders/5316723" target="_blank" rel="noopener">Data-grabbing grinches target Sainsbury&#x27;s Christmas food orders</a></h3>
+  <p>Customer details may have been exposed, but you&#x27;ll still get your turkey, says supermarket</p>
+  <div class="src"><b>The Register</b> &nbsp;·&nbsp; 10h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Software</span>
+  <h3><a href="https://www.theregister.com/os-platforms/2026/12/15/microsoft-hotpatches-a-hotpatch-again/5316625" target="_blank" rel="noopener">Microsoft hotpatches a hotpatch again</a></h3>
+  <p>December update left some internal enterprise devices unable to boot – fix rolls out without a restart</p>
+  <div class="src"><b>The Register</b> &nbsp;·&nbsp; 13h ago</div>
+</article></div>
+</section>
+<section class="reveal">
+  <div class="section-head">
+    <h2>Business &amp; Big Tech</h2><span class="line"></span>
+    <span class="count">05 stories</span>
+  </div>
+  <div class="beat-grid lead-left"><article class="story">
+  <span class="kicker">Business</span>
+  <h3><a href="https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/" target="_blank" rel="noopener">Three former Sequoia investors raise $335M to make 20 bets on Indian founders</a></h3>
+  <p>The venture firm aims to back Indian founders with initial checks ranging from $5 million to $30 million.</p>
+  <div class="src"><b>TechCrunch</b> &nbsp;·&nbsp; 1h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Business</span>
+  <h3><a href="https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/" target="_blank" rel="noopener">Cash cow? Halter’s smart collars now have it valued at $5.3B</a></h3>
+  <p>Investors have fled agtech for years, but they&#x27;re apparently still happy to bet on the cow.</p>
+  <div class="src"><b>TechCrunch</b> &nbsp;·&nbsp; 1h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Business</span>
+  <h3><a href="https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/" target="_blank" rel="noopener">FDA approves unproven blood test for multiple cancers; experts wary</a></h3>
+  <p>The $800 test raises concerns about scary false positives and dangerous false negatives.</p>
+  <div class="src"><b>Ars Technica</b> &nbsp;·&nbsp; 2h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Business</span>
+  <h3><a href="https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/" target="_blank" rel="noopener">Texas lawmakers beg Trump for &quot;Operation Warp Speed approach&quot; to screwworm surge</a></h3>
+  <p>Cases of the parasitic flies have tripled since the start of November.</p>
+  <div class="src"><b>Ars Technica</b> &nbsp;·&nbsp; 6h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Business</span>
+  <h3><a href="https://www.theverge.com/gadgets/1056874/grand-theft-auto-vi-6-gta-playstation-5-ps5-deal-sale" target="_blank" rel="noopener">Grand Theft Auto VI on PS5 is discounted for the first time</a></h3>
+  <p>Own a PlayStation 5 but somehow don’t already have a copy of Grand Theft Auto VI? I know the spot on the venn diagram — small as it may be — is real, and this Woot deal is for people in that little sliver. The retailer is offering digital codes of the standard PS5 version […]</p>
+  <div class="src"><b>The Verge</b> &nbsp;·&nbsp; 6h ago</div>
+</article></div>
+</section>
+<section class="reveal">
+  <div class="section-head">
+    <h2>Gadgets &amp; Consumer</h2><span class="line"></span>
+    <span class="count">05 stories</span>
+  </div>
+  <div class="beat-grid"><article class="story">
+  <span class="kicker">Gadgets</span>
+  <h3><a href="https://www.engadget.com/2340436/ssd-speeds-drop-big-transfers-how-to-fix/" target="_blank" rel="noopener">Why your SSD speeds may drop during big file transfers (and how to improve it)</a></h3>
+  <p>SSDs are massively faster than HDDs - but not always by the same amount. Almost all SSDs will slow down partway through a large file transfer; here&#x27;s why.</p>
+  <div class="src"><b>Engadget</b> &nbsp;·&nbsp; just now</div>
+</article>
+<article class="story">
+  <span class="kicker">Gadgets</span>
+  <h3><a href="https://www.engadget.com/2347440/lg-debuts-its-next-micro-rgb-tv-tech-coming-to-ces-2027/" target="_blank" rel="noopener">LG debuts its next Micro RGB TV tech coming to CES 2027</a></h3>
+  <p>This year, the company will showcase peak color performance in a 116-inch display.</p>
+  <div class="src"><b>Engadget</b> &nbsp;·&nbsp; just now</div>
+</article>
+<article class="story">
+  <span class="kicker">Gadgets</span>
+  <h3><a href="https://www.techradar.com/pro/t-create-expert-p34f-portable-ssd-review" target="_blank" rel="noopener">The T-Create Expert P34F features a built-in Apple AirTag tracker, so I’ll never lose another portable SSD</a></h3>
+  <p>This is the first time I&#x27;ve seen a small portable SSD with integrated Apple Find My technology, so you&#x27;ll never lose your drive again.</p>
+  <div class="src"><b>TechRadar</b> &nbsp;·&nbsp; 2h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Gadgets</span>
+  <h3><a href="https://www.engadget.com/2347408/motorola-plans-foldable-phone-launch-on-january-6-at-ces-2027/" target="_blank" rel="noopener">Motorola plans foldable phone launch on January 6 at CES 2027</a></h3>
+  <p>It&#x27;s clearly aiming to rival the iPhone Duo and Galaxy Fold 8.</p>
+  <div class="src"><b>Engadget</b> &nbsp;·&nbsp; 3h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Gadgets</span>
+  <h3><a href="https://www.techradar.com/pro/phone-communications/this-usd430-rugged-smartphone-can-measure-distances-over-a-kilometer-away-and-packs-a-huge-11-000mah-battery" target="_blank" rel="noopener">This $430 rugged smartphone can measure distances over a kilometer away — and packs a huge 11,000mAh battery</a></h3>
+  <p>Ulefone&#x27;s rugged Armor 35 Pro Android smartphone doubles as a laser rangefinder, camping light and power bank</p>
+  <div class="src"><b>TechRadar</b> &nbsp;·&nbsp; 5h ago</div>
+</article></div>
+</section><footer class="colophon">
+      <b>THE BITSTREAM</b> is compiled automatically by an RSS-crawling agent.
+      Every headline links to its original publisher; summaries are condensed from
+      each outlet's own feed. Built 2026-12-16 01:49.
+      <div class="sources-list"><b>Wire sources &nbsp;·&nbsp;</b> AnandTech, Ars Technica, Ars Technica Tech, BleepingComputer, Dark Reading, Engadget, GitHub Blog, InfoQ, Krebs on Security, MIT Tech Review, TechCrunch, TechCrunch AI, TechRadar, The Hacker News, The Register, The Verge, Tom&#x27;s Hardware, VentureBeat AI</div>
+    </footer></main></body></html>
