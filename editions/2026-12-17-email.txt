@@ -1,0 +1,40 @@
+Subject: THE BITSTREAM — IT Daily, Thu Dec 17, 2026 (194 stories)
+
+Good morning,
+
+Today's IT briefing — 194 stories across 6 beats. Full edition (with working links) attached as PDF.
+
+LEAD — Human Advantages of Technology Teams in the Age of AI
+Humans feel dynamics like trust, intention, and belonging; we think together and can collectively work better. When we use AI, we should check our assumptions and be curious. Factors like the environment that we work in and psychological safety in our teams contribute to the performance of technology teams. By Ben…  (InfoQ)
+
+AI & MACHINE LEARNING
+  • US gov’t was warned of ‘systemic, industrial-scale’ smuggling of AI chips in Taiwan (Tom's Hardware)
+  • The risks threatening the UK’s AI infrastructure ambitions (TechRadar)
+  • Why is the world so worried about China’s control of rare earths? (MIT Tech Review)
+
+CYBERSECURITY
+  • Microsoft: Windows IIS2Bleed flaw now exploited in attacks (BleepingComputer)
+  • New GhostBroker Android malware uses 133 exploits to root devices (BleepingComputer)
+  • Kids' card details caught up in HyperJar payment processor breach (The Register)
+
+HARDWARE & CHIPS
+  • PC modder gives father's old 2003 Alienware Predator a custom watercooling loop and Ryzen 5800X3D update (Tom's Hardware)
+  • Save $450 on a 1440p gaming PC from iBuyPower with an RTX 5060 Ti 16GB and 7800X3D, starting from $1,849.99 (Tom's Hardware)
+  • TSMC announces a $22.6 billion 2nm-capable fab in Texas (Tom's Hardware)
+
+SOFTWARE & DEV
+  • Windows kept orphaned notification icons hanging around to shame badly behaved apps (The Register)
+  • Rust Anything Automates Incremental Rust Migrations Using Behavioral Recording and Replay (InfoQ)
+  • Redis recovering after attackers creamed creds, boosted backups (The Register)
+
+BUSINESS & BIG TECH
+  • Open models had a moment this year: Here's what you need to know about them. (Ars Technica)
+  • Tesla spent 2026 quietly quitting the car business (The Verge)
+  • Apple’s Vision Pro “feels like a dead product” to its own retail staff (TechCrunch)
+
+GADGETS & CONSUMER
+  • Google Pixel 11's Magic Capture feature to soon include a 24-hour storage warning (TechRadar)
+  • Unbeatable $107 ViewSonic VX2726 gaming monitor has a 240Hz refresh rate and premium-level video processing (Tom's Hardware)
+  • Why retailers need to prepare for life after a stolen login (TechRadar)
+
+— THE BITSTREAM, auto-compiled 2026-12-17 12:14
