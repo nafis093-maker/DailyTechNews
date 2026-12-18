@@ -1,0 +1,40 @@
+Subject: THE BITSTREAM — IT Daily, Fri Dec 18, 2026 (197 stories)
+
+Good morning,
+
+Today's IT briefing — 197 stories across 6 beats. Full edition (with working links) attached as PDF.
+
+LEAD — Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0
+The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious let an attacker slip hidden requests past the proxy, and a third makes it skip IP-based access rules in some 10.2.x…  (The Hacker News)
+
+AI & MACHINE LEARNING
+  • A study has shown that AI is still awful at identifying music, surprising absolutely no-one (TechRadar)
+  • Open-source AI tool compresses agent logs 1.4x tighter and 34x faster than top non-AI rival by using a small LLM (Tom's Hardware)
+  • Can AI help retailers stay one step ahead of cybercriminals? (TechRadar)
+
+CYBERSECURITY
+  • New Barracuda ESG vulnerability exploited in zero-day attacks (BleepingComputer)
+  • State-sponsored North Korean hackers stole 83% of all crypto taken in 2026, or $7.4 billion (Tom's Hardware)
+  • Deloitte data breach exposed info of nearly 390,000 employees (BleepingComputer)
+
+HARDWARE & CHIPS
+  • Nvidia will halt GPU sales to some 'regional cloud providers' as Jensen Huang says chipmaker will instead provide "integrated computer systems" (TechRadar)
+  • IBM thinks quantum computing could be worth $30 billion a year within the next decade — and is betting it's backed the next big trend (TechRadar)
+  • Congress found a guy they’re madder at than Jensen Huang (The Verge)
+
+SOFTWARE & DEV
+  • Enterprises eye PostgreSQL escape route from Oracle (The Register)
+  • Article: How Large JSON Payloads and Async Fan-Out Created GC Spikes During Performance Testing (InfoQ)
+  • Grafana's Notebooks Put Investigation Evidence in One Document (InfoQ)
+
+BUSINESS & BIG TECH
+  • NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries (The Verge)
+  • Dreame drops out of CES 2027 amid signs of financial trouble (The Verge)
+  • Tesla Cybercab crash in Texas comes amid robotaxi expansion (TechCrunch)
+
+GADGETS & CONSUMER
+  • Microsoft advises Windows 11 reinstall to fix update fails, but don't panic (TechRadar)
+  • Russia plans 50GB foreign data cap to price citizens out of VPNs (TechRadar)
+  • When changing a Windows network setting could set your laptop on fire (The Register)
+
+— THE BITSTREAM, auto-compiled 2026-12-18 11:53
