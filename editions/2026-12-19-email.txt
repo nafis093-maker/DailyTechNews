@@ -1,0 +1,40 @@
+Subject: THE BITSTREAM — IT Daily, Sat Dec 19, 2026 (132 stories)
+
+Good morning,
+
+Today's IT briefing — 132 stories across 6 beats. Full edition (with working links) attached as PDF.
+
+LEAD — Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP
+A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off. A kernel fix has been…  (The Hacker News)
+
+AI & MACHINE LEARNING
+  • Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA (The Hacker News)
+  • 'This is one of the defining moments in human history' Anthropic cofounder on how what's coming in AI might feel like '10 times this year' (TechRadar)
+  • a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse (TechCrunch AI)
+
+CYBERSECURITY
+  • Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers (The Hacker News)
+  • Quest Diagnostics breach exposes health data of 2.45 million patients (BleepingComputer)
+  • Hackers claim they stole 102 million records from Amazon — but the company says it hasn't seen any breaches (TechRadar)
+
+HARDWARE & CHIPS
+  • Free open-source tool revives Nvidia gaming laptops stuck at 210 MHz with impossible 752W power readings (Tom's Hardware)
+  • 15-year-old AMD GPUs get a Vulkan update thanks to a lone Valve developer (Tom's Hardware)
+  • Nvidia's board tells Congress it spoke with Trump admin a day after Jensen Huang resigned (Tom's Hardware)
+
+SOFTWARE & DEV
+  • Cloudflare Introduces Spending Limits for Workers and Durable Objects (InfoQ)
+  • PBS station learned “important lessons” after losing access to 50TB of data (Ars Technica Tech)
+  • A new era of meaner, stealthier payment card skimming attacks is dawning (Ars Technica Tech)
+
+BUSINESS & BIG TECH
+  • Cybersecurity leaders are not alright (TechCrunch)
+  • What Colossal didn’t say about its dire wolves (TechCrunch)
+  • Chemists turn carbon dioxide from the air into recyclable plastic (Ars Technica)
+
+GADGETS & CONSUMER
+  • US soldier who won $400,000 on Polymarket from Maduro bet convicted of wire fraud (Engadget)
+  • Meta can use your Muse conversations to personalize ads on Facebook and Instagram (Engadget)
+  • MSI's 2TB Spatium M560 PCIe 5.0 SSD drops to just $279.99 (TechRadar)
+
+— THE BITSTREAM, auto-compiled 2026-12-19 11:23

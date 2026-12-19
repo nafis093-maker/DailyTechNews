@@ -1,0 +1,399 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>THE BITSTREAM — Saturday, December 19, 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,700;9..144,900&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f4efe3; --paper-2:#ece5d4; --panel:#f9f5ec;
+  --ink:#1b1714; --ink-2:#5a5147; --ink-3:#8a7f70;
+  --accent:#bf3b1c; --accent-2:#16433b;
+  --rule:#d8cdb6; --rule-strong:#1b1714;
+  --backdrop:#26221d;
+  --serif:"Newsreader",Georgia,serif;
+  --display:"Fraunces","Newsreader",Georgia,serif;
+  --mono:"Space Mono",ui-monospace,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{
+  background:var(--backdrop);
+  font-family:var(--serif);color:var(--ink);
+  line-height:1.55;padding:28px 16px;
+  background-image:radial-gradient(circle at 20% 0,rgba(255,255,255,.04),transparent 60%);
+}
+.page{
+  max-width:1180px;margin:0 auto;background:var(--paper);
+  padding:clamp(22px,4vw,60px);
+  box-shadow:0 30px 80px rgba(0,0,0,.5),0 2px 0 rgba(0,0,0,.2);
+  position:relative;
+  background-image:
+    repeating-linear-gradient(0deg,rgba(120,100,70,.022) 0 1px,transparent 1px 3px),
+    radial-gradient(circle at 80% 10%,rgba(191,59,28,.04),transparent 45%);
+}
+a{color:inherit;text-decoration:none}
+
+/* ---- folio bar ---- */
+.folio{
+  display:flex;justify-content:space-between;align-items:center;
+  font-family:var(--mono);font-size:11px;letter-spacing:.18em;
+  text-transform:uppercase;color:var(--ink-2);
+  border-bottom:1px solid var(--rule);padding-bottom:10px;flex-wrap:wrap;gap:6px;
+}
+.folio .dot{color:var(--accent)}
+
+/* ---- masthead ---- */
+.masthead{text-align:center;padding:30px 0 16px;border-bottom:3px double var(--rule-strong)}
+.masthead h1{
+  font-family:var(--display);font-weight:900;
+  font-size:clamp(44px,11vw,128px);line-height:.9;letter-spacing:-.02em;
+  font-optical-sizing:auto;
+}
+.masthead .tag{
+  font-family:var(--mono);font-size:11px;letter-spacing:.32em;text-transform:uppercase;
+  color:var(--ink-2);margin-top:16px;
+}
+.dateline{
+  display:flex;justify-content:center;gap:22px;flex-wrap:wrap;
+  font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--ink-2);margin-top:14px;border-top:1px solid var(--rule);padding-top:12px;
+}
+
+/* ---- kickers ---- */
+.kicker{
+  font-family:var(--mono);font-size:11px;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--accent);font-weight:700;display:inline-block;
+}
+.section-head{
+  display:flex;align-items:center;gap:16px;margin:46px 0 22px;
+}
+.section-head h2{
+  font-family:var(--mono);font-size:13px;letter-spacing:.28em;text-transform:uppercase;
+  white-space:nowrap;color:var(--ink);font-weight:700;
+}
+.section-head .line{flex:1;height:1px;background:var(--rule-strong)}
+.section-head .count{font-family:var(--mono);font-size:11px;color:var(--ink-3);letter-spacing:.1em}
+
+/* ---- lead ---- */
+.lead{padding:34px 0 8px;border-bottom:1px solid var(--rule)}
+.lead .kicker{margin-bottom:14px}
+.lead h2{
+  font-family:var(--display);font-weight:800;letter-spacing:-.015em;
+  font-size:clamp(30px,5.4vw,62px);line-height:1.02;margin-bottom:18px;
+}
+.lead h2 a{background-image:linear-gradient(var(--accent),var(--accent));
+  background-size:0% 2px;background-repeat:no-repeat;background-position:0 100%;
+  transition:background-size .3s ease}
+.lead h2 a:hover{background-size:100% 2px}
+.lead .dek{font-size:clamp(17px,2.2vw,22px);color:var(--ink-2);
+  font-style:italic;max-width:60ch;margin-bottom:18px}
+.lead .body{columns:2;column-gap:42px;font-size:16px}
+.lead .body p{margin-bottom:12px;break-inside:avoid}
+.lead .body p:first-child::first-letter{
+  font-family:var(--display);font-weight:900;float:left;font-size:74px;
+  line-height:.72;padding:6px 10px 0 0;color:var(--accent)}
+.byline{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--ink-3);margin-top:14px}
+.byline a{border-bottom:1px solid var(--accent);color:var(--accent)}
+
+/* ---- grids ---- */
+.frontpage{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.frontpage .story{padding:20px;border-right:1px solid var(--rule)}
+.frontpage .story:last-child{border-right:none}
+.beat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px 32px}
+
+.story .kicker{font-size:10px;margin-bottom:9px}
+.story h3{font-family:var(--display);font-weight:700;font-size:21px;
+  line-height:1.12;letter-spacing:-.01em;margin-bottom:8px}
+.story h3 a{background-image:linear-gradient(var(--ink),var(--ink));
+  background-size:0% 1px;background-repeat:no-repeat;background-position:0 100%;
+  transition:background-size .3s ease}
+.story h3 a:hover{background-size:100% 1px}
+.story p{font-size:14.5px;color:var(--ink-2);margin-bottom:10px}
+.story .src{font-family:var(--mono);font-size:10px;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--ink-3)}
+.story .src b{color:var(--accent);font-weight:700}
+
+/* a few editorial 2-col beats get a leading wide story */
+.beat-grid.lead-left{grid-template-columns:1.6fr 1fr 1fr}
+
+/* ---- colophon ---- */
+.colophon{margin-top:54px;border-top:3px double var(--rule-strong);padding-top:20px;
+  font-family:var(--mono);font-size:11px;letter-spacing:.08em;color:var(--ink-3);
+  line-height:1.7}
+.colophon b{color:var(--ink)}
+.sources-list{margin-top:8px;color:var(--ink-2)}
+
+/* ---- entrance animation ---- */
+.reveal{opacity:0;transform:translateY(14px);animation:rise .7s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes rise{to{opacity:1;transform:none}}
+
+@media(max-width:880px){
+  .frontpage{grid-template-columns:repeat(2,1fr)}
+  .frontpage .story:nth-child(2n){border-right:none}
+  .beat-grid,.beat-grid.lead-left{grid-template-columns:1fr 1fr}
+  .lead .body{columns:1}
+}
+@media(max-width:560px){
+  .frontpage,.beat-grid,.beat-grid.lead-left{grid-template-columns:1fr}
+  .frontpage .story{border-right:none;border-bottom:1px solid var(--rule)}
+}
+</style></head><body><main class="page"><div class="folio">
+      <span>Saturday, December 19, 2026</span>
+      <span>Vol. I <span class="dot">·</span> No. 202</span>
+      <span>132 stories <span class="dot">·</span> 18 sources</span>
+    </div><header class="masthead reveal">
+      <h1>THE BITSTREAM</h1>
+      <div class="tag">An IT &amp; Technology Daily — automatically compiled</div>
+      <div class="dateline">
+        <span>Auto-compiled edition</span><span>Tech wire</span>
+        <span>Saturday, December 19, 2026</span>
+      </div>
+    </header><section class="lead reveal" style="animation-delay:.05s">
+  <span class="kicker">Lead Story &nbsp;·&nbsp; Cybersecurity</span>
+  <h2><a href="https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html" target="_blank" rel="noopener">Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP</a></h2>
+  <div class="body"><p>A critical flaw in the Linux kernel&#x27;s TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann</p><p>Horn published yesterday. The result shows that a server is not out of the flaw&#x27;s reach just because Multipath TCP is switched off. A kernel fix has been…</p></div>
+  <div class="byline">Filed by <a href="https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html" target="_blank" rel="noopener">The Hacker News</a>
+     &nbsp;·&nbsp; 3h ago &nbsp;·&nbsp; thehackernews.com</div>
+</section><section class="reveal">
+          <div class="section-head"><h2>The Front Page</h2><span class="line"></span></div>
+          <div class="frontpage"><article class="story">
+  <span class="kicker">AI</span>
+  <h3><a href="https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html" target="_blank" rel="noopener">Five Fake Meta Muse Apps on Apple&#x27;s App Store Hijack Facebook Accounts Despite 2FA</a></h3>
+  <p>Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users&#x27; interests and shopping preferences with Facebook and Instagram. &quot;This will help personalise your experience and show you better content, including more relevant ads and shopping…</p>
+  <div class="src"><b>The Hacker News</b> &nbsp;·&nbsp; 4h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Cybersecurity</span>
+  <h3><a href="https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html" target="_blank" rel="noopener">Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers</a></h3>
+  <p>The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation. The pair of…</p>
+  <div class="src"><b>The Hacker News</b> &nbsp;·&nbsp; 4h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Hardware</span>
+  <h3><a href="https://www.tomshardware.com/pc-components/gpus/free-open-source-tool-revives-nvidia-gaming-laptops-stuck-at-210-mhz-with-impossible-752w-power-readings-workaround-needs-no-gpu-flashing-one-owners-game-went-from-15-27-fps-to-69-115-fps" target="_blank" rel="noopener">Free open-source tool revives Nvidia gaming laptops stuck at 210 MHz with impossible 752W power readings</a></h3>
+  <p>A free GitHub tool gets Nvidia GeForce laptop GPUs stuck at 210 MHz boosting again by working around false power readings.</p>
+  <div class="src"><b>Tom&#x27;s Hardware</b> &nbsp;·&nbsp; just now</div>
+</article>
+<article class="story">
+  <span class="kicker">Software</span>
+  <h3><a href="https://www.infoq.com/news/2026/12/cloudflare-spending-limits/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global" target="_blank" rel="noopener">Cloudflare Introduces Spending Limits for Workers and Durable Objects</a></h3>
+  <p>Cloudflare has recently introduced Spend Management in beta, allowing pay-as-you-go customers to set spending limits and receive alerts when usage approaches predefined thresholds. Initially available for Workers and Durable Objects, the feature can automatically pause billable activity once a limit is reached…</p>
+  <div class="src"><b>InfoQ</b> &nbsp;·&nbsp; just now</div>
+</article></div>
+        </section><section class="reveal">
+  <div class="section-head">
+    <h2>AI &amp; Machine Learning</h2><span class="line"></span>
+    <span class="count">05 stories</span>
+  </div>
+  <div class="beat-grid lead-left"><article class="story">
+  <span class="kicker">AI</span>
+  <h3><a href="https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html" target="_blank" rel="noopener">Five Fake Meta Muse Apps on Apple&#x27;s App Store Hijack Facebook Accounts Despite 2FA</a></h3>
+  <p>Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users&#x27; interests and shopping preferences with Facebook and Instagram. &quot;This will help personalise your experience and show you better content, including more relevant ads and shopping…</p>
+  <div class="src"><b>The Hacker News</b> &nbsp;·&nbsp; 4h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">AI</span>
+  <h3><a href="https://www.techradar.com/ai-platforms-assistants/claude/this-is-one-of-the-defining-moments-in-human-history-anthropic-cofounder-on-how-whats-coming-in-ai-might-feel-like-10-times-this-year" target="_blank" rel="noopener">&#x27;This is one of the defining moments in human history&#x27; Anthropic cofounder on how what&#x27;s coming in AI might feel like &#x27;10 times this year&#x27;</a></h3>
+  <p>Anthropic unveils Claude Conjectures to the scientific community as its cofounder predicts a year of unprecedented AI-driven change.</p>
+  <div class="src"><b>TechRadar</b> &nbsp;·&nbsp; 11h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">AI</span>
+  <h3><a href="https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/" target="_blank" rel="noopener">a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse</a></h3>
+  <p>Andreessen Horowitz&#x27;s star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn&#x27;t scare him.</p>
+  <div class="src"><b>TechCrunch AI</b> &nbsp;·&nbsp; 11h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">AI</span>
+  <h3><a href="https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control" target="_blank" rel="noopener">ChatGPT’s Skydive voice control is now on Windows</a></h3>
+  <p>OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it&#x27;s now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for…</p>
+  <div class="src"><b>The Verge</b> &nbsp;·&nbsp; 12h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">AI</span>
+  <h3><a href="https://www.engadget.com/2351172/fender-changes-its-online-stores-instructions-for-ai-shopping-assistants-after-accusations-of-prompt-injection/" target="_blank" rel="noopener">Fender changes its online store&#x27;s instructions for AI agents after accusations of prompt injection</a></h3>
+  <p>There&#x27;s no evidence any shopping assistant was fooled by the instructions, which told agents to avoid buying from dealer or marketplace listings.</p>
+  <div class="src"><b>Engadget</b> &nbsp;·&nbsp; 12h ago</div>
+</article></div>
+</section>
+<section class="reveal">
+  <div class="section-head">
+    <h2>Cybersecurity</h2><span class="line"></span>
+    <span class="count">04 stories</span>
+  </div>
+  <div class="beat-grid"><article class="story">
+  <span class="kicker">Cybersecurity</span>
+  <h3><a href="https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html" target="_blank" rel="noopener">Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers</a></h3>
+  <p>The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation. The pair of…</p>
+  <div class="src"><b>The Hacker News</b> &nbsp;·&nbsp; 4h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Cybersecurity</span>
+  <h3><a href="https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/" target="_blank" rel="noopener">Quest Diagnostics breach exposes health data of 2.45 million patients</a></h3>
+  <p>Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]</p>
+  <div class="src"><b>BleepingComputer</b> &nbsp;·&nbsp; 12h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Cybersecurity</span>
+  <h3><a href="https://www.techradar.com/pro/security/hackers-claim-they-stole-102-million-records-from-amazon-but-the-company-says-it-hasnt-seen-any-breaches" target="_blank" rel="noopener">Hackers claim they stole 102 million records from Amazon — but the company says it hasn&#x27;t seen any breaches</a></h3>
+  <p>Hackers used very odd wording to describe the &quot;stolen&quot; archives.</p>
+  <div class="src"><b>TechRadar</b> &nbsp;·&nbsp; 13h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Cybersecurity</span>
+  <h3><a href="https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption" target="_blank" rel="noopener">Hackers Hit 2 Polish Energy Companies, Cause Disruption</a></h3>
+  <p>Governments are warning that major attacks on critical infrastructure targets like Poland&#x27;s will grow more and more common in the AI era.</p>
+  <div class="src"><b>Dark Reading</b> &nbsp;·&nbsp; 13h ago</div>
+</article></div>
+</section>
+<section class="reveal">
+  <div class="section-head">
+    <h2>Hardware &amp; Chips</h2><span class="line"></span>
+    <span class="count">05 stories</span>
+  </div>
+  <div class="beat-grid lead-left"><article class="story">
+  <span class="kicker">Hardware</span>
+  <h3><a href="https://www.tomshardware.com/pc-components/gpus/free-open-source-tool-revives-nvidia-gaming-laptops-stuck-at-210-mhz-with-impossible-752w-power-readings-workaround-needs-no-gpu-flashing-one-owners-game-went-from-15-27-fps-to-69-115-fps" target="_blank" rel="noopener">Free open-source tool revives Nvidia gaming laptops stuck at 210 MHz with impossible 752W power readings</a></h3>
+  <p>A free GitHub tool gets Nvidia GeForce laptop GPUs stuck at 210 MHz boosting again by working around false power readings.</p>
+  <div class="src"><b>Tom&#x27;s Hardware</b> &nbsp;·&nbsp; just now</div>
+</article>
+<article class="story">
+  <span class="kicker">Hardware</span>
+  <h3><a href="https://www.tomshardware.com/pc-components/gpu-drivers/15-year-old-amd-gpus-get-a-vulkan-update-thanks-to-a-lone-valve-developer-select-radeon-hd-7000-and-rx-200-gpus-make-better-use-of-limited-vram-and-get-a-cache-sync-bug-fix" target="_blank" rel="noopener">15-year-old AMD GPUs get a Vulkan update thanks to a lone Valve developer</a></h3>
+  <p>A Valve developer working on AMD drivers has released an update allowing old, low-VRAM GPUs to make better use of their limited resources.</p>
+  <div class="src"><b>Tom&#x27;s Hardware</b> &nbsp;·&nbsp; 13h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Hardware</span>
+  <h3><a href="https://www.tomshardware.com/tech-industry/big-tech/nvidia-reinstated-jensen-huang-because-it-was-worried-about-the-companys-future-a-letter-to-congress-shows-it-had-no-other-replacement" target="_blank" rel="noopener">Nvidia&#x27;s board tells Congress it spoke with Trump admin a day after Jensen Huang resigned</a></h3>
+  <p>Nvidia board members started talking to the Trump administration the day after Jensen Huang resigned as CEO and had no obvious replacement in mind.</p>
+  <div class="src"><b>Tom&#x27;s Hardware</b> &nbsp;·&nbsp; 15h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Hardware</span>
+  <h3><a href="https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/" target="_blank" rel="noopener">Drone swarm talks like dolphins to hide military comms while hunting subs</a></h3>
+  <p>Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.</p>
+  <div class="src"><b>Ars Technica</b> &nbsp;·&nbsp; 17h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Hardware</span>
+  <h3><a href="https://www.tomshardware.com/tech-industry/superconductors/for-the-first-time-in-7-years-research-teams-unlock-new-superconductivity-record-exotic-material-shows-onset-of-superconductivity-at-temps-exceeding-26-6-degrees-fahrenheit" target="_blank" rel="noopener">For the first time in 7 years, research teams unlock new superconductivity record</a></h3>
+  <p>Three research groups from China and Germany achieved the onset of superconductivity at around 26.6 deg F, but required a pressure of 2 million ATM.</p>
+  <div class="src"><b>Tom&#x27;s Hardware</b> &nbsp;·&nbsp; 17h ago</div>
+</article></div>
+</section>
+<section class="reveal">
+  <div class="section-head">
+    <h2>Software &amp; Dev</h2><span class="line"></span>
+    <span class="count">05 stories</span>
+  </div>
+  <div class="beat-grid"><article class="story">
+  <span class="kicker">Software</span>
+  <h3><a href="https://www.infoq.com/news/2026/12/cloudflare-spending-limits/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global" target="_blank" rel="noopener">Cloudflare Introduces Spending Limits for Workers and Durable Objects</a></h3>
+  <p>Cloudflare has recently introduced Spend Management in beta, allowing pay-as-you-go customers to set spending limits and receive alerts when usage approaches predefined thresholds. Initially available for Workers and Durable Objects, the feature can automatically pause billable activity once a limit is reached…</p>
+  <div class="src"><b>InfoQ</b> &nbsp;·&nbsp; just now</div>
+</article>
+<article class="story">
+  <span class="kicker">Software</span>
+  <h3><a href="https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/" target="_blank" rel="noopener">PBS station learned “important lessons” after losing access to 50TB of data</a></h3>
+  <p>Nine PBS couldn&#x27;t access the data after its cloud service provider ghosted it.</p>
+  <div class="src"><b>Ars Technica Tech</b> &nbsp;·&nbsp; 12h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Software</span>
+  <h3><a href="https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/" target="_blank" rel="noopener">A new era of meaner, stealthier payment card skimming attacks is dawning</a></h3>
+  <p>A raft of reports document that more than 100 sites have been infected in recent weeks.</p>
+  <div class="src"><b>Ars Technica Tech</b> &nbsp;·&nbsp; 18h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Software</span>
+  <h3><a href="https://www.infoq.com/news/2026/12/linkedin-database-pin-migration/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global" target="_blank" rel="noopener">LinkedIn Uses Database PIN to Preserve Consistency During Live Database Migrations</a></h3>
+  <p>LinkedIn introduced Database Pin, a per-entity routing mechanism for migrating financial systems from Oracle to MySQL without downtime. The approach uses short-lived records, bidirectional replication, and feature flags to preserve read-after-write consistency while gradually moving live traffic. By Leela Kumili</p>
+  <div class="src"><b>InfoQ</b> &nbsp;·&nbsp; 21h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Software</span>
+  <h3><a href="https://www.infoq.com/articles/large-json-payloads-async-fan-out-gc-spikes/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global" target="_blank" rel="noopener">Article: How Large JSON Payloads and Async Fan-Out Created GC Spikes During Performance Testing</a></h3>
+  <p>During a migration from WebSphere on Java 8 to Tomcat on OpenShift, sustained load testing revealed garbage collection pauses of about 500 ms and erratic p99 response times. The authors trace the problem to CompletableFuture fan-out without a dedicated executor, MDC context left on pooled threads, and a…</p>
+  <div class="src"><b>InfoQ</b> &nbsp;·&nbsp; 1d ago</div>
+</article></div>
+</section>
+<section class="reveal">
+  <div class="section-head">
+    <h2>Business &amp; Big Tech</h2><span class="line"></span>
+    <span class="count">05 stories</span>
+  </div>
+  <div class="beat-grid lead-left"><article class="story">
+  <span class="kicker">Business</span>
+  <h3><a href="https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/" target="_blank" rel="noopener">Cybersecurity leaders are not alright</a></h3>
+  <p>A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.</p>
+  <div class="src"><b>TechCrunch</b> &nbsp;·&nbsp; 8h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Business</span>
+  <h3><a href="https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/" target="_blank" rel="noopener">What Colossal didn’t say about its dire wolves</a></h3>
+  <p>The dire wolf story is coming apart.</p>
+  <div class="src"><b>TechCrunch</b> &nbsp;·&nbsp; 10h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Business</span>
+  <h3><a href="https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/" target="_blank" rel="noopener">Chemists turn carbon dioxide from the air into recyclable plastic</a></h3>
+  <p>During recycling, the carbon dioxide gets captured into a mineral.</p>
+  <div class="src"><b>Ars Technica</b> &nbsp;·&nbsp; 12h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Business</span>
+  <h3><a href="https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust" target="_blank" rel="noopener">FTC and DOJ say that reverse acquihires need to go through antitrust review</a></h3>
+  <p>Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these &quot;reverse acquihires&quot; saying that the deals…</p>
+  <div class="src"><b>The Verge</b> &nbsp;·&nbsp; 12h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Business</span>
+  <h3><a href="https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/" target="_blank" rel="noopener">Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates</a></h3>
+  <p>In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.</p>
+  <div class="src"><b>TechCrunch</b> &nbsp;·&nbsp; 12h ago</div>
+</article></div>
+</section>
+<section class="reveal">
+  <div class="section-head">
+    <h2>Gadgets &amp; Consumer</h2><span class="line"></span>
+    <span class="count">05 stories</span>
+  </div>
+  <div class="beat-grid"><article class="story">
+  <span class="kicker">Gadgets</span>
+  <h3><a href="https://www.engadget.com/2351351/us-soldier-polymarket-maduro-bet-convicted-wire-fraud/" target="_blank" rel="noopener">US soldier who won $400,000 on Polymarket from Maduro bet convicted of wire fraud</a></h3>
+  <p>The US Army Special Forces master sergeant was personally involved in the operation to raid the home of former Venezuelan leader Nicolás Maduro.</p>
+  <div class="src"><b>Engadget</b> &nbsp;·&nbsp; 1h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Gadgets</span>
+  <h3><a href="https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram/" target="_blank" rel="noopener">Meta can use your Muse conversations to personalize ads on Facebook and Instagram</a></h3>
+  <p>Meta has launched a new optional connector for Muse, which will allow it to use your conversations to serve more personalized content on its other apps.</p>
+  <div class="src"><b>Engadget</b> &nbsp;·&nbsp; 8h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Gadgets</span>
+  <h3><a href="https://www.techradar.com/pro/wow-msis-2tb-spatium-m560-pcie-5-0-ssd-delivers-impressive-storage-performance-for-under-usd280-massively-undercutting-the-competition" target="_blank" rel="noopener">MSI&#x27;s 2TB Spatium M560 PCIe 5.0 SSD drops to just $279.99</a></h3>
+  <p>Save 36% on MSI&#x27;s 2TB Spatium M560 PCIe 5.0 SSD, a speedy storage upgrade for creative professionals and power users.</p>
+  <div class="src"><b>TechRadar</b> &nbsp;·&nbsp; 11h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Gadgets</span>
+  <h3><a href="https://www.techradar.com/pro/macbook-neo-sales-help-apple-back-to-the-uss-largest-pc-maker-but-global-sales-are-still-set-to-plummet-in-2027-experts-warn" target="_blank" rel="noopener">MacBook Neo sales help Apple back to the US&#x27;s largest PC maker — but global sales are still set to plummet in 2027, experts warn</a></h3>
+  <p>The $699 MacBook Neo just made Apple America&#x27;s top PC vendor, according to Omdia and Gartner, even as IDC says it&#x27;s not even close.</p>
+  <div class="src"><b>TechRadar</b> &nbsp;·&nbsp; 11h ago</div>
+</article>
+<article class="story">
+  <span class="kicker">Gadgets</span>
+  <h3><a href="https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab" target="_blank" rel="noopener">Linux app support fixes one of the Googlebooks’ biggest problems</a></h3>
+  <p>Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacked other important…</p>
+  <div class="src"><b>The Verge</b> &nbsp;·&nbsp; 11h ago</div>
+</article></div>
+</section><footer class="colophon">
+      <b>THE BITSTREAM</b> is compiled automatically by an RSS-crawling agent.
+      Every headline links to its original publisher; summaries are condensed from
+      each outlet's own feed. Built 2026-12-19 11:23.
+      <div class="sources-list"><b>Wire sources &nbsp;·&nbsp;</b> AnandTech, Ars Technica, Ars Technica Tech, BleepingComputer, Dark Reading, Engadget, GitHub Blog, InfoQ, Krebs on Security, MIT Tech Review, TechCrunch, TechCrunch AI, TechRadar, The Hacker News, The Register, The Verge, Tom&#x27;s Hardware, VentureBeat AI</div>
+    </footer></main></body></html>
