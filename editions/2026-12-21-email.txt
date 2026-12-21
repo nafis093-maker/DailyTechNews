@@ -1,0 +1,40 @@
+Subject: THE BITSTREAM — IT Daily, Mon Dec 21, 2026 (107 stories)
+
+Good morning,
+
+Today's IT briefing — 107 stories across 6 beats. Full edition (with working links) attached as PDF.
+
+LEAD — The Download: AI’s hidden methane problem and our hunt for young innovators
+This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that…  (MIT Tech Review)
+
+AI & MACHINE LEARNING
+  • Despite going 'all in' on AI and testing a vibe-coded launcher, Epic Games bans AI models from training on its games (Tom's Hardware)
+  • Senate unanimously passes bill to curb AI chip exports amid China concerns (Engadget)
+  • ChatGPT just gave one user an unexpected $850 Christmas present (TechRadar)
+
+CYBERSECURITY
+  • How SelectQuote Turned Compliance Into Better Access Control (Dark Reading)
+  • America's Cybersecurity Wake-Up Call (Dark Reading)
+  • Nestlé data breach exposed information of 1 million accounts (BleepingComputer)
+
+HARDWARE & CHIPS
+  • PlayStation deletes nostalgic Christmas post about games under the tree after massive backlash over 2028 disc-free plans — reply calling out Sony's disc cutoff hits nearly 160,000 likes (Tom's Hardware)
+  • Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known piracy operation — lawsuit claims 2,000 AWS servers ran torrents for 21 months (Tom's Hardware)
+  • Windows now runs directly on PS4 hardware thanks to open-source tools, no VM or compatibility layer needed (Tom's Hardware)
+
+SOFTWARE & DEV
+  • ESA BepiColombo suffers sunshield attachment issues (The Register)
+  • AWS Simplifies Hive-to-Iceberg Migration with Managed S3 Tables Capability (InfoQ)
+  • It's not the end of the world as we know it, and we don't feel fine (The Register)
+
+BUSINESS & BIG TECH
+  • The underrated pleasures of an internet radio (TechCrunch)
+  • The US is supercharging car dependency (The Verge)
+  • What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer. (Ars Technica)
+
+GADGETS & CONSUMER
+  • Here's how much an iPod cost in 2001 vs 2026 (Engadget)
+  • 5 common problems with the Xbox Series X and how to fix them (Engadget)
+  • My kingdom for better Big Tech criticism in Hollywood (Engadget)
+
+— THE BITSTREAM, auto-compiled 2026-12-21 14:00
