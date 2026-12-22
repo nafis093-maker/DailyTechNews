@@ -1,0 +1,40 @@
+Subject: THE BITSTREAM — IT Daily, Tue Dec 22, 2026 (182 stories)
+
+Good morning,
+
+Today's IT briefing — 182 stories across 6 beats. Full edition (with working links) attached as PDF.
+
+LEAD — Decoy hard drive stuffed with a GPS tracker and encrypted 4K MrBeast videos unmasks suspected Chinese operatives — five-month sting unravels months-long Signal tip line hijack
+Chinese intelligence operatives allegedly hijacked The Intercept’s confidential Signal tip line for months via a username vulnerability to steal U.S. intelligence secrets, according to a five-month counter-espionage investigation by Hewa Network.  (Tom's Hardware)
+
+AI & MACHINE LEARNING
+  • AI is now moving into the real world of business — but not all pilots are driving success just yet (TechRadar)
+  • Amazon goes nuclear with deal for 12 small modular reactors for AI data centers — up to 960 MW project is Amazon's third nuclear deal toward its 5 GW goal (Tom's Hardware)
+  • Anthropic’s AI agents bury themselves in bureaucracy, asking for permission 61,435 times in one day and adding 11 agents just for paperwork — internal rulebooks surged 1,200% in three weeks (Tom's Hardware)
+
+CYBERSECURITY
+  • Apple wraps up another iPhone zero-day just in time for Christmas (The Register)
+  • Archetyp dark web marketplace admin gets nine years in prison (BleepingComputer)
+  • Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym (The Hacker News)
+
+HARDWARE & CHIPS
+  • ASML and EU condemn new US bans on chipmaking equipment for China — warn servicing curbs could worsen chip shortages and put IP at risk (Tom's Hardware)
+  • New open-source tool revives searching the shuttered Anna's Archive — Swarmholler packs 11.86 million records into 1.71 GiB, draws AI-coding scrutiny (Tom's Hardware)
+  • Save $700 on Acer's powerful Predator Orion 6000 creative desktop (TechRadar)
+
+SOFTWARE & DEV
+  • Strands Evals Harness Optimization Improves Agent Success Rates While Reducing Token Usage (InfoQ)
+  • UK tax collector gambled on delaying 6-year-old patch – and lost 8.5M customer records (The Register)
+  • SpaceX launches Starship and catches a Super Heavy Booster (The Register)
+
+BUSINESS & BIG TECH
+  • The Arc browser is dead. It’s also everywhere (The Verge)
+  • The danger in Surprise (The Verge)
+  • Meta Muses can now talk to each other (The Verge)
+
+GADGETS & CONSUMER
+  • Chinese companies showed us that smartphones don't have to fold to be interesting (Engadget)
+  • There's a new $99 smartphone that makes you vibe code all your own apps (TechRadar)
+  • An Xbox outage is stopping users from playing 'most games' (Engadget)
+
+— THE BITSTREAM, auto-compiled 2026-12-22 13:21
