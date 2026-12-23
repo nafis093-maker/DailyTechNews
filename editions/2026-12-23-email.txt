@@ -1,0 +1,40 @@
+Subject: THE BITSTREAM — IT Daily, Wed Dec 23, 2026 (144 stories)
+
+Good morning,
+
+Today's IT briefing — 144 stories across 6 beats. Full edition (with working links) attached as PDF.
+
+LEAD — TrendForce forecasts mild NAND flash oversupply and improving DRAM supply in 2027 — stricter US government rules against remote AI GPU access from China squeeze cloud service provider revenues, tightening spending plans
+Semiconductor analyst firm TrendForce says that the U.S. Bureau of Industry and Security's crackdown on Chinese AI labs remotely accessing American accelerators will lead to lower server demand, potentially reducing DRAM and NAND pricing in 2027.  (Tom's Hardware)
+
+AI & MACHINE LEARNING
+  • Apple fans are blasting Siri AI’s ‘absolutely ridiculous’ usage limits (TechRadar)
+  • Anthropic Shifts Claude Code Best Practices From Prompt Tuning to Automated Harness Controls (InfoQ)
+  • No human in the loop (The Verge)
+
+CYBERSECURITY
+  • Why Helpdesk Verification Has to Work Both Ways (The Hacker News)
+  • Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets (The Hacker News)
+  • Financial services giant Voya discloses data breach affecting advisors (BleepingComputer)
+
+HARDWARE & CHIPS
+  • Save $456 on a new PC build with 32GB of memory with this bundle — DDR5-6000 RAM, AMD Ryzen 7 9800X3D and MSI MAG B850 Tomahawk for $849 (Tom's Hardware)
+  • Open-source DisplayLink driver dev challenges Synaptics' patents after $25,000/week legal threat — spends own money to challenge two DisplayLink patents at the UK IPO (Tom's Hardware)
+  • Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws (Ars Technica)
+
+SOFTWARE & DEV
+  • Presentation: From Chaos to Clarity: Modern SBOM Practices That Actually Work (InfoQ)
+  • Naughty-or-nice ACID compliance: How nobody on the Xmas list gets double-checked twice (The Register)
+  • The UK's National Physical Laboratory talks sovereignty in timekeeping (The Register)
+
+BUSINESS & BIG TECH
+  • Ars Technica's top video games of 2026 (Ars Technica)
+  • An 8-year-old Linux kernel flaw gives attackers root access (Ars Technica)
+  • SpaceX recovered Starship and its booster together for the first time (TechCrunch)
+
+GADGETS & CONSUMER
+  • This battery-powered portable TV gets radio and TV over the air, and can charge your phone (TechRadar)
+  • The battery problem facing commercial drones (TechRadar)
+  • This new eVTOL aircraft takes off like a drone but cruises like a plane (TechRadar)
+
+— THE BITSTREAM, auto-compiled 2026-12-23 12:59
