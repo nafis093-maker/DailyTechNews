@@ -1,0 +1,40 @@
+Subject: THE BITSTREAM — IT Daily, Thu Dec 24, 2026 (143 stories)
+
+Good morning,
+
+Today's IT briefing — 143 stories across 6 beats. Full edition (with working links) attached as PDF.
+
+LEAD — Here are 25 thoughtful digital gifts you can still pick up before Christmas
+The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. The internet offers plenty of ways to give something thoughtful without paying a ton for expedited shipping or braving the crowds at the mall. For instance, you could…  (The Verge)
+
+AI & MACHINE LEARNING
+  • Frontier AI capabilities reach 48GB laptops in 11.2 months on average — MacBook Pro could run AI as capable as Claude Fable 5 by mid-2027 (Tom's Hardware)
+  • Export control loophole lets Chinese firms rent AI GPUs inside the US — ex-White House official warns Northern Virginia could become a Chinese AI hub (Tom's Hardware)
+  • Will the PS6 have a controller with ‘negative latency’? A Sony patent suggests it could, thanks to AI and magnets (TechRadar)
+
+CYBERSECURITY
+  • PaperCut NG, MF servers targeted in AI-assisted zero-day attacks (BleepingComputer)
+  • HashiCorp Connects Terraform and IBM Concert to Turn Infrastructure Risk Insights into Action (InfoQ)
+  • Microsoft shares mitigations for unpatched Windows SMB flaw (BleepingComputer)
+
+HARDWARE & CHIPS
+  • The night sky is not your server farm (The Verge)
+  • Open-source 'NoModem' turns an $8 Wi-Fi radio into a 4G LTE radio — no modem or SIM card needed, passes 24 of 24 lab tests (Tom's Hardware)
+  • 'Twas The Night Before Tom's Christmas 2026 (Tom's Hardware)
+
+SOFTWARE & DEV
+  • Solaris gets closer to a final sunset as Oracle ends support for all but one version (The Register)
+  • The rules of the internet are made by people who show up. You should show up (The Register)
+  • Exponential Moving Average: Naughty-or-nice behavioral smoothing for optimizing sleigh deliveries (The Register)
+
+BUSINESS & BIG TECH
+  • The FCC is retroactively banning ‘DJI white-label’ products (The Verge)
+  • Tesla delivers first steering-wheel-less Cybercab to private buyer (The Verge)
+  • Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine (Ars Technica)
+
+GADGETS & CONSUMER
+  • NASA previews the lunar drones it will use to explore the Moon's South Pole (TechRadar)
+  • Samsung's Boxing Day sale is already live — get £200 off the Galaxy S26 Ultra, Galaxy Z Fold 8, S90H OLED, R85H Micro RGB, and more (TechRadar)
+  • Google Pixel's new music recognition mode steps into creepy territory (TechRadar)
+
+— THE BITSTREAM, auto-compiled 2026-12-24 13:06
