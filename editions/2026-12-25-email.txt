@@ -1,0 +1,40 @@
+Subject: THE BITSTREAM — IT Daily, Fri Dec 25, 2026 (118 stories)
+
+Good morning,
+
+Today's IT briefing — 118 stories across 6 beats. Full edition (with working links) attached as PDF.
+
+LEAD — Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords
+Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. "It keeps the command set and response formats of earlier builds, but its code is rewritten…  (The Hacker News)
+
+AI & MACHINE LEARNING
+  • Trump to sign sweeping AI chip and tool export bill despite economic warnings — calls it unnecessary as China threatens ‘resolute countermeasures’ (Tom's Hardware)
+  • World’s largest chip is wearing out far faster than Cerebras told investors, lawsuit alleges — short-seller pegs real lifespan at 1.5 to 2.5 years, wafer-scale system measured idling at 80% of its rated power, versus 20% for Nvidia GPUs (Tom's Hardware)
+  • Microsoft paywalls Notepad's seven AI tools and Paint's Image Creator (Tom's Hardware)
+
+CYBERSECURITY
+  • Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track (The Hacker News)
+  • iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap (The Hacker News)
+  • Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL (The Hacker News)
+
+HARDWARE & CHIPS
+  • Seven-year-old Radeon VII still had 'REMOVE' plastic stuck to its VRM thermal pads — eBay buyer uncovers factory blunder behind intact AMD warranty sticker (Tom's Hardware)
+  • Jensen Huang and the dark side of the founder myth (The Verge)
+  • AMD Zen 1 to Zen 4 CPUs to get performance boost after 67 lines of Linux code deleted (Tom's Hardware)
+
+SOFTWARE & DEV
+  • Presentation: All Tech Debt is NOT Created Equal (InfoQ)
+  • BOFH: O Christmas tree, O Christmas tree, how lethal are your branches (The Register)
+  • AWS Previews Database Cluster Groups for Aurora MySQL and PostgreSQL (InfoQ)
+
+BUSINESS & BIG TECH
+  • Roblox to pay $75M to settle Texas child safety lawsuit (TechCrunch)
+  • The best tech of 2026 wasn't the stuff companies wanted me to buy (Ars Technica)
+  • Here are 25 thoughtful digital gifts you can still pick up before Christmas (The Verge)
+
+GADGETS & CONSUMER
+  • How to secure your new Christmas gadgets — secure your smart home gear, phones, and home networks (TechRadar)
+  • The Ocarina of Time remake reminded me how much I miss the classic 3D Zelda games, and Onimusha: Way of the Swords developers could be the perfect candidates for its return (TechRadar)
+  • Missed Black Friday? Get up to 30 days Apple TV for free this Christmas and New Year (TechRadar)
+
+— THE BITSTREAM, auto-compiled 2026-12-25 12:57
