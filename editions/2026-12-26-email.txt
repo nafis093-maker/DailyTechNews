@@ -1,0 +1,38 @@
+Subject: THE BITSTREAM — IT Daily, Sat Dec 26, 2026 (60 stories)
+
+Good morning,
+
+Today's IT briefing — 60 stories across 6 beats. Full edition (with working links) attached as PDF.
+
+LEAD — Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization
+Cloudflare open-sourced Infire, a Rust-based LLM inference engine built for Workers AI with the aim to improve GPU utilization, reduce inference costs, and increase throughput without compromising latency. Although Infire does not support the latest LLM architectures, Cloudflare is open-sourcing it as a reference…  (InfoQ)
+
+AI & MACHINE LEARNING
+  • Cloudflare Radar 2026: Bots Outnumber Humans, Claude Tops Agentic Requests, and PQ-TLS Reaches 73% (InfoQ)
+  • 'Our brains don’t need data centers to generate language, so what’s stopping us from using language models that could assist you all day on a single battery charge? Experts build a new LLM that uses 96% less energy (TechRadar)
+  • 2026 was the year AI pace-quitting became a thing (TechCrunch AI)
+
+CYBERSECURITY
+  • Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs (The Hacker News)
+  • WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data (The Hacker News)
+  • INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects (The Hacker News)
+
+HARDWARE & CHIPS
+  • Windows 11 gets Linux-inspired verbose boot and shutdown logging via new NTDEV mod — tool replaces startup logo with deeper real-time diagnostics than stock Windows (Tom's Hardware)
+  • GTA 6 PC mod slashes load times by 67% from 38.3 to 12.5 seconds — update works on Vodka and larp-more-better launchers, allows you to jump into game in under 13 seconds (Tom's Hardware)
+  • 3D printer running Doom 3 at 30 FPS is a different kind of 3DBenchy — Snapmaker’s Arm Mali-G52 GPU powers built-in 480 x 320 display, Quake III and Diablo also playable via USB controller (Tom's Hardware)
+
+SOFTWARE & DEV
+  • If you must vibe code, here are some projects we'd like to see (The Register)
+  • AWS Introduces Usage-Based EBS Storage and Multi-AZ Volumes (InfoQ)
+  • Presentation: All Tech Debt is NOT Created Equal (InfoQ)
+
+BUSINESS & BIG TECH
+  • A look back at the European unicorns of 2026 (TechCrunch)
+
+GADGETS & CONSUMER
+  • Microsoft's push to fix Windows 11 needs to address these 5 things in 2027 (TechRadar)
+  • Battery-free holiday card lights up 21 Charlieplexed LEDs using only your phone's NFC — complete with a hidden Android easter egg and custom web message (Tom's Hardware)
+  • All the best Boxing Day sales in the UK — our top picks from Amazon, Argos, Currys, Samsung, AO, Ninja, and more (TechRadar)
+
+— THE BITSTREAM, auto-compiled 2026-12-26 12:17
