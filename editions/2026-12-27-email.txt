@@ -1,0 +1,39 @@
+Subject: THE BITSTREAM — IT Daily, Sun Dec 27, 2026 (71 stories)
+
+Good morning,
+
+Today's IT briefing — 71 stories across 6 beats. Full edition (with working links) attached as PDF.
+
+LEAD — Indie dev runs full neural path tracing at 60 FPS on an RTX 4070 — Neushade engine shades 3D scenes with tiny 10,000-weight neural networks
+Game dev shows off a neural path tracing renderer running a full scene at 60 FPS on an RTX 4070 — studio creating custom game engine with neutral networks for shading  (Tom's Hardware)
+
+AI & MACHINE LEARNING
+  • Supercomputing gets trendy as the AI kids confront the same problems HPC boffins have been solving for decades (The Register)
+  • Japan's term for losing your job to AI just got voted word of the year (TechRadar)
+  • Bend 2: A New Fast Language for LLMs With Lean-Like Proofs That Compiles Seamlessly to CPUs and GPUs (InfoQ)
+
+CYBERSECURITY
+  • Stop using your cheap smart plugs — they could be a security risk (Engadget)
+  • North Korean crypto hacks are reportedly powered by AI and social engineering (TechCrunch AI)
+  • After 20 years of decline, Xerox stock soared 42% in one session — because old-school paper is suddenly a defense against hackers (TechRadar)
+
+HARDWARE & CHIPS
+  • Modders break Windows 11’s ‘unbreakable’ CPU requirement — now boots on Core 2 Duo, Athlon 64, and 64-bit Pentium 4 CPUs (Tom's Hardware)
+  • Developer packs entire bootable Linux and Doom into a 4.1MB PNG image — just rename it to .html to run it in your browser (Tom's Hardware)
+  • 'The last several weeks have been incredibly difficult for you and humbling for me. I let you down': Nvidia CEO Jensen Huang tells employees he will work "tirelessly" to rebuild trust in 2027 (TechRadar)
+
+SOFTWARE & DEV
+  • Do You Know What Claude Installs on Your Local Machine While You’re Not Looking? (InfoQ)
+  • Evil Martians Study Finds Static Types Do Not Help Agents Solve More Coding Problems (InfoQ)
+  • If you must vibe code, here are some projects we'd like to see (The Register)
+
+BUSINESS & BIG TECH
+  • The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield (TechCrunch)
+  • The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield (TechCrunch)
+
+GADGETS & CONSUMER
+  • ‘Whistleblower’ warns of Russian shadow tanker plot to sabotage undersea cables — Finland, NATO allies monitored ship until it entered the Atlantic without inciden t (Tom's Hardware)
+  • FiiO's new Gigas 2 is a budget headphone amp for your laptop (TechRadar)
+  • From budget VPN to quantum-ready security suite: How Surfshark’s Dausos protocol, KPMG audit, and a LaLiga showdown redefined the brand in 2026 (TechRadar)
+
+— THE BITSTREAM, auto-compiled 2026-12-27 12:32
