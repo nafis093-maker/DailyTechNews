@@ -1,0 +1,40 @@
+Subject: THE BITSTREAM — IT Daily, Mon Dec 28, 2026 (120 stories)
+
+Good morning,
+
+Today's IT briefing — 120 stories across 6 beats. Full edition (with working links) attached as PDF.
+
+LEAD — Trump refuses to sign tougher AI export control bill — but will let it become law
+President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is "misguided" and will do "serious damage to our relationship with…  (The Verge)
+
+AI & MACHINE LEARNING
+  • Anthropic removes Claude app system scanner after backlash (BleepingComputer)
+  • Anthropic disables hidden Claude Desktop device-inspection test following 'spyware' accusations — 'Umber Finch' component could tally keypresses, check open ports, and scan hardware to detect misuse (Tom's Hardware)
+  • Hollywood-style cyberattacks became a reality in 2026, thanks to AI (The Register)
+
+CYBERSECURITY
+  • Microsoft to disable Exchange Online basic auth by default in January (BleepingComputer)
+  • Microsoft Teams now lets admins block custom file extensions (BleepingComputer)
+  • Academic publishing giant Springer Nature hit by cyberattack (BleepingComputer)
+
+HARDWARE & CHIPS
+  • Early Linux 7.5 benchmarks deliver up to 35% gains on AMD Strix Halo — synthetic system workloads lead while lighter games see a 3% bump (Tom's Hardware)
+  • Huawei's patent suggests a sanctions-swerving path to 1.4nm-class chip interconnects without EUV — even dry DUV scanners could theoretically do the job, though overlay limits and yields loom large (Tom's Hardware)
+  • Early UK listings peg Intel's 144MB cache Nova Lake BFC CPUs at $500 to $713 — Core Ultra 9 4970K and Core Ultra 7 4870K hint at higher prices (Tom's Hardware)
+
+SOFTWARE & DEV
+  • Grab Redesigns Shared Merchant Data Service to Contain Cascading Failures (InfoQ)
+  • Uber Automates Production Failover Testing to Strengthen Service Resilience (InfoQ)
+  • Airbus files 10-year flight plan to herd 100+ SAP systems into the cloud (The Register)
+
+BUSINESS & BIG TECH
+  • Big scientific publisher down for five days due to cybersecurity incident (Ars Technica)
+  • The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield (TechCrunch)
+  • Energy storage had a big 2026. Its future looks even brighter. (TechCrunch)
+
+GADGETS & CONSUMER
+  • This new fitness sensor tracks way more than your smartwatch can (TechRadar)
+  • I'm a huge board games fan — here are the 10 best ones to help you survive January 2027 (TechRadar)
+  • Common problems with FaceTime and how to fix them (Engadget)
+
+— THE BITSTREAM, auto-compiled 2026-12-28 15:24
