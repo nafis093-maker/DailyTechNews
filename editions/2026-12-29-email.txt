@@ -1,0 +1,40 @@
+Subject: THE BITSTREAM — IT Daily, Tue Dec 29, 2026 (159 stories)
+
+Good morning,
+
+Today's IT briefing — 159 stories across 6 beats. Full edition (with working links) attached as PDF.
+
+LEAD — A new app tries to redefine your relationship with phone calls
+Every new app or startup says they'll improve your life in some way; Catch is the rare service that sounds like it actually might. It's a phone dialer app from one of the co-founders of Clicks, and it's designed to help you find more time for calls with the people you care about. Sounds suspiciously […]  (The Verge)
+
+AI & MACHINE LEARNING
+  • Big Tech offers up to $295,000 a year salaries for community managers to win over residents near data centers — Anthropic, OpenAI, and Meta ramp up local outreach amid over 500 bans and moratoriums (Tom's Hardware)
+  • PlayStation has been training AI on your personal data for months (The Verge)
+  • Claude’s office suite is a logical step toward workplace slopification (The Verge)
+
+CYBERSECURITY
+  • Panic, Prepare & Nothing Happens: The Paradox of Crisis Prevention (Dark Reading)
+  • Japanese government takes some online services down following My Number Portal breach (TechRadar)
+  • Citrix confirms hackers hit its Endpoint Management service, stole sensitive data, including credentials and API keys (TechRadar)
+
+HARDWARE & CHIPS
+  • China plans to ban Bitcoin mining hardware production, sales, and storage — world's three largest Bitcoin miner suppliers may have to shift more output overseas (Tom's Hardware)
+  • Free tool unlocks disabled CUDA cores on RTX 40-series GPUs without a VBIOS flash — RTX 4080 hits RTX 4080 Super core count while RTX 4050 laptop gains 20% more cores (Tom's Hardware)
+  • Researchers stand 48 DRAM dies on edge, aim to put 336GB of memory directly atop a GPU (Tom's Hardware)
+
+SOFTWARE & DEV
+  • How I vibe-coded local replacements to several important work apps to save hundreds of dollars a year (The Register)
+  • Efficiency, economics, and physics: 3 reasons for the mini-boom in HPC cooling systems (The Register)
+  • Starlink praised for quick patch of RCE vuln in Dishy terminal (The Register)
+
+BUSINESS & BIG TECH
+  • Film Technica: Our top picks for the best films of 2026 (Ars Technica)
+  • The Apple Watch Series 12 is back to its best price ahead of the new year (The Verge)
+  • The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield (TechCrunch)
+
+GADGETS & CONSUMER
+  • 5 smartphone releases you can expect in 2027 (Engadget)
+  • How you can give your old router new life as a guest network access point (Engadget)
+  • Dear John Ternus: How to lead Apple in 2027 (Engadget)
+
+— THE BITSTREAM, auto-compiled 2026-12-29 14:26
