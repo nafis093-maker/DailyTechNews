@@ -1,0 +1,40 @@
+Subject: THE BITSTREAM — IT Daily, Wed Dec 30, 2026 (143 stories)
+
+Good morning,
+
+Today's IT briefing — 143 stories across 6 beats. Full edition (with working links) attached as PDF.
+
+LEAD — Nvidia funded an explosion of AI companies — now it might leave them hanging
+Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud…  (The Verge)
+
+AI & MACHINE LEARNING
+  • Broadcom's upcoming AI chip packages to consume 3,000W — AI XPUs pack 6,000 mm² of stacked silicon and 12 HBM stacks, Frore's multistage LiquidJet coldplates step in to cool extreme hotspots (Tom's Hardware)
+  • AI artists on Spotify lose two-thirds of their listeners in 6 months (TechRadar)
+  • The year AI hacked it all (The Verge)
+
+CYBERSECURITY
+  • 26-year-old Linux glibc flaw gives hackers root on most distros (BleepingComputer)
+  • New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions (The Hacker News)
+  • Google says hackers stole code from two key Gemini models over Christmas — but it says there is 'no signs of model tampering' and user and customer data remains safe (TechRadar)
+
+HARDWARE & CHIPS
+  • China's Innosilicon demos shipping DRAM-on-Logic chip with 32 TB/s of bandwidth, matches 16 stacks of HBM4 — mystery client and application kept under wraps (Tom's Hardware)
+  • Less power, less complexity, less latency: Lambda sings praise for CPO switching (The Register)
+  • Free tool gives Nvidia RTX 20-series and 16-series cards the Resizable BAR support Nvidia never did — RTX 2070 owner reports 17% higher FPS in Dead Space remake after driver tweaks (Tom's Hardware)
+
+SOFTWARE & DEV
+  • MariaDB welcomes AI-assisted contributions, but wants humans accountable (The Register)
+  • Freenet, a decentralized web alternative, goes 1.0 without flagship privacy guarantee (The Register)
+  • Many are queued, few are chosen in the scrap for public supercomputer time (The Register)
+
+BUSINESS & BIG TECH
+  • Customers paid the price for smart gadget companies’ growing pains in 2026 (Ars Technica)
+  • Trump’s strikes on Cuba put key energy shipping routes at risk (The Verge)
+  • Why nuclear startups are supersizing their small modular reactors (TechCrunch)
+
+GADGETS & CONSUMER
+  • Will Face ID ever be available on Mac? (And why it isn't already) (Engadget)
+  • If Congress wants to take on tech in 2027, it has plenty of homework to copy (Engadget)
+  • HoverAir Versa review: a pocket gimbal camera that transforms into a drone (TechRadar)
+
+— THE BITSTREAM, auto-compiled 2026-12-30 13:33
