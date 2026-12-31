@@ -1,0 +1,40 @@
+Subject: THE BITSTREAM — IT Daily, Thu Dec 31, 2026 (125 stories)
+
+Good morning,
+
+Today's IT briefing — 125 stories across 6 beats. Full edition (with working links) attached as PDF.
+
+LEAD — GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions
+GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. "Last night we became aware of a potential security issue that could allow a threat actor to compromise certain Actions workflows," Vladimir…  (The Hacker News)
+
+AI & MACHINE LEARNING
+  • Researchers make AI smart glasses that help to fix facial paralysis (TechRadar)
+  • 2026: a year in art on The Verge (The Verge)
+  • Smuggling operation sets fire to data center as part of ploy to move Nvidia AI chips into China — chips allegedly sold at a 50% markup, fire erases paper trail (Tom's Hardware)
+
+CYBERSECURITY
+  • Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft (The Hacker News)
+  • CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut (The Hacker News)
+  • New Vim flaw allows Linux, macOS command execution when opening files (BleepingComputer)
+
+HARDWARE & CHIPS
+  • Open-source Nouveau Linux driver reaches 60% of Nvidia's binary performance — year-on-year 10% speed bump is welcome news for open-source gamers. (Tom's Hardware)
+  • Budget GTX 1650 unlocked to full RTX 2070 core count via USB tool — salvaged TU106 GPU hits up to 3.5X the performance in Cyberpunk 2077 with DLSS, 1.4X without (Tom's Hardware)
+  • Silver smuggling seizures surge 7X in Hong Kong — semiconductor and electronics industries drive demand for precious metal (Tom's Hardware)
+
+SOFTWARE & DEV
+  • Ruby 4.1.0 addresses the RAMpocalypse (The Register)
+  • Microsoft Windows woefully behind the times at keeping time (The Register)
+  • Airbus wings it to French cloud, but leaves plenty of baggage at AWS (The Register)
+
+BUSINESS & BIG TECH
+  • Amazon's “indigenous breads,” thought to be a fungus, were actually bread (Ars Technica)
+  • The best cars Ars Technica drove in 2026 (Ars Technica)
+  • The Trump Administration doesn't have a science policy; it has four (Ars Technica)
+
+GADGETS & CONSUMER
+  • Every browser has to add this privacy switch in 2027 (Engadget)
+  • Google picked the wrong year to try premium laptops again (Engadget)
+  • This new app tells your friends and family when you're free to talk (TechRadar)
+
+— THE BITSTREAM, auto-compiled 2026-12-31 13:47
