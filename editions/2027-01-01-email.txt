@@ -1,0 +1,40 @@
+Subject: THE BITSTREAM — IT Daily, Fri Jan 01, 2027 (114 stories)
+
+Good morning,
+
+Today's IT briefing — 114 stories across 6 beats. Full edition (with working links) attached as PDF.
+
+LEAD — AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count
+Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetration tests can no longer keep up with the…  (The Hacker News)
+
+AI & MACHINE LEARNING
+  • Startup's free DLSS rival brings AI upscaling and ray reconstruction to Nvidia, AMD, and Intel GPUs — claims up to 30% speed lead over Nvidia, but only at native 4K (Tom's Hardware)
+  • Enthusiast mods $310 auction-junk RTX 2080 Ti to have more VRAM than an RTX 5080 and as many CUDA cores as an RTX 5060 Ti — 22GB GPU still games like an RTX 5060, outguns RTX 5080 memory for larger AI models (Tom's Hardware)
+  • Meet the new tech laws of 2027 (The Verge)
+
+CYBERSECURITY
+  • New iOS exploit kit "d0wnp0ur" targets iPhones to steal session cookies (BleepingComputer)
+  • ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates (The Hacker News)
+  • A New Year's privacy reset guide for 2027: reduce your risk of data breaches, shrink your digital footprint, and more (TechRadar)
+
+HARDWARE & CHIPS
+  • Invisible 1-pixel image triggers credit card skimmer hidden inside a fake CSS font — disguised JavaScript steals details while allowing the purchase to go through (Tom's Hardware)
+  • Consumer SSDs set to get cheaper in early 2027 as NAND flash faces oversupply — independent SSD makers slash prices to clear inventory as PC shipments lag (Tom's Hardware)
+  • Ethereum Foundation researcher warns crypto privacy pools with half a billion dollars are 'ticking time bombs' — claims pools could be drained in days, BN254 hashing 'cooked, even burnt to a crisp' (Tom's Hardware)
+
+SOFTWARE & DEV
+  • Linux Mint and Deepin both turn 27 amid distro release flurry (The Register)
+  • DBTrail Uses DuckDB and Parquet for PostgreSQL Analytics (InfoQ)
+  • Rebuilding PayPal's Chargehound in One Week with a Coordinated Multi-Agent Workflow (InfoQ)
+
+BUSINESS & BIG TECH
+  • What to expect at CES 2027 (The Verge)
+  • Elizabeth Holmes heads into 2027 still fighting her conviction (TechCrunch)
+  • Amazon's “indigenous breads,” thought to be a fungus, were actually bread (Ars Technica)
+
+GADGETS & CONSUMER
+  • Tesla showcases its Optimus Gen 3 robots, including a soccer game demo (TechRadar)
+  • Waze has hidden codes that you can use to tweak parts of the app (TechRadar)
+  • Are Googlebooks powerful enough to replace your daily laptop? (Engadget)
+
+— THE BITSTREAM, auto-compiled 2027-01-01 14:23
